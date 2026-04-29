@@ -1,0 +1,227 @@
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+
+>>> Starting training for ZeRO Stage 1
+[ZeRO-1] budget: stage_cap_min=45.0, remaining_train_min=205.0, remaining_stages=3
+node6:4134929:4135219 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [send] via NET/SMASTER_ADDR: node5
+INIT DONE: node6.iisc.ac.in rank 1
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+node7:3777788:3778082 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [send] via NET/SockMASTER_ADDR: node5
+INIT DONE: node7 rank 2
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+node8:3037975:3038263 [0] MASTER_ADDR: node5
+INIT DONE: node8 rank 3
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+[ZeRO-1] step=50 loss_step=8.0045 loss_avg_running=9.0505 throughput_tokens_per_s=29596.23
+[ZeRO-1] step=100 loss_step=7.5939 loss_avg_running=8.3413 throughput_tokens_per_s=29801.65
+[ZeRO-1] heartbeat step=137 elapsed_s=300.7 last_loss=7.2327
+[ZeRO-1] step=150 loss_step=6.9937 loss_avg_running=7.9714 throughput_tokens_per_s=29873.73
+[ZeRO-1] step=200 loss_step=6.9920 loss_avg_running=7.7280 throughput_tokens_per_s=29908.89
+[ZeRO-1] step=250 loss_step=6.7300 loss_avg_running=7.5480 throughput_tokens_per_s=29926.30
+[ZeRO-1] heartbeat step=275 elapsed_s=602.1 last_loss=6.4705
+[ZeRO-1] step=300 loss_step=6.7826 loss_avg_running=7.4033 throughput_tokens_per_s=29940.33
+[ZeRO-1] step=350 loss_step=6.5463 loss_avg_running=7.2819 throughput_tokens_per_s=29951.40
+[ZeRO-1] step=400 loss_step=6.6664 loss_avg_running=7.1810 throughput_tokens_per_s=29959.76
+[ZeRO-1] heartbeat step=413 elapsed_s=903.4 last_loss=6.0950
+[ZeRO-1] step=450 loss_step=6.3825 loss_avg_running=7.0917 throughput_tokens_per_s=29966.21
+[ZeRO-1] step=500 loss_step=6.1770 loss_avg_running=7.0136 throughput_tokens_per_s=29971.36
+[ZeRO-1] step=550 loss_step=6.1511 loss_avg_running=6.9419 throughput_tokens_per_s=29746.05
+[ZeRO-1] heartbeat step=550 elapsed_s=1211.8 last_loss=6.1511
+[ZeRO-1] step=600 loss_step=6.0494 loss_avg_running=6.8776 throughput_tokens_per_s=29768.52
+[ZeRO-1] step=650 loss_step=5.8479 loss_avg_running=6.8191 throughput_tokens_per_s=29787.58
+[ZeRO-1] heartbeat step=688 elapsed_s=1513.0 last_loss=6.1567
+[ZeRO-1] step=700 loss_step=6.2793 loss_avg_running=6.7666 throughput_tokens_per_s=29803.87
+[ZeRO-1] step=750 loss_step=5.7648 loss_avg_running=6.7167 throughput_tokens_per_s=29818.18
+[ZeRO-1] step=800 loss_step=5.9407 loss_avg_running=6.6696 throughput_tokens_per_s=29830.67
+[ZeRO-1] heartbeat step=826 elapsed_s=1814.3 last_loss=5.8511
+[ZeRO-1] step=850 loss_step=5.7373 loss_avg_running=6.6259 throughput_tokens_per_s=29841.77
+[ZeRO-1] step=900 loss_step=5.9458 loss_avg_running=6.5860 throughput_tokens_per_s=29851.56
+[ZeRO-1] step=950 loss_step=5.7677 loss_avg_running=6.5455 throughput_tokens_per_s=29860.36
+[ZeRO-1] heartbeat step=964 elapsed_s=2115.6 last_loss=5.8815
+[ZeRO-1] step=1000 loss_step=5.6642 loss_avg_running=6.5099 throughput_tokens_per_s=29868.23
+[ZeRO-1] step=1050 loss_step=5.8338 loss_avg_running=6.4744 throughput_tokens_per_s=29733.66
+[ZeRO-1] heartbeat step=1097 elapsed_s=2416.9 last_loss=5.7633
+[ZeRO-1] step=1100 loss_step=5.7355 loss_avg_running=6.4410 throughput_tokens_per_s=29746.50
+[ZeRO-1] step=1150 loss_step=5.7527 loss_avg_running=6.4096 throughput_tokens_per_s=29758.23
+[ZeRO-1] step=1200 loss_step=5.4772 loss_avg_running=6.3789 throughput_tokens_per_s=29769.01
+[ZeRO-1] summary: {
+  "zero_stage": 1,
+  "global_steps": 1200,
+  "resumed_from": null,
+  "avg_train_loss_global": 6.3763101614514985,
+  "total_training_time_s": 2650.3458902835846,
+  "compute_time_s_approx": 0.0,
+  "communication_time_s_approx": 0.0,
+  "throughput_tokens_per_s": 29672.806213073287,
+  "peak_gpu_memory_gb_max_rank": 14.913878917694092,
+  "measurement_notes": {
+    "wall_time": "max across ranks for stage wall-clock duration",
+    "compute_time": "sum of per-rank CUDA event timings over train steps",
+    "communication_time": "total_step_time - compute_time approximation"
+  },
+  "time_capped": false,
+  "stage_config_snapshot": {
+    "num_epochs": 1,
+    "micro_batch_size": 32,
+    "grad_accum_steps": 1,
+    "learning_rate": 0.0001,
+    "save_every_steps": 1000,
+    "save_every_minutes": 20.0,
+    "keep_last": 3,
+    "milestone_every": 1000,
+    "stage_time_limit_minutes": 45.0,
+    "training_budget_minutes": 205.0
+  }
+}
+
+>>> Starting training for ZeRO Stage 2
+[ZeRO-2] budget: stage_cap_min=45.0, remaining_train_min=160.8, remaining_stages=2
+[ZeRO-2] step=50 loss_step=7.9958 loss_avg_running=9.0456 throughput_tokens_per_s=29770.91
+[ZeRO-2] step=100 loss_step=7.5846 loss_avg_running=8.3357 throughput_tokens_per_s=29893.02
+[ZeRO-2] heartbeat step=137 elapsed_s=300.0 last_loss=7.2171
+[ZeRO-2] step=150 loss_step=6.9823 loss_avg_running=7.9639 throughput_tokens_per_s=29934.00
+[ZeRO-2] step=200 loss_step=6.9767 loss_avg_running=7.7193 throughput_tokens_per_s=29954.02
+[ZeRO-2] step=250 loss_step=6.7166 loss_avg_running=7.5391 throughput_tokens_per_s=29966.03
+[ZeRO-2] heartbeat step=275 elapsed_s=601.3 last_loss=6.4573
+[ZeRO-2] step=300 loss_step=6.7795 loss_avg_running=7.3948 throughput_tokens_per_s=29974.14
+[ZeRO-2] step=350 loss_step=6.5445 loss_avg_running=7.2736 throughput_tokens_per_s=29980.07
+[ZeRO-2] step=400 loss_step=6.6504 loss_avg_running=7.1732 throughput_tokens_per_s=29984.58
+[ZeRO-2] heartbeat step=413 elapsed_s=902.6 last_loss=6.0908
+[ZeRO-2] step=450 loss_step=6.3689 loss_avg_running=7.0845 throughput_tokens_per_s=29988.13
+[ZeRO-2] step=500 loss_step=6.1769 loss_avg_running=7.0070 throughput_tokens_per_s=29990.93
+[ZeRO-2] step=550 loss_step=6.1458 loss_avg_running=6.9358 throughput_tokens_per_s=29993.17
+[ZeRO-2] heartbeat step=551 elapsed_s=1212.5 last_loss=6.3266
+[ZeRO-2] step=600 loss_step=6.0454 loss_avg_running=6.8719 throughput_tokens_per_s=29800.22
+[ZeRO-2] step=650 loss_step=5.8498 loss_avg_running=6.8138 throughput_tokens_per_s=29816.77
+[ZeRO-2] heartbeat step=689 elapsed_s=1513.8 last_loss=6.1026
+[ZeRO-2] step=700 loss_step=6.2756 loss_avg_running=6.7617 throughput_tokens_per_s=29831.01
+[ZeRO-2] step=750 loss_step=5.7705 loss_avg_running=6.7124 throughput_tokens_per_s=29843.35
+[ZeRO-2] step=800 loss_step=5.9396 loss_avg_running=6.6656 throughput_tokens_per_s=29854.09
+[ZeRO-2] heartbeat step=827 elapsed_s=1815.1 last_loss=5.6903
+[ZeRO-2] step=850 loss_step=5.7434 loss_avg_running=6.6223 throughput_tokens_per_s=29863.57
+[ZeRO-2] step=900 loss_step=5.9393 loss_avg_running=6.5826 throughput_tokens_per_s=29871.97
+[ZeRO-2] step=950 loss_step=5.7707 loss_avg_running=6.5423 throughput_tokens_per_s=29879.50
+[ZeRO-2] heartbeat step=965 elapsed_s=2116.4 last_loss=5.7126
+[ZeRO-2] step=1000 loss_step=5.6668 loss_avg_running=6.5071 throughput_tokens_per_s=29886.31
+[ZeRO-2] step=1050 loss_step=5.8356 loss_avg_running=6.4719 throughput_tokens_per_s=29777.23
+[ZeRO-2] heartbeat step=1099 elapsed_s=2417.9 last_loss=5.9087
+[ZeRO-2] step=1100 loss_step=5.7367 loss_avg_running=6.4386 throughput_tokens_per_s=29787.99
+[ZeRO-2] step=1150 loss_step=5.7526 loss_avg_running=6.4075 throughput_tokens_per_s=29797.83
+[ZeRO-2] step=1200 loss_step=5.4844 loss_avg_running=6.3771 throughput_tokens_per_s=29806.86
+[ZeRO-2] summary: {
+  "zero_stage": 2,
+  "global_steps": 1200,
+  "resumed_from": null,
+  "avg_train_loss_global": 6.37407915443182,
+  "total_training_time_s": 2647.1861624717712,
+  "compute_time_s_approx": 0.0,
+  "communication_time_s_approx": 0.0,
+  "throughput_tokens_per_s": 29708.224194768405,
+  "peak_gpu_memory_gb_max_rank": 15.15259599685669,
+  "measurement_notes": {
+    "wall_time": "max across ranks for stage wall-clock duration",
+    "compute_time": "sum of per-rank CUDA event timings over train steps",
+    "communication_time": "total_step_time - compute_time approximation"
+  },
+  "time_capped": false,
+  "stage_config_snapshot": {
+    "num_epochs": 1,
+    "micro_batch_size": 32,
+    "grad_accum_steps": 1,
+    "learning_rate": 0.0001,
+    "save_every_steps": 1000,
+    "save_every_minutes": 20.0,
+    "keep_last": 3,
+    "milestone_every": 1000,
+    "stage_time_limit_minutes": 45.0,
+    "training_budget_minutes": 205.0
+  }
+}
+
+>>> Starting training for ZeRO Stage 3
+[ZeRO-3] budget: stage_cap_min=45.0, remaining_train_min=116.6, remaining_stages=1
+ocket/0
+node6:4134929:4135219 [0] NCCL INFO Channel 01/0 : 1[0] -> 2[0] [send] via NET/Socket/0
+node6:4134929:4135219 [0] NCCL INFO Connected all rings
+node6:4134929:4135219 [0] NCCL INFO Channel 01/0 : 3[0] -> 1[0] [receive] via NET/Socket/0
+node6:4134929:4135219 [0] NCCL INFO Channel 01/0 : 1[0] -> 3[0] [send] via NET/Socket/0
+node6:4134929:4135219 [0] NCCL INFO Channel 00/0 : 2[0] -> 1[0] [receive] via NET/Socket/0
+node6:4134929:4135219 [0] NCCL INFO Channel 01/0 : 2[0] -> 1[0] [receive] via NET/Socket/0
+node6:4134929:4135219 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [send] via NET/Socket/0
+node6:4134929:4135219 [0] NCCL INFO Connected all trees
+node6:4134929:4135219 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node6:4134929:4135219 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node6:4134929:4135219 [0] NCCL INFO ncclCommSplit comm 0xc8c0a80 rank 1 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xc68e3c0 color 116666945 key 1 commId 0xe6201c20ea41f733 - Init COMPLETE
+
+node6:4134929:4135176 [0] transport/net_socket.cc:488 NCCL WARN NET/Socket : peer 192.168.1.6<44144> message truncated : receiving 1048576 bytes instead of 65536. If you believe your socket network is in healthy state,           there may be a mismatch in collective sizes or environment settings (e.g. NCCL_PROTO, NCCL_ALGO) between ranks
+node6:4134929:4135176 [0] NCCL INFO transport/net.cc:1302 -> 5
+node6:4134929:4135176 [0] NCCL INFO proxy.cc:698 -> 5
+node6:4134929:4135176 [0] NCCL INFO proxy.cc:878 -> 5 [Progress Thread]
+[rank1]:[E408 14:00:35.207268923 ProcessGroupNCCL.cpp:542] [Rank 1] Collective WorkNCCL(SeqNum=82193, OpType=ALLREDUCE, NumelIn=1, NumelOut=1, Timeout(ms)=600000) raised the following async exception: NCCL error: invalid usage (run with NCCL_DEBUG=WARN for details), NCCL version 2.21.5
+ncclInvalidUsage: This usually reflects invalid usage of NCCL library.
+Last error:
+NET/Socket : peer 192.168.1.6<44144> message truncated : receiving 1048576 bytes instead of 65536. If you believe your socket network is in healthy state,           there may be a mismatch in collective sizes or environment settings (e.g. NCCL_PROTO, NCCL_ALGO) between ranks
+Exception raised from checkForNCCLErrorsInternal at ../torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2027 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::string) + 0x96 (0x7f5b164f8446 in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x220 (0x7f5b1783f2a0 in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x7c (0x7f5b1783f4ec in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::watchdogHandler() + 0x213 (0x7f5b17846eb3 in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x14d (0x7f5b1784893d in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: <unknown function> + 0x145c0 (0x7f5b608305c0 in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch.so)
+frame #6: <unknown function> + 0x81ca (0x7f5c129641ca in /lib64/libpthread.so.0)
+frame #7: clone + 0x43 (0x7f5c11e35953 in /lib64/libc.so.6)
+
+[rank1]:[E408 14:00:35.228039455 ProcessGroupNCCL.cpp:1785] [PG ID 0 PG GUID 0(default_pg) Rank 1] Exception (either an error or timeout) detected by watchdog at work: 82193, last enqueued NCCL work: 82193, last completed NCCL work: 82192.
+[rank1]:[E408 14:00:35.228046741 ProcessGroupNCCL.cpp:630] [Rank 1] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank1]:[E408 14:00:35.228050634 ProcessGroupNCCL.cpp:636] [Rank 1] To avoid data inconsistency, we are taking the entire process down.
+[rank1]:[E408 14:00:35.228072214 ProcessGroupNCCL.cpp:1595] [PG ID 0 PG GUID 0(default_pg) Rank 1] Process group watchdog thread terminated with exception: NCCL error: invalid usage (run with NCCL_DEBUG=WARN for details), NCCL version 2.21.5
+ncclInvalidUsage: This usually reflects invalid usage of NCCL library.
+Last error:
+NET/Socket : peer 192.168.1.6<44144> message truncated : receiving 1048576 bytes instead of 65536. If you believe your socket network is in healthy state,           there may be a mismatch in collective sizes or environment settings (e.g. NCCL_PROTO, NCCL_ALGO) between ranks
+Exception raised from checkForNCCLErrorsInternal at ../torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2027 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::string) + 0x96 (0x7f5b164f8446 in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x220 (0x7f5b1783f2a0 in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x7c (0x7f5b1783f4ec in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::watchdogHandler() + 0x213 (0x7f5b17846eb3 in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x14d (0x7f5b1784893d in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: <unknown function> + 0x145c0 (0x7f5b608305c0 in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch.so)
+frame #6: <unknown function> + 0x81ca (0x7f5c129641ca in /lib64/libpthread.so.0)
+frame #7: clone + 0x43 (0x7f5c11e35953 in /lib64/libc.so.6)
+
+terminate called after throwing an instance of 'c10::DistBackendError'
+  what():  [PG ID 0 PG GUID 0(default_pg) Rank 1] Process group watchdog thread terminated with exception: NCCL error: invalid usage (run with NCCL_DEBUG=WARN for details), NCCL version 2.21.5
+ncclInvalidUsage: This usually reflects invalid usage of NCCL library.
+Last error:
+NET/Socket : peer 192.168.1.6<44144> message truncated : receiving 1048576 bytes instead of 65536. If you believe your socket network is in healthy state,           there may be a mismatch in collective sizes or environment settings (e.g. NCCL_PROTO, NCCL_ALGO) between ranks
+Exception raised from checkForNCCLErrorsInternal at ../torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2027 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::string) + 0x96 (0x7f5b164f8446 in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x220 (0x7f5b1783f2a0 in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x7c (0x7f5b1783f4ec in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::watchdogHandler() + 0x213 (0x7f5b17846eb3 in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x14d (0x7f5b1784893d in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: <unknown function> + 0x145c0 (0x7f5b608305c0 in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch.so)
+frame #6: <unknown function> + 0x81ca (0x7f5c129641ca in /lib64/libpthread.so.0)
+frame #7: clone + 0x43 (0x7f5c11e35953 in /lib64/libc.so.6)
+
+Exception raised from ncclCommWatchdog at ../torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:1601 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::string) + 0x96 (0x7f5b164f8446 in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0xe7eb1b (0x7f5b174bdb1b in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: <unknown function> + 0x145c0 (0x7f5b608305c0 in /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/lib/libtorch.so)
+frame #3: <unknown function> + 0x81ca (0x7f5c129641ca in /lib64/libpthread.so.0)
+frame #4: clone + 0x43 (0x7f5c11e35953 in /lib64/libc.so.6)
+
+/apps/run_wrapper.sh: line 13: 4134929 Aborted                 (core dumped) python "$@"
+4 | 512 | 512
+node5:285542:285833 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node5:285542:285833 [0] NCCL INFO ncclCommSplit comm 0xc3af180 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xc17d890 color 116666945 key 0 commId 0xe6201c20ea41f733 - Init COMPLETE
+
+node5:285542:285790 [0] misc/socket.cc:30 NCCL WARN socketProgressOpt: Call to recv from 192.168.1.7<49123> failed : Connection reset by peer
+node5:285542:285790 [0] NCCL INFO misc/socket.cc:47 -> 6
+node5:285542:285790 [0] NCCL INFO misc/socket.cc:752 -> 6
+node5:285542:285790 [0] NCCL INFO transport/net_socket.cc:526 -> 6
+node5:285542:285790 [0] NCCL INFO transport/net.cc:1137 -> 6
+node5:285542:285790 [0] NCCL INFO proxy.cc:698 -> 6
+node5:285542:285790 [0] NCCL INFO proxy.cc:878 -> 6 [Progress Thread]

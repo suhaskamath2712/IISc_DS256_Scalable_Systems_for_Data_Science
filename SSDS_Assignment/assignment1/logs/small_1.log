@@ -1,0 +1,196 @@
+26/03/04 08:29:00 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/03/04 08:29:02 INFO SparkContext: Running Spark version 3.5.4
+26/03/04 08:29:02 INFO SparkContext: OS info Linux, 4.18.0-553.33.1.el8_10.x86_64, amd64
+26/03/04 08:29:02 INFO SparkContext: Java version 1.8.0_432
+26/03/04 08:29:02 INFO ResourceUtils: ==============================================================
+26/03/04 08:29:02 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/03/04 08:29:02 INFO ResourceUtils: ==============================================================
+26/03/04 08:29:02 INFO SparkContext: Submitted application: LLM_Preprocessing_Pipeline
+26/03/04 08:29:02 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memoryOverhead -> name: memoryOverhead, amount: 4096, script: , vendor: , cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 6144, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/03/04 08:29:02 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/03/04 08:29:02 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/03/04 08:29:02 INFO SecurityManager: Changing view acls to: suhaskamath
+26/03/04 08:29:02 INFO SecurityManager: Changing modify acls to: suhaskamath
+26/03/04 08:29:02 INFO SecurityManager: Changing view acls groups to: 
+26/03/04 08:29:02 INFO SecurityManager: Changing modify acls groups to: 
+26/03/04 08:29:02 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: suhaskamath; groups with view permissions: EMPTY; users with modify permissions: suhaskamath; groups with modify permissions: EMPTY
+26/03/04 08:29:02 INFO Utils: Successfully started service 'sparkDriver' on port 39923.
+26/03/04 08:29:02 INFO SparkEnv: Registering MapOutputTracker
+26/03/04 08:29:02 INFO SparkEnv: Registering BlockManagerMaster
+26/03/04 08:29:02 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/03/04 08:29:02 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/03/04 08:29:02 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/03/04 08:29:02 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-b3857088-73d5-4214-a623-5e941226e336
+26/03/04 08:29:02 INFO MemoryStore: MemoryStore started with capacity 2004.6 MiB
+26/03/04 08:29:02 INFO SparkEnv: Registering OutputCommitCoordinator
+26/03/04 08:29:02 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/03/04 08:29:03 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+26/03/04 08:29:03 INFO Utils: Successfully started service 'SparkUI' on port 4041.
+26/03/04 08:29:03 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at master.iisc.ac.in/192.168.1.1:8032
+26/03/04 08:29:03 INFO Configuration: resource-types.xml not found
+26/03/04 08:29:03 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/03/04 08:29:03 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (12288 MB per container)
+26/03/04 08:29:03 INFO Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
+26/03/04 08:29:03 INFO Client: Setting up container launch context for our AM
+26/03/04 08:29:03 INFO Client: Setting up the launch environment for our AM container
+26/03/04 08:29:03 INFO Client: Preparing resources for our AM container
+26/03/04 08:29:03 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/03/04 08:29:04 INFO Client: Uploading resource file:/tmp/spark-f787ef53-ddc5-45cf-901a-c9f6cb2b54b0/__spark_libs__4227483883362239296.zip -> hdfs://master.iisc.ac.in:9000/user/suhaskamath/.sparkStaging/application_1772492797887_0114/__spark_libs__4227483883362239296.zip
+26/03/04 08:29:10 INFO Client: Uploading resource file:/scratch/suhaskamath/spark_env.tar.gz#environment -> hdfs://master.iisc.ac.in:9000/user/suhaskamath/.sparkStaging/application_1772492797887_0114/spark_env.tar.gz
+26/03/04 08:29:11 INFO Client: Uploading resource file:/opt/spark/python/lib/pyspark.zip -> hdfs://master.iisc.ac.in:9000/user/suhaskamath/.sparkStaging/application_1772492797887_0114/pyspark.zip
+26/03/04 08:29:12 INFO Client: Uploading resource file:/opt/spark/python/lib/py4j-0.10.9.7-src.zip -> hdfs://master.iisc.ac.in:9000/user/suhaskamath/.sparkStaging/application_1772492797887_0114/py4j-0.10.9.7-src.zip
+26/03/04 08:29:12 INFO Client: Uploading resource file:/tmp/spark-f787ef53-ddc5-45cf-901a-c9f6cb2b54b0/__spark_conf__5412144391151023890.zip -> hdfs://master.iisc.ac.in:9000/user/suhaskamath/.sparkStaging/application_1772492797887_0114/__spark_conf__.zip
+26/03/04 08:29:12 INFO SecurityManager: Changing view acls to: suhaskamath
+26/03/04 08:29:12 INFO SecurityManager: Changing modify acls to: suhaskamath
+26/03/04 08:29:12 INFO SecurityManager: Changing view acls groups to: 
+26/03/04 08:29:12 INFO SecurityManager: Changing modify acls groups to: 
+26/03/04 08:29:12 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: suhaskamath; groups with view permissions: EMPTY; users with modify permissions: suhaskamath; groups with modify permissions: EMPTY
+26/03/04 08:29:12 INFO Client: Submitting application application_1772492797887_0114 to ResourceManager
+26/03/04 08:29:12 INFO YarnClientImpl: Submitted application application_1772492797887_0114
+26/03/04 08:29:13 INFO Client: Application report for application_1772492797887_0114 (state: ACCEPTED)
+26/03/04 08:29:13 INFO Client: 
+	 client token: N/A
+	 diagnostics: AM container is launched, waiting for AM container to Register with RM
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: root.ds256.team9
+	 start time: 1772593152203
+	 final status: UNDEFINED
+	 tracking URL: http://master.iisc.ac.in:8088/proxy/application_1772492797887_0114/
+	 user: suhaskamath
+26/03/04 08:29:17 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> master.iisc.ac.in, PROXY_URI_BASES -> http://master.iisc.ac.in:8088/proxy/application_1772492797887_0114), /proxy/application_1772492797887_0114
+26/03/04 08:29:18 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark-client://YarnAM)
+26/03/04 08:29:18 INFO Client: Application report for application_1772492797887_0114 (state: RUNNING)
+26/03/04 08:29:18 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 192.168.1.6
+	 ApplicationMaster RPC port: -1
+	 queue: root.ds256.team9
+	 start time: 1772593152203
+	 final status: UNDEFINED
+	 tracking URL: http://master.iisc.ac.in:8088/proxy/application_1772492797887_0114/
+	 user: suhaskamath
+26/03/04 08:29:18 INFO YarnClientSchedulerBackend: Application application_1772492797887_0114 has started running.
+26/03/04 08:29:18 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 43027.
+26/03/04 08:29:18 INFO NettyBlockTransferService: Server created on master.iisc.ac.in:43027
+26/03/04 08:29:18 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/03/04 08:29:18 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, master.iisc.ac.in, 43027, None)
+26/03/04 08:29:18 INFO BlockManagerMasterEndpoint: Registering block manager master.iisc.ac.in:43027 with 2004.6 MiB RAM, BlockManagerId(driver, master.iisc.ac.in, 43027, None)
+26/03/04 08:29:18 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, master.iisc.ac.in, 43027, None)
+26/03/04 08:29:18 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, master.iisc.ac.in, 43027, None)
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /jobs: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /jobs/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /jobs/job: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /jobs/job/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /stages: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /stages/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /stages/stage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /stages/stage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /stages/pool: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /stages/pool/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /storage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /storage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /storage/rdd: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /storage/rdd/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /environment: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /environment/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /executors: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /executors/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /executors/threadDump: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /executors/threadDump/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /static: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /api: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /jobs/job/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /stages/stage/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:18 INFO ServerInfo: Adding filter to /metrics/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:29:20 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (192.168.1.6:42096) with ID 1,  ResourceProfileId 0
+26/03/04 08:29:20 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.8
+26/03/04 08:29:20 INFO BlockManagerMasterEndpoint: Registering block manager node5.iisc.ac.in:34117 with 3.0 GiB RAM, BlockManagerId(1, node5.iisc.ac.in, 34117, None)
+>>> Starting Pipeline Execution...
+Step 1 Complete: Parquet files stored in hdfs:///user/suhaskamath/
+[TIMING] Step 1 (warc->parquet): 70.83s
+Loading blacklist categories from HDFS...
+✓ STEP 2 schema validation passed!
+26/03/04 08:31:47 ERROR TaskSetManager: Task 158 in stage 4.0 failed 4 times; aborting job
+Traceback (most recent call last):
+  File "/scratch/suhaskamath/a1_v0.2_small_1.py", line 1436, in <module>
+    _n2 = df_s2.count()
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/sql/dataframe.py", line 1240, in count
+  File "/opt/spark/python/lib/py4j-0.10.9.7-src.zip/py4j/java_gateway.py", line 1323, in __call__
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/errors/exceptions/captured.py", line 179, in deco
+  File "/opt/spark/python/lib/py4j-0.10.9.7-src.zip/py4j/protocol.py", line 328, in get_return_value
+py4j.protocol.Py4JJavaError: An error occurred while calling o122.count.
+: org.apache.spark.SparkException: Job aborted due to stage failure: Task 158 in stage 4.0 failed 4 times, most recent failure: Lost task 158.3 in stage 4.0 (TID 262) (node5.iisc.ac.in executor 1): org.apache.spark.SparkFileNotFoundException: File does not exist: hdfs://master.iisc.ac.in:9000/user/suhaskamath/warc_filename=CC-MAIN-20251204191828-20251204221828-00002.warc/part-00001-56f22686-6a8d-440d-a065-36ce513bad85.c000.snappy.parquet
+It is possible the underlying files have been updated. You can explicitly invalidate the cache in Spark by running 'REFRESH TABLE tableName' command in SQL or by recreating the Dataset/DataFrame involved.
+	at org.apache.spark.sql.errors.QueryExecutionErrors$.readCurrentFileNotFoundError(QueryExecutionErrors.scala:781)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.org$apache$spark$sql$execution$datasources$FileScanRDD$$anon$$readCurrentFile(FileScanRDD.scala:222)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.nextIterator(FileScanRDD.scala:282)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:131)
+	at org.apache.spark.sql.execution.FileSourceScanExec$$anon$1.hasNext(DataSourceScanExec.scala:593)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.columnartorow_nextBatch_0$(Unknown Source)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown Source)
+	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.ContextAwareIterator.hasNext(ContextAwareIterator.scala:39)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.sql.execution.python.BatchIterator.hasNext(ArrowEvalPythonExec.scala:38)
+	at org.apache.spark.sql.execution.python.BasicPythonArrowInput.writeIteratorToArrowStream(PythonArrowInput.scala:131)
+	at org.apache.spark.sql.execution.python.BasicPythonArrowInput.writeIteratorToArrowStream$(PythonArrowInput.scala:124)
+	at org.apache.spark.sql.execution.python.ArrowPythonRunner.writeIteratorToArrowStream(ArrowPythonRunner.scala:30)
+	at org.apache.spark.sql.execution.python.PythonArrowInput$$anon$1.$anonfun$writeIteratorToStream$1(PythonArrowInput.scala:96)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.sql.execution.python.PythonArrowInput$$anon$1.writeIteratorToStream(PythonArrowInput.scala:102)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.$anonfun$run$1(PythonRunner.scala:451)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.run(PythonRunner.scala:282)
+
+Driver stacktrace:
+	at org.apache.spark.scheduler.DAGScheduler.failJobAndIndependentStages(DAGScheduler.scala:2856)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2(DAGScheduler.scala:2792)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2$adapted(DAGScheduler.scala:2791)
+	at scala.collection.mutable.ResizableArray.foreach(ResizableArray.scala:62)
+	at scala.collection.mutable.ResizableArray.foreach$(ResizableArray.scala:55)
+	at scala.collection.mutable.ArrayBuffer.foreach(ArrayBuffer.scala:49)
+	at org.apache.spark.scheduler.DAGScheduler.abortStage(DAGScheduler.scala:2791)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1(DAGScheduler.scala:1247)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1$adapted(DAGScheduler.scala:1247)
+	at scala.Option.foreach(Option.scala:407)
+	at org.apache.spark.scheduler.DAGScheduler.handleTaskSetFailed(DAGScheduler.scala:1247)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.doOnReceive(DAGScheduler.scala:3060)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:2994)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:2983)
+	at org.apache.spark.util.EventLoop$$anon$1.run(EventLoop.scala:49)
+Caused by: org.apache.spark.SparkFileNotFoundException: File does not exist: hdfs://master.iisc.ac.in:9000/user/suhaskamath/warc_filename=CC-MAIN-20251204191828-20251204221828-00002.warc/part-00001-56f22686-6a8d-440d-a065-36ce513bad85.c000.snappy.parquet
+It is possible the underlying files have been updated. You can explicitly invalidate the cache in Spark by running 'REFRESH TABLE tableName' command in SQL or by recreating the Dataset/DataFrame involved.
+	at org.apache.spark.sql.errors.QueryExecutionErrors$.readCurrentFileNotFoundError(QueryExecutionErrors.scala:781)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.org$apache$spark$sql$execution$datasources$FileScanRDD$$anon$$readCurrentFile(FileScanRDD.scala:222)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.nextIterator(FileScanRDD.scala:282)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:131)
+	at org.apache.spark.sql.execution.FileSourceScanExec$$anon$1.hasNext(DataSourceScanExec.scala:593)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.columnartorow_nextBatch_0$(Unknown Source)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown Source)
+	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.ContextAwareIterator.hasNext(ContextAwareIterator.scala:39)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.sql.execution.python.BatchIterator.hasNext(ArrowEvalPythonExec.scala:38)
+	at org.apache.spark.sql.execution.python.BasicPythonArrowInput.writeIteratorToArrowStream(PythonArrowInput.scala:131)
+	at org.apache.spark.sql.execution.python.BasicPythonArrowInput.writeIteratorToArrowStream$(PythonArrowInput.scala:124)
+	at org.apache.spark.sql.execution.python.ArrowPythonRunner.writeIteratorToArrowStream(ArrowPythonRunner.scala:30)
+	at org.apache.spark.sql.execution.python.PythonArrowInput$$anon$1.$anonfun$writeIteratorToStream$1(PythonArrowInput.scala:96)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.sql.execution.python.PythonArrowInput$$anon$1.writeIteratorToStream(PythonArrowInput.scala:102)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.$anonfun$run$1(PythonRunner.scala:451)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.run(PythonRunner.scala:282)
+

@@ -1,0 +1,792 @@
+[rank1]:[W404 14:18:21.603736594 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 1]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank2]:[W404 14:18:29.428996356 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 2]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank3]:[W404 14:18:29.074960875 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 3]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank0]:[W404 14:18:50.474380456 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 0]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+node5:3498277:3498277 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node5:3498277:3498277 [0] NCCL INFO Bootstrap : Using eno1:192.168.1.6<0>
+node5:3498277:3498277 [0] NCCL INFO NET/Plugin: No plugin found (libnccl-net.so)
+node5:3498277:3498277 [0] NCCL INFO NET/Plugin: Plugin load returned 2 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-net.so
+node5:3498277:3498277 [0] NCCL INFO NET/Plugin: Using internal network plugin.
+node5:3498277:3498277 [0] NCCL INFO cudaDriverVersion 12040
+NCCL version 2.21.5+cuda12.4
+node7:3594988:3594988 [0] NCCL INFO cudaDriverVersion 12040
+node7:3594988:3594988 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node7:3594988:3594988 [0] NCCL INFO Bootstrap : Using eno1:192.168.1.8<0>
+node7:3594988:3594988 [0] NCCL INFO NET/Plugin: No plugin found (libnccl-net.so)
+node7:3594988:3594988 [0] NCCL INFO NET/Plugin: Plugin load returned 2 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-net.so
+node7:3594988:3594988 [0] NCCL INFO NET/Plugin: Using internal network plugin.
+node7:3594988:3595223 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node7:3594988:3595223 [0] NCCL INFO NET/IB : No device found.
+node7:3594988:3595223 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node7:3594988:3595223 [0] NCCL INFO NET/Socket : Using [0]eno1:192.168.1.8<0>
+node7:3594988:3595223 [0] NCCL INFO Using non-device net plugin version 0
+node7:3594988:3595223 [0] NCCL INFO Using network Socket
+node7:3594988:3595223 [0] NCCL INFO ncclCommInitRank comm 0xb001f80 rank 2 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0xc2eb1ae55caa2ca3 - Init START
+node7:3594988:3595223 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node7:3594988:3595223 [0] NCCL INFO comm 0xb001f80 rank 2 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node7:3594988:3595223 [0] NCCL INFO Trees [0] 1/3/-1->2->0 [1] -1/-1/-1->2->1
+node7:3594988:3595223 [0] NCCL INFO P2P Chunksize set to 131072
+node7:3594988:3595223 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [receive] via NET/Socket/0
+node7:3594988:3595223 [0] NCCL INFO Channel 01/0 : 1[0] -> 2[0] [receive] via NET/Socket/0
+node7:3594988:3595223 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [send] via NET/Socket/0
+node7:3594988:3595223 [0] NCCL INFO Channel 01/0 : 2[0] -> 3[0] [send] via NET/Socket/0
+node7:3594988:3595223 [0] NCCL INFO Connected all rings
+node7:3594988:3595223 [0] NCCL INFO Channel 00/0 : 0[0] -> 2[0] [receive] via NET/Socket/0
+node7:3594988:3595223 [0] NCCL INFO Channel 00/0 : 2[0] -> 0[0] [send] via NET/Socket/0
+node7:3594988:3595223 [0] NCCL INFO Channel 00/0 : 3[0] -> 2[0] [receive] via NET/Socket/0
+node7:3594988:3595223 [0] NCCL INFO Channel 00/0 : 2[0] -> 1[0] [send] via NET/Socket/0
+node7:3594988:3595223 [0] NCCL INFO Channel 01/0 : 2[0] -> 1[0] [send] via NET/Socket/0
+node7:3594988:3595223 [0] NCCL INFO Connected all trees
+node7:3594988:3595223 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node7:3594988:3595223 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node7:3594988:3595223 [0] NCCL INFO TUNER/Plugin: Plugin load returned 11 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-tuner.so
+node7:3594988:3595223 [0] NCCL INFO TUNER/Plugin: Using internal tuner plugin.
+node7:3594988:3595223 [0] NCCL INFO ncclCommInitRank comm 0xb001f80 rank 2 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0xc2eb1ae55caa2ca3 - Init COMPLETE
+node7:3594988:3595269 [0] NCCL INFO Using non-device net plugin version 0
+node7:3594988:3595269 [0] NCCL INFO Using network Socket
+node7:3594988:3595269 [0] NCCL INFO bootstrapSplit: comm 0xb20eb70 parent 0xb001f80 rank 2 nranks 4 color 116666945 key 2 prev 1 next 3 - DONE
+node7:3594988:3595269 [0] NCCL INFO ncclCommSplit comm 0xb20eb70 rank 2 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xb001f80 color 116666945 key 2 commId 0x7d6df8b96e5e0127 - Init START
+node7:3594988:3595269 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node7:3594988:3595269 [0] NCCL INFO comm 0xb20eb70 rank 2 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node7:3594988:3595269 [0] NCCL INFO Trees [0] 1/3/-1->2->0 [1] -1/-1/-1->2->1
+node7:3594988:3595269 [0] NCCL INFO P2P Chunksize set to 131072
+node7:3594988:3595269 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [receive] via NET/Socket/0
+node7:3594988:3595269 [0] NCCL INFO Channel 01/0 : 1[0] -> 2[0] [receive] via NET/Socket/0
+node6:3770040:3770040 [0] NCCL INFO cudaDriverVersion 12040
+node6:3770040:3770040 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node6:3770040:3770040 [0] NCCL INFO Bootstrap : Using eno1:192.168.1.7<0>
+node6:3770040:3770040 [0] NCCL INFO NET/Plugin: No plugin found (libnccl-net.so)
+node6:3770040:3770040 [0] NCCL INFO NET/Plugin: Plugin load returned 2 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-net.so
+node6:3770040:3770040 [0] NCCL INFO NET/Plugin: Using internal network plugin.
+node6:3770040:3770272 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node6:3770040:3770272 [0] NCCL INFO NET/IB : No device found.
+node6:3770040:3770272 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node6:3770040:3770272 [0] NCCL INFO NET/Socket : Using [0]eno1:192.168.1.7<0>
+node6:3770040:3770272 [0] NCCL INFO Using non-device net plugin version 0
+node6:3770040:3770272 [0] NCCL INFO Using network Socket
+node6:3770040:3770272 [0] NCCL INFO ncclCommInitRank comm 0xb9c9fc0 rank 1 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0xc2eb1ae55caa2ca3 - Init START
+node6:3770040:3770272 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node6:3770040:3770272 [0] NCCL INFO comm 0xb9c9fc0 rank 1 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node6:3770040:3770272 [0] NCCL INFO Trees [0] -1/-1/-1->1->2 [1] 2/0/-1->1->3
+node6:3770040:3770272 [0] NCCL INFO P2P Chunksize set to 131072
+node6:3770040:3770272 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+node6:3770040:3770272 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+node6:3770040:3770272 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [send] via NET/Socket/0
+node6:3770040:3770272 [0] NCCL INFO Channel 01/0 : 1[0] -> 2[0] [send] via NET/Socket/0
+node6:3770040:3770272 [0] NCCL INFO Connected all rings
+node6:3770040:3770272 [0] NCCL INFO Channel 01/0 : 3[0] -> 1[0] [receive] via NET/Socket/0
+node6:3770040:3770272 [0] NCCL INFO Channel 01/0 : 1[0] -> 3[0] [send] via NET/Socket/0
+node6:3770040:3770272 [0] NCCL INFO Channel 00/0 : 2[0] -> 1[0] [receive] via NET/Socket/0
+node6:3770040:3770272 [0] NCCL INFO Channel 01/0 : 2[0] -> 1[0] [receive] via NET/Socket/0
+node6:3770040:3770272 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [send] via NET/Socket/0
+node6:3770040:3770272 [0] NCCL INFO Connected all trees
+node6:3770040:3770272 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node6:3770040:3770272 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node6:3770040:3770272 [0] NCCL INFO TUNER/Plugin: Plugin load returned 11 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-tuner.so
+node6:3770040:3770272 [0] NCCL INFO TUNER/Plugin: Using internal tuner plugin.
+node6:3770040:3770272 [0] NCCL INFO ncclCommInitRank comm 0xb9c9fc0 rank 1 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0xc2eb1ae55caa2ca3 - Init COMPLETE
+node6:3770040:3770318 [0] NCCL INFO Using non-device net plugin version 0
+node6:3770040:3770318 [0] NCCL INFO Using network Socket
+node6:3770040:3770318 [0] NCCL INFO bootstrapSplit: comm 0xbbfcf00 parent 0xb9c9fc0 rank 1 nranks 4 color 116666945 key 1 prev 0 next 2 - DONE
+node6:3770040:3770318 [0] NCCL INFO ncclCommSplit comm 0xbbfcf00 rank 1 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xb9c9fc0 color 116666945 key 1 commId 0x7d6df8b96e5e0127 - Init START
+node6:3770040:3770318 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node6:3770040:3770318 [0] NCCL INFO comm 0xbbfcf00 rank 1 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node6:3770040:3770318 [0] NCCL INFO Trees [0] -1/-1/-1->1->2 [1] 2/0/-1->1->3
+node6:3770040:3770318 [0] NCCL INFO P2P Chunksize set to 131072
+node6:3770040:3770318 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+node6:3770040:3770318 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+node8:3001904:3001904 [0] NCCL INFO cudaDriverVersion 12040
+node8:3001904:3001904 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node8:3001904:3001904 [0] NCCL INFO Bootstrap : Using eno1:192.168.1.9<0>
+node8:3001904:3001904 [0] NCCL INFO NET/Plugin: No plugin found (libnccl-net.so)
+node8:3001904:3001904 [0] NCCL INFO NET/Plugin: Plugin load returned 2 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-net.so
+node8:3001904:3001904 [0] NCCL INFO NET/Plugin: Using internal network plugin.
+node8:3001904:3002133 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node8:3001904:3002133 [0] NCCL INFO NET/IB : No device found.
+node8:3001904:3002133 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node8:3001904:3002133 [0] NCCL INFO NET/Socket : Using [0]eno1:192.168.1.9<0>
+node8:3001904:3002133 [0] NCCL INFO Using non-device net plugin version 0
+node8:3001904:3002133 [0] NCCL INFO Using network Socket
+node8:3001904:3002133 [0] NCCL INFO ncclCommInitRank comm 0xaf3f480 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0xc2eb1ae55caa2ca3 - Init START
+node8:3001904:3002133 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node8:3001904:3002133 [0] NCCL INFO comm 0xaf3f480 rank 3 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node8:3001904:3002133 [0] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] 1/-1/-1->3->-1
+node8:3001904:3002133 [0] NCCL INFO P2P Chunksize set to 131072
+node8:3001904:3002133 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [receive] via NET/Socket/0
+node8:3001904:3002133 [0] NCCL INFO Channel 01/0 : 2[0] -> 3[0] [receive] via NET/Socket/0
+node8:3001904:3002133 [0] NCCL INFO Channel 00/0 : 3[0] -> 0[0] [send] via NET/Socket/0
+node8:3001904:3002133 [0] NCCL INFO Channel 01/0 : 3[0] -> 0[0] [send] via NET/Socket/0
+node8:3001904:3002133 [0] NCCL INFO Connected all rings
+node8:3001904:3002133 [0] NCCL INFO Channel 01/0 : 1[0] -> 3[0] [receive] via NET/Socket/0
+node8:3001904:3002133 [0] NCCL INFO Channel 01/0 : 3[0] -> 1[0] [send] via NET/Socket/0
+node8:3001904:3002133 [0] NCCL INFO Channel 00/0 : 3[0] -> 2[0] [send] via NET/Socket/0
+node8:3001904:3002133 [0] NCCL INFO Connected all trees
+node8:3001904:3002133 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node8:3001904:3002133 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node8:3001904:3002133 [0] NCCL INFO TUNER/Plugin: Plugin load returned 11 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-tuner.so
+node8:3001904:3002133 [0] NCCL INFO TUNER/Plugin: Using internal tuner plugin.
+node8:3001904:3002133 [0] NCCL INFO ncclCommInitRank comm 0xaf3f480 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0xc2eb1ae55caa2ca3 - Init COMPLETE
+node8:3001904:3002179 [0] NCCL INFO Using non-device net plugin version 0
+node8:3001904:3002179 [0] NCCL INFO Using network Socket
+node8:3001904:3002179 [0] NCCL INFO bootstrapSplit: comm 0xb1723c0 parent 0xaf3f480 rank 3 nranks 4 color 116666945 key 3 prev 2 next 0 - DONE
+node8:3001904:3002179 [0] NCCL INFO ncclCommSplit comm 0xb1723c0 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xaf3f480 color 116666945 key 3 commId 0x7d6df8b96e5e0127 - Init START
+node8:3001904:3002179 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node8:3001904:3002179 [0] NCCL INFO comm 0xb1723c0 rank 3 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node8:3001904:3002179 [0] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] 1/-1/-1->3->-1
+node8:3001904:3002179 [0] NCCL INFO P2P Chunksize set to 131072
+node8:3001904:3002179 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [receive] via NET/Socket/0
+node8:3001904:3002179 [0] NCCL INFO Channel 01/0 : 2[0] -> 3[0] [receive] via NET/Socket/0
+node8:3001904:3002179 [0] NCCL INFO Channel 00/0 : 3[0] -> 0[0] [send] via NET/Socket/0
+node8:3001904:3002179 [0] NCCL INFO Channel 01/0 : 3[0] -> 0[0] [send] via NET/Socket/0
+node8:3001904:3002179 [0] NCCL INFO Connected all rings
+node5:3498277:3498540 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node5:3498277:3498540 [0] NCCL INFO NET/IB : No device found.
+node5:3498277:3498540 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node5:3498277:3498540 [0] NCCL INFO NET/Socket : Using [0]eno1:192.168.1.6<0>
+node5:3498277:3498540 [0] NCCL INFO Using non-device net plugin version 0
+node5:3498277:3498540 [0] NCCL INFO Using network Socket
+node5:3498277:3498540 [0] NCCL INFO ncclCommInitRank comm 0xc749c70 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0xc2eb1ae55caa2ca3 - Init START
+node5:3498277:3498540 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node5:3498277:3498540 [0] NCCL INFO comm 0xc749c70 rank 0 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node5:3498277:3498540 [0] NCCL INFO Channel 00/02 :    0   1   2   3
+node5:3498277:3498540 [0] NCCL INFO Channel 01/02 :    0   1   2   3
+node5:3498277:3498540 [0] NCCL INFO Trees [0] 2/-1/-1->0->-1 [1] -1/-1/-1->0->1
+node5:3498277:3498540 [0] NCCL INFO P2P Chunksize set to 131072
+node5:3498277:3498540 [0] NCCL INFO Channel 00/0 : 3[0] -> 0[0] [receive] via NET/Socket/0
+node5:3498277:3498540 [0] NCCL INFO Channel 01/0 : 3[0] -> 0[0] [receive] via NET/Socket/0
+node5:3498277:3498540 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+node5:3498277:3498540 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+node5:3498277:3498540 [0] NCCL INFO Connected all rings
+node5:3498277:3498540 [0] NCCL INFO Channel 00/0 : 2[0] -> 0[0] [receive] via NET/Socket/0
+node5:3498277:3498540 [0] NCCL INFO Channel 00/0 : 0[0] -> 2[0] [send] via NET/Socket/0
+node5:3498277:3498540 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [receive] via NET/Socket/0
+node5:3498277:3498540 [0] NCCL INFO Connected all trees
+node5:3498277:3498540 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node5:3498277:3498540 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node5:3498277:3498540 [0] NCCL INFO TUNER/Plugin: Plugin load returned 11 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-tuner.so
+node5:3498277:3498540 [0] NCCL INFO TUNER/Plugin: Using internal tuner plugin.
+node5:3498277:3498540 [0] NCCL INFO ncclCommInitRank comm 0xc749c70 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0xc2eb1ae55caa2ca3 - Init COMPLETE
+node5:3498277:3498588 [0] NCCL INFO Using non-device net plugin version 0
+node5:3498277:3498588 [0] NCCL INFO Using network Socket
+node5:3498277:3498588 [0] NCCL INFO bootstrapSplit: comm 0xc97d140 parent 0xc749c70 rank 0 nranks 4 color 116666945 key 0 prev 3 next 1 - DONE
+node5:3498277:3498588 [0] NCCL INFO ncclCommSplit comm 0xc97d140 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xc749c70 color 116666945 key 0 commId 0x7d6df8b96e5e0127 - Init START
+node5:3498277:3498588 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node5:3498277:3498588 [0] NCCL INFO comm 0xc97d140 rank 0 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node5:3498277:3498588 [0] NCCL INFO Channel 00/02 :    0   1   2   3
+node5:3498277:3498588 [0] NCCL INFO Channel 01/02 :    0   1   2   3
+node5:3498277:3498588 [0] NCCL INFO Trees [0] 2/-1/-1->0->-1 [1] -1/-1/-1->0->1
+node5:3498277:3498588 [0] NCCL INFO P2P Chunksize set to 131072
+node5:3498277:3498588 [0] NCCL INFO Channel 00/0 : 3[0] -> 0[0] [receive] via NET/Socket/0
+node5:3498277:3498588 [0] NCCL INFO Channel 01/0 : 3[0] -> 0[0] [receive] via NET/Socket/0
+node5:3498277:3498588 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+node5:3498277:3498588 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+node5:3498277:3498588 [0] NCCL INFO Connected all rings
+node5:3498277:3498588 [0] NCCL INFO Channel 00/0 : 2[0] -> 0[0] [receive] via NET/Socket/0
+node5:3498277:3498588 [0] NCCL INFO Channel 00/0 : 0[0] -> 2[0] [send] via NET/Socket/0
+node5:3498277:3498588 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [receive] via NET/Socket/0
+node5:3498277:3498588 [0] NCCLMASTER_ADDR: node5
+INIT DONE: node5.iisc.ac.in rank 0
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+
+>>> Starting training for ZeRO Stage 0
+node6:3770040:3770318 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [send] via NET/SMASTER_ADDR: node5
+INIT DONE: node6.iisc.ac.in rank 1
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+node7:3594988:3595269 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [send] via NET/SockMASTER_ADDR: node5
+INIT DONE: node7 rank 2
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+node8:3001904:3002179 [0] MASTER_ADDR: node5
+INIT DONE: node8 rank 3
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+You may ignore this warning if your `pad_token_id` (50256) is identical to the `bos_token_id` (50256), `eos_token_id` (50256), or the `sep_token_id` (None), and your input is not padded.
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+You may ignore this warning if your `pad_token_id` (50256) is identical to the `bos_token_id` (50256), `eos_token_id` (50256), or the `sep_token_id` (None), and your input is not padded.
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+You may ignore this warning if your `pad_token_id` (50256) is identical to the `bos_token_id` (50256), `eos_token_id` (50256), or the `sep_token_id` (None), and your input is not padded.
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+You may ignore this warning if your `pad_token_id` (50256) is identical to the `bos_token_id` (50256), `eos_token_id` (50256), or the `sep_token_id` (None), and your input is not padded.
+[ZeRO-0] step=50 loss_local=10.4779 throughput_tokens_per_s=22143.06
+[ZeRO-0] step=100 loss_local=10.1866 throughput_tokens_per_s=22635.99
+[ZeRO-0] step=150 loss_local=10.0020 throughput_tokens_per_s=22805.75
+[ZeRO-0] step=200 loss_local=9.8387 throughput_tokens_per_s=22070.62
+[ZeRO-0] step=250 loss_local=9.6974 throughput_tokens_per_s=22279.59
+[ZeRO-0] step=300 loss_local=9.5791 throughput_tokens_per_s=22420.24
+[ZeRO-0] step=350 loss_local=9.4731 throughput_tokens_per_s=22522.20
+[ZeRO-0] step=400 loss_local=9.3863 throughput_tokens_per_s=22191.21
+[ZeRO-0] step=450 loss_local=9.3096 throughput_tokens_per_s=22294.10
+[ZeRO-0] step=500 loss_local=9.2518 throughput_tokens_per_s=22376.96
+[ZeRO-0] step=550 loss_local=9.1928 throughput_tokens_per_s=22442.30
+[ZeRO-0] step=600 loss_local=9.1374 throughput_tokens_per_s=22228.62
+[ZeRO-0] step=650 loss_local=9.0929 throughput_tokens_per_s=22296.26
+[ZeRO-0] step=700 loss_local=9.0512 throughput_tokens_per_s=22355.13
+[ZeRO-0] step=750 loss_local=9.0108 throughput_tokens_per_s=22406.51
+[ZeRO-0] step=800 loss_local=8.9712 throughput_tokens_per_s=22248.30
+[ZeRO-0] step=850 loss_local=8.9420 throughput_tokens_per_s=22299.52
+[ZeRO-0] step=900 loss_local=8.9162 throughput_tokens_per_s=22345.18
+[ZeRO-0] step=950 loss_local=8.8872 throughput_tokens_per_s=22386.14
+[ZeRO-0] step=1000 loss_local=8.8613 throughput_tokens_per_s=22260.73
+[ZeRO-0] step=1050 loss_local=8.8317 throughput_tokens_per_s=21189.48
+[ZeRO-0] step=1100 loss_local=8.8089 throughput_tokens_per_s=21271.54
+[ZeRO-0] step=1150 loss_local=8.7865 throughput_tokens_per_s=21346.90
+[ZeRO-0] step=1200 loss_local=8.7663 throughput_tokens_per_s=21292.85
+[ZeRO-0] step=1250 loss_local=8.7448 throughput_tokens_per_s=21361.39
+[ZeRO-0] step=1300 loss_local=8.7244 throughput_tokens_per_s=21425.02
+[ZeRO-0] step=1350 loss_local=8.7026 throughput_tokens_per_s=21484.28
+[ZeRO-0] step=1400 loss_local=8.6877 throughput_tokens_per_s=21432.38
+[ZeRO-0] step=1450 loss_local=8.6710 throughput_tokens_per_s=21487.42
+[ZeRO-0] step=1500 loss_local=8.6532 throughput_tokens_per_s=21539.03
+[ZeRO-0] step=1550 loss_local=8.6414 throughput_tokens_per_s=21587.51
+[ZeRO-0] step=1600 loss_local=8.6297 throughput_tokens_per_s=21538.42
+[ZeRO-0] step=1650 loss_local=8.6175 throughput_tokens_per_s=21583.94
+[ZeRO-0] step=1700 loss_local=8.6046 throughput_tokens_per_s=21626.93
+[ZeRO-0] step=1750 loss_local=8.5906 throughput_tokens_per_s=21667.70
+[ZeRO-0] step=1800 loss_local=8.5798 throughput_tokens_per_s=21621.47
+[ZeRO-0] step=1850 loss_local=8.5688 throughput_tokens_per_s=21660.07
+[ZeRO-0] step=1900 loss_local=8.5590 throughput_tokens_per_s=21696.75
+[ZeRO-0] step=1950 loss_local=8.5484 throughput_tokens_per_s=21731.74
+[ZeRO-0] step=2000 loss_local=8.5366 throughput_tokens_per_s=21688.30
+[ZeRO-0] step=2050 loss_local=8.5263 throughput_tokens_per_s=21129.65
+[ZeRO-0] step=2100 loss_local=8.5150 throughput_tokens_per_s=21173.43
+[ZeRO-0] step=2150 loss_local=8.5051 throughput_tokens_per_s=21215.30
+[ZeRO-0] step=2200 loss_local=8.4980 throughput_tokens_per_s=21188.55
+[ZeRO-0] step=2250 loss_local=8.4881 throughput_tokens_per_s=21228.55
+[ZeRO-0] step=2300 loss_local=8.4817 throughput_tokens_per_s=21266.90
+[ZeRO-0] step=2350 loss_local=8.4730 throughput_tokens_per_s=21303.82
+[ZeRO-0] step=2400 loss_local=8.4634 throughput_tokens_per_s=21277.80
+[ZeRO-0] step=2450 loss_local=8.4557 throughput_tokens_per_s=21313.04
+[ZeRO-0] step=2500 loss_local=8.4505 throughput_tokens_per_s=21346.95
+[ZeRO-0] step=2550 loss_local=8.4437 throughput_tokens_per_s=21379.64
+[ZeRO-0] step=2600 loss_local=8.4363 throughput_tokens_per_s=21353.91
+[ZeRO-0] step=2650 loss_local=8.4300 throughput_tokens_per_s=21385.26
+[ZeRO-0] step=2700 loss_local=8.4242 throughput_tokens_per_s=21415.52
+[ZeRO-0] step=2750 loss_local=8.4188 throughput_tokens_per_s=21444.80
+[ZeRO-0] step=2800 loss_local=8.4151 throughput_tokens_per_s=21419.64
+[ZeRO-0] step=2850 loss_local=8.4091 throughput_tokens_per_s=21447.79
+[ZeRO-0] step=2900 loss_local=8.4034 throughput_tokens_per_s=21475.06
+[ZeRO-0] step=2950 loss_local=8.3995 throughput_tokens_per_s=21501.41
+[ZeRO-0] step=3000 loss_local=8.3942 throughput_tokens_per_s=21476.86
+[ZeRO-0] step=3050 loss_local=8.3896 throughput_tokens_per_s=21183.20
+[ZeRO-0] step=3100 loss_local=8.3865 throughput_tokens_per_s=21212.37
+[ZeRO-0] step=3150 loss_local=8.3829 throughput_tokens_per_s=21240.66
+[ZeRO-0] step=3200 loss_local=8.3793 throughput_tokens_per_s=21222.28
+[ZeRO-0] step=3250 loss_local=8.3757 throughput_tokens_per_s=21249.62
+[ZeRO-0] step=3300 loss_local=8.3725 throughput_tokens_per_s=21276.21
+[ZeRO-0] step=3350 loss_local=8.3695 throughput_tokens_per_s=21302.04
+[ZeRO-0] step=3400 loss_local=8.3668 throughput_tokens_per_s=21283.74
+[ZeRO-0] step=3450 loss_local=8.3640 throughput_tokens_per_s=21308.73
+[ZeRO-0] step=3500 loss_local=8.3623 throughput_tokens_per_s=21333.04
+[ZeRO-0] step=3550 loss_local=8.3606 throughput_tokens_per_s=21356.76
+[ZeRO-0] step=3600 loss_local=8.3585 throughput_tokens_per_s=21338.57
+[ZeRO-0] step=3650 loss_local=8.3569 throughput_tokens_per_s=21361.55
+[ZeRO-0] step=3700 loss_local=8.3544 throughput_tokens_per_s=21383.93
+[ZeRO-0] step=3750 loss_local=8.3526 throughput_tokens_per_s=21405.74
+[ZeRO-0] step=3800 loss_local=8.3512 throughput_tokens_per_s=21387.79
+[ZeRO-0] step=3850 loss_local=8.3507 throughput_tokens_per_s=21409.01
+[ZeRO-0] step=3900 loss_local=8.3491 throughput_tokens_per_s=21429.70
+[ZeRO-0] step=3950 loss_local=8.3472 throughput_tokens_per_s=21449.87
+[ZeRO-0] step=4000 loss_local=8.3456 throughput_tokens_per_s=21432.17
+[ZeRO-0] step=4050 loss_local=8.3463 throughput_tokens_per_s=21189.78
+[ZeRO-0] step=4100 loss_local=8.3463 throughput_tokens_per_s=21211.75
+[ZeRO-0] step=4150 loss_local=8.3449 throughput_tokens_per_s=21233.25
+[ZeRO-0] step=4200 loss_local=8.3431 throughput_tokens_per_s=21219.33
+[ZeRO-0] step=4250 loss_local=8.3429 throughput_tokens_per_s=21240.23
+[ZeRO-0] step=4300 loss_local=8.3437 throughput_tokens_per_s=21260.70
+[ZeRO-0] step=4350 loss_local=8.3435 throughput_tokens_per_s=21280.72
+[ZeRO-0] step=4400 loss_local=8.3426 throughput_tokens_per_s=21266.85
+[ZeRO-0] step=4450 loss_local=8.3428 throughput_tokens_per_s=21286.38
+[ZeRO-0] step=4500 loss_local=8.3436 throughput_tokens_per_s=21305.49
+[ZeRO-0] step=4550 loss_local=8.3446 throughput_tokens_per_s=21324.24
+[ZeRO-0] step=4600 loss_local=8.3451 throughput_tokens_per_s=21310.44
+[ZeRO-0] step=4650 loss_local=8.3466 throughput_tokens_per_s=21328.71
+[ZeRO-0] step=4700 loss_local=8.3480 throughput_tokens_per_s=21346.69
+[ZeRO-0] step=4750 loss_local=8.3498 throughput_tokens_per_s=21364.24
+[ZeRO-0] step=4800 loss_local=8.3521 throughput_tokens_per_s=21350.56
+[ZeRO-0] step=4850 loss_local=8.3547 throughput_tokens_per_s=21367.73
+[ZeRO-0] step=4900 loss_local=8.3567 throughput_tokens_per_s=21384.60
+[ZeRO-0] step=4950 loss_local=8.3579 throughput_tokens_per_s=21401.12
+[ZeRO-0] step=5000 loss_local=8.3614 throughput_tokens_per_s=21387.54
+[ZeRO-0] step=5050 loss_local=8.3631 throughput_tokens_per_s=21189.39
+[ZeRO-0] step=5100 loss_local=8.3646 throughput_tokens_per_s=21207.04
+[ZeRO-0] step=5150 loss_local=8.3662 throughput_tokens_per_s=21224.38
+[ZeRO-0] step=5200 loss_local=8.3687 throughput_tokens_per_s=21213.22
+[ZeRO-0] step=5250 loss_local=8.3713 throughput_tokens_per_s=21230.18
+[ZeRO-0] step=5300 loss_local=8.3740 throughput_tokens_per_s=21246.86
+[ZeRO-0] step=5350 loss_local=8.3756 throughput_tokens_per_s=21263.24
+[ZeRO-0] step=5400 loss_local=8.3787 throughput_tokens_per_s=21252.09
+[ZeRO-0] step=5450 loss_local=8.3807 throughput_tokens_per_s=21268.13
+[ZeRO-0] step=5500 loss_local=8.3837 throughput_tokens_per_s=21283.92
+[ZeRO-0] step=5550 loss_local=8.3873 throughput_tokens_per_s=21299.42
+[ZeRO-0] step=5600 loss_local=8.3908 throughput_tokens_per_s=21288.31
+[ZeRO-0] step=5650 loss_local=8.3934 throughput_tokens_per_s=21303.52
+[ZeRO-0] step=5700 loss_local=8.3969 throughput_tokens_per_s=21318.45
+[ZeRO-0] step=5750 loss_local=8.4006 throughput_tokens_per_s=21333.18
+[ZeRO-0] step=5800 loss_local=8.4039 throughput_tokens_per_s=21322.13
+[ZeRO-0] step=5850 loss_local=8.4075 throughput_tokens_per_s=21336.55
+[ZeRO-0] step=5900 loss_local=8.4108 throughput_tokens_per_s=21350.75
+[ZeRO-0] step=5950 loss_local=8.4156 throughput_tokens_per_s=21364.70
+[ZeRO-0] step=6000 loss_local=8.4194 throughput_tokens_per_s=21353.71
+[ZeRO-0] step=6050 loss_local=8.4234 throughput_tokens_per_s=21186.27
+[ZeRO-0] step=6100 loss_local=8.4286 throughput_tokens_per_s=21201.04
+[ZeRO-0] step=6150 loss_local=8.4337 throughput_tokens_per_s=21215.57
+[ZeRO-0] step=6200 loss_local=8.4384 throughput_tokens_per_s=21206.29
+[ZeRO-0] step=6250 loss_local=8.4422 throughput_tokens_per_s=21220.57
+[ZeRO-0] step=6300 loss_local=8.4464 throughput_tokens_per_s=21234.65
+[ZeRO-0] step=6350 loss_local=8.4515 throughput_tokens_per_s=21248.51
+[ZeRO-0] step=6400 loss_local=8.4578 throughput_tokens_per_s=21239.22
+[ZeRO-0] step=6450 loss_local=8.4629 throughput_tokens_per_s=21252.87
+[ZeRO-0] step=6500 loss_local=8.4674 throughput_tokens_per_s=21266.30
+[ZeRO-0] step=6550 loss_local=8.4725 throughput_tokens_per_s=21279.55
+[ZeRO-0] step=6600 loss_local=8.4768 throughput_tokens_per_s=21270.28
+[ZeRO-0] step=6650 loss_local=8.4827 throughput_tokens_per_s=21283.27
+[ZeRO-0] step=6700 loss_local=8.4884 throughput_tokens_per_s=21296.13
+[ZeRO-0] step=6750 loss_local=8.4943 throughput_tokens_per_s=21308.80
+[ZeRO-0] step=6800 loss_local=8.4999 throughput_tokens_per_s=21299.54
+[ZeRO-0] step=6850 loss_local=8.5041 throughput_tokens_per_s=21312.01
+[ZeRO-0] step=6900 loss_local=8.5089 throughput_tokens_per_s=21324.29
+[ZeRO-0] step=6950 loss_local=8.5143 throughput_tokens_per_s=21336.42
+[ZeRO-0] step=7000 loss_local=8.5205 throughput_tokens_per_s=21327.24
+[ZeRO-0] step=7050 loss_local=8.5258 throughput_tokens_per_s=21187.94
+[ZeRO-0] step=7100 loss_local=8.5304 throughput_tokens_per_s=21200.60
+[ZeRO-0] step=7150 loss_local=8.5349 throughput_tokens_per_s=21213.08
+[ZeRO-0] step=7200 loss_local=8.5407 throughput_tokens_per_s=21205.08
+[ZeRO-0] step=7250 loss_local=8.5467 throughput_tokens_per_s=21217.38
+[ZeRO-0] step=7300 loss_local=8.5542 throughput_tokens_per_s=21229.50
+[ZeRO-0] step=7350 loss_local=8.5632 throughput_tokens_per_s=21241.50
+[ZeRO-0] step=7400 loss_local=8.5713 throughput_tokens_per_s=21233.50
+[ZeRO-0] step=7450 loss_local=8.5800 throughput_tokens_per_s=21245.29
+[ZeRO-0] step=7500 loss_local=8.5890 throughput_tokens_per_s=21256.95
+[ZeRO-0] step=7550 loss_local=8.5966 throughput_tokens_per_s=21268.45
+[ZeRO-0] step=7600 loss_local=8.6047 throughput_tokens_per_s=21260.47
+[ZeRO-0] step=7650 loss_local=8.6118 throughput_tokens_per_s=21271.83
+[ZeRO-0] step=7700 loss_local=8.6192 throughput_tokens_per_s=21283.02
+[ZeRO-0] step=7750 loss_local=8.6282 throughput_tokens_per_s=21294.12
+[ZeRO-0] step=7800 loss_local=8.6348 throughput_tokens_per_s=21286.16
+[ZeRO-0] step=7850 loss_local=8.6405 throughput_tokens_per_s=21297.08
+[ZeRO-0] step=7900 loss_local=8.6477 throughput_tokens_per_s=21307.88
+[ZeRO-0] step=7950 loss_local=8.6544 throughput_tokens_per_s=21318.55
+[ZeRO-0] step=8000 loss_local=8.6603 throughput_tokens_per_s=21310.62
+[ZeRO-0] step=8050 loss_local=8.6670 throughput_tokens_per_s=21185.69
+[ZeRO-0] step=8100 loss_local=8.6747 throughput_tokens_per_s=21196.81
+[ZeRO-0] step=8150 loss_local=8.6818 throughput_tokens_per_s=21207.77
+[ZeRO-0] step=8200 loss_local=8.6890 throughput_tokens_per_s=21200.79
+[ZeRO-0] step=8250 loss_local=8.6962 throughput_tokens_per_s=21211.64
+[ZeRO-0] step=8300 loss_local=8.7030 throughput_tokens_per_s=21222.35
+[ZeRO-0] step=8350 loss_local=8.7099 throughput_tokens_per_s=21232.97
+[ZeRO-0] step=8400 loss_local=8.7167 throughput_tokens_per_s=21226.00
+[ZeRO-0] step=8450 loss_local=8.7244 throughput_tokens_per_s=21236.46
+[ZeRO-0] step=8500 loss_local=8.7323 throughput_tokens_per_s=21246.82
+[ZeRO-0] step=8550 loss_local=8.7398 throughput_tokens_per_s=21257.05
+[ZeRO-0] step=8600 loss_local=8.7488 throughput_tokens_per_s=21250.10
+[ZeRO-0] step=8650 loss_local=8.7563 throughput_tokens_per_s=21260.21
+[ZeRO-0] step=8700 loss_local=8.7632 throughput_tokens_per_s=21270.20
+[ZeRO-0] step=8750 loss_local=8.7703 throughput_tokens_per_s=21280.11
+[ZeRO-0] step=8800 loss_local=8.7769 throughput_tokens_per_s=21273.14
+[ZeRO-0] step=8850 loss_local=8.7846 throughput_tokens_per_s=21282.89
+[ZeRO-0] step=8900 loss_local=8.7922 throughput_tokens_per_s=21292.57
+[ZeRO-0] step=8950 loss_local=8.7989 throughput_tokens_per_s=21302.13
+[ZeRO-0] step=9000 loss_local=8.8072 throughput_tokens_per_s=21295.21
+[ZeRO-0] step=9050 loss_local=8.8132 throughput_tokens_per_s=21185.05
+[ZeRO-0] step=9100 loss_local=8.8203 throughput_tokens_per_s=21194.99
+[ZeRO-0] step=9150 loss_local=8.8274 throughput_tokens_per_s=21204.83
+[ZeRO-0] step=9200 loss_local=8.8344 throughput_tokens_per_s=21198.67
+[ZeRO-0] step=9250 loss_local=8.8435 throughput_tokens_per_s=21208.39
+[ZeRO-0] step=9300 loss_local=8.8511 throughput_tokens_per_s=21218.01
+[ZeRO-0] step=9350 loss_local=8.8588 throughput_tokens_per_s=21227.53
+[ZeRO-0] step=9400 loss_local=8.8666 throughput_tokens_per_s=21221.37
+[ZeRO-0] step=9450 loss_local=8.8733 throughput_tokens_per_s=21230.79
+[ZeRO-0] step=9500 loss_local=8.8810 throughput_tokens_per_s=21240.09
+[ZeRO-0] step=9550 loss_local=8.8884 throughput_tokens_per_s=21249.33
+[ZeRO-0] step=9600 loss_local=8.8963 throughput_tokens_per_s=21243.13
+[ZeRO-0] step=9650 loss_local=8.9039 throughput_tokens_per_s=21252.25
+[ZeRO-0] step=9700 loss_local=8.9118 throughput_tokens_per_s=21261.27
+[ZeRO-0] step=9750 loss_local=8.9191 throughput_tokens_per_s=21270.22
+[ZeRO-0] step=9800 loss_local=8.9276 throughput_tokens_per_s=21264.07
+[ZeRO-0] step=9850 loss_local=8.9358 throughput_tokens_per_s=21272.91
+[ZeRO-0] step=9900 loss_local=8.9429 throughput_tokens_per_s=21281.66
+[ZeRO-0] step=9950 loss_local=8.9508 throughput_tokens_per_s=21290.34
+[ZeRO-0] step=10000 loss_local=8.9581 throughput_tokens_per_s=21284.18
+[ZeRO-0] step=10050 loss_local=8.9656 throughput_tokens_per_s=21181.40
+[ZeRO-0] step=10100 loss_local=8.9731 throughput_tokens_per_s=21190.35
+[ZeRO-0] step=10150 loss_local=8.9812 throughput_tokens_per_s=21199.19
+[ZeRO-0] step=10200 loss_local=8.9892 throughput_tokens_per_s=21193.65
+[ZeRO-0] step=10250 loss_local=8.9969 throughput_tokens_per_s=21202.40
+[ZeRO-0] step=10300 loss_local=9.0046 throughput_tokens_per_s=21211.10
+[ZeRO-0] step=10350 loss_local=9.0132 throughput_tokens_per_s=21219.70
+[ZeRO-0] step=10400 loss_local=9.0201 throughput_tokens_per_s=21214.14
+[ZeRO-0] step=10450 loss_local=9.0280 throughput_tokens_per_s=21222.62
+[ZeRO-0] step=10500 loss_local=9.0358 throughput_tokens_per_s=21231.04
+[ZeRO-0] step=10550 loss_local=9.0437 throughput_tokens_per_s=21239.40
+[ZeRO-0] step=10600 loss_local=9.0524 throughput_tokens_per_s=21233.85
+[ZeRO-0] step=10650 loss_local=9.0601 throughput_tokens_per_s=21242.12
+[ZeRO-0] step=10700 loss_local=9.0683 throughput_tokens_per_s=21250.30
+[ZeRO-0] step=10750 loss_local=9.0765 throughput_tokens_per_s=21258.43
+[ZeRO-0] step=10800 loss_local=9.0853 throughput_tokens_per_s=21252.88
+[ZeRO-0] step=10850 loss_local=9.0931 throughput_tokens_per_s=21260.93
+[ZeRO-0] step=10900 loss_local=9.1011 throughput_tokens_per_s=21268.90
+[ZeRO-0] step=10950 loss_local=9.1091 throughput_tokens_per_s=21276.80
+[ZeRO-0] step=11000 loss_local=9.1175 throughput_tokens_per_s=21271.25
+[ZeRO-0] step=11050 loss_local=9.1260 throughput_tokens_per_s=21177.68
+[ZeRO-0] step=11100 loss_local=9.1342 throughput_tokens_per_s=21185.85
+[ZeRO-0] step=11150 loss_local=9.1426 throughput_tokens_per_s=21193.96
+[ZeRO-0] step=11200 loss_local=9.1520 throughput_tokens_per_s=21188.93
+[ZeRO-0] step=11250 loss_local=9.1602 throughput_tokens_per_s=21196.95
+[ZeRO-0] step=11300 loss_local=9.1677 throughput_tokens_per_s=21204.91
+[ZeRO-0] step=11350 loss_local=9.1753 throughput_tokens_per_s=21212.79
+[ZeRO-0] step=11400 loss_local=9.1834 throughput_tokens_per_s=21207.77
+[ZeRO-0] step=11450 loss_local=9.1917 throughput_tokens_per_s=21215.48
+[ZeRO-0] step=11500 loss_local=9.2002 throughput_tokens_per_s=21223.16
+[ZeRO-0] step=11550 loss_local=9.2092 throughput_tokens_per_s=21230.84
+[ZeRO-0] step=11600 loss_local=9.2183 throughput_tokens_per_s=21225.82
+[ZeRO-0] step=11650 loss_local=9.2256 throughput_tokens_per_s=21233.43
+[ZeRO-0] step=11700 loss_local=9.2337 throughput_tokens_per_s=21240.98
+[ZeRO-0] step=11750 loss_local=9.2412 throughput_tokens_per_s=21248.47
+[ZeRO-0] step=11800 loss_local=9.2505 throughput_tokens_per_s=21243.45
+[ZeRO-0] step=11850 loss_local=9.2587 throughput_tokens_per_s=21250.84
+[ZeRO-0] step=11900 loss_local=9.2678 throughput_tokens_per_s=21258.20
+[ZeRO-0] step=11950 loss_local=9.2758 throughput_tokens_per_s=21265.50
+[ZeRO-0] step=12000 loss_local=9.2836 throughput_tokens_per_s=21260.48
+[ZeRO-0] step=12050 loss_local=9.2933 throughput_tokens_per_s=21189.26
+[ZeRO-0] step=12100 loss_local=9.3020 throughput_tokens_per_s=21196.68
+[ZeRO-0] step=12150 loss_local=9.3105 throughput_tokens_per_s=21204.07
+[ZeRO-0] step=12200 loss_local=9.3193 throughput_tokens_per_s=21199.41
+[ZeRO-0] step=12250 loss_local=9.3280 throughput_tokens_per_s=21206.72
+[ZeRO-0] step=12300 loss_local=9.3362 throughput_tokens_per_s=21213.98
+[ZeRO-0] step=12350 loss_local=9.3448 throughput_tokens_per_s=21221.18
+[ZeRO-0] step=12400 loss_local=9.3525 throughput_tokens_per_s=21216.52
+[ZeRO-0] step=12450 loss_local=9.3617 throughput_tokens_per_s=21223.63
+[ZeRO-0] step=12500 loss_local=9.3698 throughput_tokens_per_s=21230.72
+[ZeRO-0] step=12550 loss_local=9.3794 throughput_tokens_per_s=21237.75
+[ZeRO-0] step=12600 loss_local=9.3885 throughput_tokens_per_s=21233.09
+[ZeRO-0] step=12650 loss_local=9.3974 throughput_tokens_per_s=21240.06
+[ZeRO-0] step=12700 loss_local=9.4071 throughput_tokens_per_s=21246.97
+[ZeRO-0] step=12750 loss_local=9.4156 throughput_tokens_per_s=21253.84
+[ZeRO-0] step=12800 loss_local=9.4242 throughput_tokens_per_s=21249.18
+[ZeRO-0] step=12850 loss_local=9.4328 throughput_tokens_per_s=21255.99
+[ZeRO-0] step=12900 loss_local=9.4429 throughput_tokens_per_s=21262.74
+[ZeRO-0] step=12950 loss_local=9.4521 throughput_tokens_per_s=21269.45
+[ZeRO-0] step=13000 loss_local=9.4607 throughput_tokens_per_s=21264.81
+[ZeRO-0] step=13050 loss_local=9.4693 throughput_tokens_per_s=21198.03
+[ZeRO-0] step=13100 loss_local=9.4780 throughput_tokens_per_s=21204.89
+[ZeRO-0] step=13150 loss_local=9.4875 throughput_tokens_per_s=21211.69
+[ZeRO-0] step=13200 loss_local=9.4965 throughput_tokens_per_s=21207.36
+[ZeRO-0] step=13250 loss_local=9.5050 throughput_tokens_per_s=21214.11
+[ZeRO-0] step=13300 loss_local=9.5139 throughput_tokens_per_s=21220.79
+[ZeRO-0] step=13350 loss_local=9.5233 throughput_tokens_per_s=21227.43
+[ZeRO-0] step=13400 loss_local=9.5323 throughput_tokens_per_s=21223.10
+[ZeRO-0] step=13450 loss_local=9.5417 throughput_tokens_per_s=21229.68
+[ZeRO-0] step=13500 loss_local=9.5513 throughput_tokens_per_s=21236.22
+[ZeRO-0] step=13550 loss_local=9.5609 throughput_tokens_per_s=21242.73
+[ZeRO-0] step=13600 loss_local=9.5711 throughput_tokens_per_s=21238.40
+[ZeRO-0] step=13650 loss_local=9.5810 throughput_tokens_per_s=21244.85
+[ZeRO-0] step=13700 loss_local=9.5908 throughput_tokens_per_s=21251.25
+[ZeRO-0] step=13750 loss_local=9.6011 throughput_tokens_per_s=21257.62
+[ZeRO-0] step=13800 loss_local=9.6098 throughput_tokens_per_s=21253.29
+[ZeRO-0] step=13850 loss_local=9.6186 throughput_tokens_per_s=21259.59
+[ZeRO-0] step=13900 loss_local=9.6277 throughput_tokens_per_s=21265.85
+[ZeRO-0] step=13950 loss_local=9.6370 throughput_tokens_per_s=21272.08
+[ZeRO-0] step=14000 loss_local=9.6468 throughput_tokens_per_s=21267.76
+[ZeRO-0] step=14050 loss_local=9.6564 throughput_tokens_per_s=21195.55
+[ZeRO-0] step=14100 loss_local=9.6660 throughput_tokens_per_s=21201.92
+[ZeRO-0] step=14150 loss_local=9.6761 throughput_tokens_per_s=21208.26
+[ZeRO-0] step=14200 loss_local=9.6856 throughput_tokens_per_s=21204.24
+[ZeRO-0] step=14250 loss_local=9.6955 throughput_tokens_per_s=21210.52
+[ZeRO-0] step=14300 loss_local=9.7048 throughput_tokens_per_s=21216.76
+[ZeRO-0] step=14350 loss_local=9.7147 throughput_tokens_per_s=21222.95
+[ZeRO-0] step=14400 loss_local=9.7256 throughput_tokens_per_s=21218.94
+[ZeRO-0] step=14450 loss_local=9.7343 throughput_tokens_per_s=21225.10
+[ZeRO-0] step=14500 loss_local=9.7433 throughput_tokens_per_s=21231.20
+[ZeRO-0] step=14550 loss_local=9.7529 throughput_tokens_per_s=21237.27
+[ZeRO-0] step=14600 loss_local=9.7623 throughput_tokens_per_s=21233.26
+[ZeRO-0] step=14650 loss_local=9.7715 throughput_tokens_per_s=21239.27
+[ZeRO-0] step=14700 loss_local=9.7815 throughput_tokens_per_s=21245.25
+[ZeRO-0] step=14750 loss_local=9.7919 throughput_tokens_per_s=21251.21
+[ZeRO-0] step=14800 loss_local=9.8026 throughput_tokens_per_s=21247.20
+[ZeRO-0] step=14850 loss_local=9.8113 throughput_tokens_per_s=21253.09
+[ZeRO-0] step=14900 loss_local=9.8210 throughput_tokens_per_s=21258.96
+[ZeRO-0] step=14950 loss_local=9.8308 throughput_tokens_per_s=21264.79
+[ZeRO-0] step=15000 loss_local=9.8402 throughput_tokens_per_s=21260.77
+[ZeRO-0] step=15050 loss_local=9.8498 throughput_tokens_per_s=21194.28
+[ZeRO-0] step=15100 loss_local=9.8600 throughput_tokens_per_s=21200.24
+[ZeRO-0] step=15150 loss_local=9.8697 throughput_tokens_per_s=21206.16
+[ZeRO-0] step=15200 loss_local=9.8792 throughput_tokens_per_s=21202.40
+[ZeRO-0] step=15250 loss_local=9.8906 throughput_tokens_per_s=21208.27
+[ZeRO-0] step=15300 loss_local=9.9012 throughput_tokens_per_s=21214.10
+[ZeRO-0] step=15350 loss_local=9.9118 throughput_tokens_per_s=21219.89
+[ZeRO-0] step=15400 loss_local=9.9232 throughput_tokens_per_s=21216.15
+[ZeRO-0] step=15450 loss_local=9.9332 throughput_tokens_per_s=21221.91
+[ZeRO-0] step=15500 loss_local=9.9438 throughput_tokens_per_s=21227.63
+[ZeRO-0] step=15550 loss_local=9.9551 throughput_tokens_per_s=21233.31
+[ZeRO-0] step=15600 loss_local=9.9649 throughput_tokens_per_s=21229.57
+[ZeRO-0] step=15650 loss_local=9.9750 throughput_tokens_per_s=21235.22
+[ZeRO-0] step=15700 loss_local=9.9862 throughput_tokens_per_s=21240.84
+[ZeRO-0] step=15750 loss_local=9.9964 throughput_tokens_per_s=21246.41
+[ZeRO-0] step=15800 loss_local=10.0071 throughput_tokens_per_s=21242.68
+[ZeRO-0] step=15850 loss_local=10.0184 throughput_tokens_per_s=21248.21
+[ZeRO-0] step=15900 loss_local=10.0287 throughput_tokens_per_s=21253.71
+[ZeRO-0] step=15950 loss_local=10.0402 throughput_tokens_per_s=21259.19
+[ZeRO-0] step=16000 loss_local=10.0504 throughput_tokens_per_s=21255.45
+[ZeRO-0] step=16050 loss_local=10.0607 throughput_tokens_per_s=21193.82
+[ZeRO-0] step=16100 loss_local=10.0705 throughput_tokens_per_s=21199.42
+[ZeRO-0] step=16150 loss_local=10.0814 throughput_tokens_per_s=21204.98
+[ZeRO-0] step=16200 loss_local=10.0916 throughput_tokens_per_s=21201.48
+[ZeRO-0] step=16250 loss_local=10.1021 throughput_tokens_per_s=21207.00
+[ZeRO-0] step=16300 loss_local=10.1127 throughput_tokens_per_s=21212.49
+[ZeRO-0] step=16350 loss_local=10.1227 throughput_tokens_per_s=21217.96
+[ZeRO-0] step=16400 loss_local=10.1331 throughput_tokens_per_s=21214.47
+[ZeRO-0] step=16450 loss_local=10.1434 throughput_tokens_per_s=21219.90
+[ZeRO-0] step=16500 loss_local=10.1548 throughput_tokens_per_s=21225.29
+[ZeRO-0] step=16550 loss_local=10.1646 throughput_tokens_per_s=21230.65
+[ZeRO-0] step=16600 loss_local=10.1757 throughput_tokens_per_s=21227.15
+[ZeRO-0] step=16650 loss_local=10.1854 throughput_tokens_per_s=21232.49
+[ZeRO-0] step=16700 loss_local=10.1958 throughput_tokens_per_s=21237.79
+[ZeRO-0] step=16750 loss_local=10.2059 throughput_tokens_per_s=21243.06
+[ZeRO-0] step=16800 loss_local=10.2159 throughput_tokens_per_s=21239.58
+[ZeRO-0] step=16850 loss_local=10.2259 throughput_tokens_per_s=21244.82
+[ZeRO-0] step=16900 loss_local=10.2355 throughput_tokens_per_s=21250.02
+[ZeRO-0] step=16950 loss_local=10.2460 throughput_tokens_per_s=21255.21
+[ZeRO-0] step=17000 loss_local=10.2562 throughput_tokens_per_s=21251.72
+[ZeRO-0] step=17050 loss_local=10.2662 throughput_tokens_per_s=21192.02
+[ZeRO-0] step=17100 loss_local=10.2768 throughput_tokens_per_s=21197.30
+[ZeRO-0] step=17150 loss_local=10.2868 throughput_tokens_per_s=21202.55
+[ZeRO-0] step=17200 loss_local=10.2970 throughput_tokens_per_s=21199.26
+[ZeRO-0] step=17250 loss_local=10.3066 throughput_tokens_per_s=21204.47
+[ZeRO-0] step=17300 loss_local=10.3157 throughput_tokens_per_s=21209.65
+[ZeRO-0] step=17350 loss_local=10.3258 throughput_tokens_per_s=21214.80
+[ZeRO-0] step=17400 loss_local=10.3349 throughput_tokens_per_s=21211.52
+[ZeRO-0] step=17450 loss_local=10.3443 throughput_tokens_per_s=21216.63
+[ZeRO-0] step=17500 loss_local=10.3538 throughput_tokens_per_s=21221.73
+[ZeRO-0] step=17550 loss_local=10.3637 throughput_tokens_per_s=21226.79
+[ZeRO-0] step=17600 loss_local=10.3729 throughput_tokens_per_s=21223.50
+[ZeRO-0] step=17650 loss_local=10.3821 throughput_tokens_per_s=21228.54
+[ZeRO-0] step=17700 loss_local=10.3913 throughput_tokens_per_s=21233.56
+[ZeRO-0] step=17750 loss_local=10.4010 throughput_tokens_per_s=21238.53
+[ZeRO-0] step=17800 loss_local=10.4107 throughput_tokens_per_s=21235.25
+[ZeRO-0] step=17850 loss_local=10.4196 throughput_tokens_per_s=21240.19
+[ZeRO-0] step=17900 loss_local=10.4285 throughput_tokens_per_s=21245.12
+[ZeRO-0] step=17950 loss_local=10.4371 throughput_tokens_per_s=21250.02
+[ZeRO-0] step=18000 loss_local=10.4459 throughput_tokens_per_s=21246.73
+[ZeRO-0] step=18050 loss_local=10.4558 throughput_tokens_per_s=21186.63
+[ZeRO-0] step=18100 loss_local=10.4650 throughput_tokens_per_s=21191.60
+[ZeRO-0] step=18150 loss_local=10.4740 throughput_tokens_per_s=21196.55
+[ZeRO-0] step=18200 loss_local=10.4830 throughput_tokens_per_s=21193.45
+[ZeRO-0] step=18250 loss_local=10.4922 throughput_tokens_per_s=21198.38
+[ZeRO-0] step=18300 loss_local=10.5014 throughput_tokens_per_s=21203.28
+[ZeRO-0] step=18350 loss_local=10.5100 throughput_tokens_per_s=21208.15
+[ZeRO-0] step=18400 loss_local=10.5183 throughput_tokens_per_s=21205.05
+[ZeRO-0] step=18450 loss_local=10.5275 throughput_tokens_per_s=21209.89
+[ZeRO-0] step=18500 loss_local=10.5362 throughput_tokens_per_s=21214.71
+[ZeRO-0] step=18550 loss_local=10.5450 throughput_tokens_per_s=21219.51
+[ZeRO-0] step=18600 loss_local=10.5529 throughput_tokens_per_s=21216.41
+[ZeRO-0] step=18650 loss_local=10.5614 throughput_tokens_per_s=21221.18
+[ZeRO-0] step=18700 loss_local=10.5699 throughput_tokens_per_s=21225.93
+[ZeRO-0] step=18750 loss_local=10.5785 throughput_tokens_per_s=21230.65
+[ZeRO-0] step=18800 loss_local=10.5872 throughput_tokens_per_s=21227.55
+[ZeRO-0] step=18850 loss_local=10.5939 throughput_tokens_per_s=21232.24
+[ZeRO-0] step=18900 loss_local=10.6020 throughput_tokens_per_s=21236.90
+[ZeRO-0] step=18950 loss_local=10.6098 throughput_tokens_per_s=21241.54
+[ZeRO-0] step=19000 loss_local=10.6176 throughput_tokens_per_s=21238.44
+[ZeRO-0] step=19050 loss_local=10.6259 throughput_tokens_per_s=21185.96
+[ZeRO-0] step=19100 loss_local=10.6346 throughput_tokens_per_s=21190.69
+[ZeRO-0] step=19150 loss_local=10.6422 throughput_tokens_per_s=21195.39
+[ZeRO-0] step=19200 loss_local=10.6500 throughput_tokens_per_s=21192.46
+[ZeRO-0] step=19250 loss_local=10.6578 throughput_tokens_per_s=21197.12
+[ZeRO-0] step=19300 loss_local=10.6662 throughput_tokens_per_s=21201.79
+[ZeRO-0] step=19350 loss_local=10.6723 throughput_tokens_per_s=21206.43
+[ZeRO-0] step=19400 loss_local=10.6806 throughput_tokens_per_s=21203.50
+[ZeRO-0] step=19450 loss_local=10.6884 throughput_tokens_per_s=21208.11
+[ZeRO-0] step=19500 loss_local=10.6961 throughput_tokens_per_s=21212.70
+[ZeRO-0] step=19550 loss_local=10.7040 throughput_tokens_per_s=21217.26
+[ZeRO-0] step=19600 loss_local=10.7118 throughput_tokens_per_s=21214.33
+[ZeRO-0] step=19650 loss_local=10.7191 throughput_tokens_per_s=21218.88
+[ZeRO-0] step=19700 loss_local=10.7270 throughput_tokens_per_s=21223.39
+[ZeRO-0] step=19750 loss_local=10.7352 throughput_tokens_per_s=21227.89
+[ZeRO-0] step=19800 loss_local=10.7420 throughput_tokens_per_s=21224.96
+[ZeRO-0] step=19850 loss_local=10.7495 throughput_tokens_per_s=21229.44
+[ZeRO-0] step=19900 loss_local=10.7566 throughput_tokens_per_s=21233.89
+[ZeRO-0] step=19950 loss_local=10.7635 throughput_tokens_per_s=21238.32
+[ZeRO-0] step=20000 loss_local=10.7720 throughput_tokens_per_s=21235.39
+[ZeRO-0] step=20050 loss_local=10.7799 throughput_tokens_per_s=21183.45
+[ZeRO-0] step=20100 loss_local=10.7876 throughput_tokens_per_s=21187.94
+[ZeRO-0] step=20150 loss_local=10.7956 throughput_tokens_per_s=21192.43
+[ZeRO-0] step=20200 loss_local=10.8028 throughput_tokens_per_s=21189.66
+[ZeRO-0] step=20250 loss_local=10.8111 throughput_tokens_per_s=21194.12
+[ZeRO-0] step=20300 loss_local=10.8189 throughput_tokens_per_s=21198.56
+[ZeRO-0] step=20350 loss_local=10.8257 throughput_tokens_per_s=21202.98
+[ZeRO-0] step=20400 loss_local=10.8340 throughput_tokens_per_s=21200.22
+[ZeRO-0] step=20450 loss_local=10.8417 throughput_tokens_per_s=21204.62
+[ZeRO-0] step=20500 loss_local=10.8495 throughput_tokens_per_s=21209.00
+[ZeRO-0] step=20550 loss_local=10.8567 throughput_tokens_per_s=21213.35
+[ZeRO-0] step=20600 loss_local=10.8639 throughput_tokens_per_s=21210.59
+[ZeRO-0] step=20650 loss_local=10.8717 throughput_tokens_per_s=21214.92
+[ZeRO-0] step=20700 loss_local=10.8799 throughput_tokens_per_s=21219.23
+[ZeRO-0] step=20750 loss_local=10.8879 throughput_tokens_per_s=21223.52
+[ZeRO-0] step=20800 loss_local=10.8960 throughput_tokens_per_s=21220.75
+[ZeRO-0] step=20850 loss_local=10.9045 throughput_tokens_per_s=21225.02
+[ZeRO-0] step=20900 loss_local=10.9126 throughput_tokens_per_s=21229.28
+[ZeRO-0] step=20950 loss_local=10.9207 throughput_tokens_per_s=21233.51
+[ZeRO-0] step=21000 loss_local=10.9284 throughput_tokens_per_s=21230.74
+[ZeRO-0] step=21050 loss_local=10.9367 throughput_tokens_per_s=21187.76
+[ZeRO-0] step=21100 loss_local=10.9452 throughput_tokens_per_s=21192.04
+[ZeRO-0] step=21150 loss_local=10.9536 throughput_tokens_per_s=21196.30
+[ZeRO-0] step=21200 loss_local=10.9623 throughput_tokens_per_s=21193.65
+[ZeRO-0] step=21250 loss_local=10.9702 throughput_tokens_per_s=21197.88
+[ZeRO-0] step=21300 loss_local=10.9780 throughput_tokens_per_s=21202.10
+[ZeRO-0] step=21350 loss_local=10.9867 throughput_tokens_per_s=21206.30
+[ZeRO-0] step=21400 loss_local=10.9950 throughput_tokens_per_s=21203.65
+[ZeRO-0] step=21450 loss_local=11.0044 throughput_tokens_per_s=21207.83
+[ZeRO-0] step=21500 loss_local=11.0124 throughput_tokens_per_s=21211.99
+[ZeRO-0] step=21550 loss_local=11.0211 throughput_tokens_per_s=21216.13
+[ZeRO-0] step=21600 loss_local=11.0290 throughput_tokens_per_s=21213.47
+[ZeRO-0] step=21650 loss_local=11.0364 throughput_tokens_per_s=21217.59
+[ZeRO-0] step=21700 loss_local=11.0440 throughput_tokens_per_s=21221.70
+[ZeRO-0] step=21750 loss_local=11.0521 throughput_tokens_per_s=21225.78
+[ZeRO-0] step=21800 loss_local=11.0607 throughput_tokens_per_s=21223.13
+[ZeRO-0] step=21850 loss_local=11.0689 throughput_tokens_per_s=21227.20
+[ZeRO-0] step=21900 loss_local=11.0774 throughput_tokens_per_s=21231.25
+[ZeRO-0] step=21950 loss_local=11.0850 throughput_tokens_per_s=21235.28
+[ZeRO-0] step=22000 loss_local=11.0930 throughput_tokens_per_s=21232.63
+[ZeRO-0] step=22050 loss_local=11.1013 throughput_tokens_per_s=21186.25
+[ZeRO-0] step=22100 loss_local=11.1094 throughput_tokens_per_s=21190.35
+[ZeRO-0] step=22150 loss_local=11.1175 throughput_tokens_per_s=21194.44
+[ZeRO-0] step=22200 loss_local=11.1257 throughput_tokens_per_s=21191.92
+[ZeRO-0] step=22250 loss_local=11.1336 throughput_tokens_per_s=21195.98
+[ZeRO-0] step=22300 loss_local=11.1416 throughput_tokens_per_s=21200.03
+[ZeRO-0] step=22350 loss_local=11.1503 throughput_tokens_per_s=21204.05
+[ZeRO-0] step=22400 loss_local=11.1580 throughput_tokens_per_s=21201.53
+[ZeRO-0] step=22450 loss_local=11.1656 throughput_tokens_per_s=21205.53
+[ZeRO-0] step=22500 loss_local=11.1739 throughput_tokens_per_s=21209.52
+[ZeRO-0] step=22550 loss_local=11.1817 throughput_tokens_per_s=21213.50
+[ZeRO-0] step=22600 loss_local=11.1896 throughput_tokens_per_s=21210.98
+[ZeRO-0] step=22650 loss_local=11.1972 throughput_tokens_per_s=21214.93
+[ZeRO-0] step=22700 loss_local=11.2052 throughput_tokens_per_s=21218.87
+[ZeRO-0] step=22750 loss_local=11.2133 throughput_tokens_per_s=21222.79
+[ZeRO-0] step=22800 loss_local=11.2212 throughput_tokens_per_s=21220.27
+[ZeRO-0] step=22850 loss_local=11.2289 throughput_tokens_per_s=21224.17
+[ZeRO-0] step=22900 loss_local=11.2372 throughput_tokens_per_s=21228.06
+[ZeRO-0] step=22950 loss_local=11.2457 throughput_tokens_per_s=21231.93
+[ZeRO-0] step=23000 loss_local=11.2540 throughput_tokens_per_s=21229.41
+[ZeRO-0] step=23050 loss_local=11.2629 throughput_tokens_per_s=21185.68
+[ZeRO-0] step=23100 loss_local=11.2707 throughput_tokens_per_s=21189.60
+[ZeRO-0] step=23150 loss_local=11.2786 throughput_tokens_per_s=21193.49
+[ZeRO-0] step=23200 loss_local=11.2871 throughput_tokens_per_s=21191.08
+[ZeRO-0] step=23250 loss_local=11.2952 throughput_tokens_per_s=21194.96
+[ZeRO-0] step=23300 loss_local=11.3020 throughput_tokens_per_s=21198.82
+[ZeRO-0] step=23350 loss_local=11.3107 throughput_tokens_per_s=21202.67
+[ZeRO-0] step=23400 loss_local=11.3183 throughput_tokens_per_s=21200.25
+[ZeRO-0] step=23450 loss_local=11.3259 throughput_tokens_per_s=21204.08
+[ZeRO-0] step=23500 loss_local=11.3337 throughput_tokens_per_s=21207.89
+[ZeRO-0] step=23550 loss_local=11.3423 throughput_tokens_per_s=21211.69
+[ZeRO-0] step=23600 loss_local=11.3502 throughput_tokens_per_s=21209.27
+[ZeRO-0] step=23650 loss_local=11.3582 throughput_tokens_per_s=21213.05
+[ZeRO-0] step=23700 loss_local=11.3655 throughput_tokens_per_s=21216.82
+[ZeRO-0] step=23750 loss_local=11.3741 throughput_tokens_per_s=21220.57
+[ZeRO-0] step=23800 loss_local=11.3829 throughput_tokens_per_s=21218.16
+[ZeRO-0] step=23850 loss_local=11.3911 throughput_tokens_per_s=21221.89
+[ZeRO-0] step=23900 loss_local=11.3983 throughput_tokens_per_s=21225.61
+[ZeRO-0] step=23950 loss_local=11.4066 throughput_tokens_per_s=21229.31
+[ZeRO-0] step=24000 loss_local=11.4141 throughput_tokens_per_s=21226.90
+[ZeRO-0] step=24050 loss_local=11.4219 throughput_tokens_per_s=21185.27
+[ZeRO-0] step=24100 loss_local=11.4293 throughput_tokens_per_s=21189.02
+[ZeRO-0] step=24150 loss_local=11.4374 throughput_tokens_per_s=21192.75
+[ZeRO-0] step=24200 loss_local=11.4443 throughput_tokens_per_s=21190.44
+[ZeRO-0] step=24250 loss_local=11.4524 throughput_tokens_per_s=21194.16
+[ZeRO-0] step=24300 loss_local=11.4607 throughput_tokens_per_s=21197.87
+[ZeRO-0] step=24350 loss_local=11.4687 throughput_tokens_per_s=21201.56
+[ZeRO-0] step=24400 loss_local=11.4765 throughput_tokens_per_s=21199.24
+[ZeRO-0] step=24450 loss_local=11.4840 throughput_tokens_per_s=21202.91
+[ZeRO-0] step=24500 loss_local=11.4920 throughput_tokens_per_s=21206.58
+[ZeRO-0] step=24550 loss_local=11.4996 throughput_tokens_per_s=21210.22
+[ZeRO-0] step=24600 loss_local=11.5068 throughput_tokens_per_s=21207.91
+[ZeRO-0] step=24650 loss_local=11.5143 throughput_tokens_per_s=21211.54
+[ZeRO-0] step=24700 loss_local=11.5216 throughput_tokens_per_s=21215.15
+[ZeRO-0] step=24750 loss_local=11.5289 throughput_tokens_per_s=21218.75
+[ZeRO-0] step=24800 loss_local=11.5366 throughput_tokens_per_s=21216.44
+[ZeRO-0] step=24850 loss_local=11.5446 throughput_tokens_per_s=21220.03
+[ZeRO-0] step=24900 loss_local=11.5520 throughput_tokens_per_s=21223.60
+[ZeRO-0] step=24950 loss_local=11.5602 throughput_tokens_per_s=21227.16
+[ZeRO-0] step=25000 loss_local=11.5673 throughput_tokens_per_s=21224.85
+[ZeRO-0] step=25050 loss_local=11.5746 throughput_tokens_per_s=21183.28
+[ZeRO-0] step=25100 loss_local=11.5825 throughput_tokens_per_s=21186.89
+[ZeRO-0] step=25150 loss_local=11.5906 throughput_tokens_per_s=21190.48
+[ZeRO-0] step=25200 loss_local=11.5977 throughput_tokens_per_s=21188.26
+[ZeRO-0] step=25250 loss_local=11.6045 throughput_tokens_per_s=21191.84
+[ZeRO-0] step=25300 loss_local=11.6121 throughput_tokens_per_s=21195.40
+[ZeRO-0] step=25350 loss_local=11.6193 throughput_tokens_per_s=21198.94
+[ZeRO-0] step=25400 loss_local=11.6267 throughput_tokens_per_s=21196.73
+[ZeRO-0] step=25450 loss_local=11.6345 throughput_tokens_per_s=21200.26
+[ZeRO-0] step=25500 loss_local=11.6418 throughput_tokens_per_s=21203.78
+[ZeRO-0] step=25550 loss_local=11.6495 throughput_tokens_per_s=21207.29
+[ZeRO-0] step=25600 loss_local=11.6573 throughput_tokens_per_s=21205.07
+[ZeRO-0] step=25650 loss_local=11.6645 throughput_tokens_per_s=21208.56
+[ZeRO-0] step=25700 loss_local=11.6723 throughput_tokens_per_s=21212.04
+[ZeRO-0] step=25750 loss_local=11.6793 throughput_tokens_per_s=21215.50
+[ZeRO-0] step=25800 loss_local=11.6863 throughput_tokens_per_s=21213.29
+[ZeRO-0] step=25850 loss_local=11.6934 throughput_tokens_per_s=21216.74
+[ZeRO-0] step=25900 loss_local=11.7001 throughput_tokens_per_s=21220.18
+[ZeRO-0] step=25950 loss_local=11.7068 throughput_tokens_per_s=21223.62
+[ZeRO-0] step=26000 loss_local=11.7131 throughput_tokens_per_s=21221.39
+[ZeRO-0] step=26050 loss_local=11.7209 throughput_tokens_per_s=21179.08
+[ZeRO-0] step=26100 loss_local=11.7284 throughput_tokens_per_s=21182.55
+[ZeRO-0] step=26150 loss_local=11.7358 throughput_tokens_per_s=21186.02
+[ZeRO-0] step=26200 loss_local=11.7426 throughput_tokens_per_s=21183.90
+[ZeRO-0] step=26250 loss_local=11.7498 throughput_tokens_per_s=21187.35
+[ZeRO-0] step=26300 loss_local=11.7567 throughput_tokens_per_s=21190.78
+[ZeRO-0] step=26350 loss_local=11.7640 throughput_tokens_per_s=21194.20
+[ZeRO-0] step=26400 loss_local=11.7706 throughput_tokens_per_s=21192.08
+[ZeRO-0] step=26450 loss_local=11.7770 throughput_tokens_per_s=21195.49
+[ZeRO-0] step=26500 loss_local=11.7837 throughput_tokens_per_s=21198.89
+[ZeRO-0] step=26550 loss_local=11.7906 throughput_tokens_per_s=21202.28
+[ZeRO-0] step=26600 loss_local=11.7975 throughput_tokens_per_s=21200.15
+[ZeRO-0] step=26650 loss_local=11.8043 throughput_tokens_per_s=21203.52
+[ZeRO-0] step=26700 loss_local=11.8115 throughput_tokens_per_s=21206.88
+[ZeRO-0] step=26750 loss_local=11.8184 throughput_tokens_per_s=21210.23
+[ZeRO-0] step=26800 loss_local=11.8253 throughput_tokens_per_s=21208.11
+[ZeRO-0] step=26850 loss_local=11.8317 throughput_tokens_per_s=21211.43
+[ZeRO-0] step=26900 loss_local=11.8388 throughput_tokens_per_s=21214.76
+[ZeRO-0] step=26950 loss_local=11.8456 throughput_tokens_per_s=21218.07
+[ZeRO-0] step=27000 loss_local=11.8526 throughput_tokens_per_s=21215.96
+[ZeRO-0] step=27050 loss_local=11.8590 throughput_tokens_per_s=21178.70
+[ZeRO-0] step=27100 loss_local=11.8659 throughput_tokens_per_s=21182.05
+[ZeRO-0] step=27150 loss_local=11.8717 throughput_tokens_per_s=21185.40
+[ZeRO-0] step=27200 loss_local=11.8781 throughput_tokens_per_s=21183.36
+[ZeRO-0] step=27250 loss_local=11.8843 throughput_tokens_per_s=21186.69
+[ZeRO-0] step=27300 loss_local=11.8909 throughput_tokens_per_s=21190.01
+[ZeRO-0] step=27350 loss_local=11.8969 throughput_tokens_per_s=21193.32
+[ZeRO-0] step=27400 loss_local=11.9039 throughput_tokens_per_s=21191.29
+[ZeRO-0] step=27450 loss_local=11.9102 throughput_tokens_per_s=21194.58
+[ZeRO-0] step=27500 loss_local=11.9169 throughput_tokens_per_s=21197.86
+[ZeRO-0] step=27550 loss_local=11.9235 throughput_tokens_per_s=21201.14
+[ZeRO-0] step=27600 loss_local=11.9300 throughput_tokens_per_s=21199.10
+[ZeRO-0] step=27650 loss_local=11.9371 throughput_tokens_per_s=21202.35
+[ZeRO-0] step=27700 loss_local=11.9440 throughput_tokens_per_s=21205.60
+[ZeRO-0] step=27750 loss_local=11.9508 throughput_tokens_per_s=21208.84
+[ZeRO-0] step=27800 loss_local=11.9574 throughput_tokens_per_s=21206.80
+[ZeRO-0] step=27850 loss_local=11.9639 throughput_tokens_per_s=21210.02
+[ZeRO-0] step=27900 loss_local=11.9702 throughput_tokens_per_s=21213.23
+[ZeRO-0] step=27950 loss_local=11.9766 throughput_tokens_per_s=21216.44
+[ZeRO-0] step=28000 loss_local=11.9829 throughput_tokens_per_s=21214.40
+[ZeRO-0] step=28050 loss_local=11.9891 throughput_tokens_per_s=21178.47
+[ZeRO-0] step=28100 loss_local=11.9956 throughput_tokens_per_s=21181.70
+[ZeRO-0] step=28150 loss_local=12.0019 throughput_tokens_per_s=21184.93
+[ZeRO-0] step=28200 loss_local=12.0079 throughput_tokens_per_s=21182.97
+[ZeRO-0] step=28250 loss_local=12.0143 throughput_tokens_per_s=21186.18
+[ZeRO-0] step=28300 loss_local=12.0203 throughput_tokens_per_s=21189.39
+[ZeRO-0] step=28350 loss_local=12.0271 throughput_tokens_per_s=21192.58
+[ZeRO-0] step=28400 loss_local=12.0334 throughput_tokens_per_s=21190.62
+[ZeRO-0] step=28450 loss_local=12.0400 throughput_tokens_per_s=21193.80
+[ZeRO-0] step=28500 loss_local=12.0460 throughput_tokens_per_s=21196.97
+[ZeRO-0] step=28550 loss_local=12.0523 throughput_tokens_per_s=21200.13
+[ZeRO-0] step=28600 loss_local=12.0585 throughput_tokens_per_s=21198.17
+[ZeRO-0] step=28650 loss_local=12.0647 throughput_tokens_per_s=21201.32
+srun: Force Terminated job 20499
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 20499.0 ON node5 CANCELLED AT 2026-04-04T15:58:49 DUE TO TIME LIMIT ***
+srun: error: node6: task 1: Terminated
+srun: error: node8: task 3: Terminated
+srun: error: node5: task 0: Terminated
+srun: error: node7: task 2: Terminated

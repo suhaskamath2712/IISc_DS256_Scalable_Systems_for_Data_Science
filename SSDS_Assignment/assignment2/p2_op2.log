@@ -1,0 +1,277 @@
+[rank2]:[W406 12:01:10.432740339 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 2]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank1]:[W406 12:01:02.952950637 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 1]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank3]:[W406 12:01:10.952978041 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 3]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank0]:[W406 12:01:32.217954604 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 0]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+node5:4158710:4158710 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node5:4158710:4158710 [0] NCCL INFO Bootstrap : Using eno1:192.168.1.6<0>
+node5:4158710:4158710 [0] NCCL INFO NET/Plugin: No plugin found (libnccl-net.so)
+node5:4158710:4158710 [0] NCCL INFO NET/Plugin: Plugin load returned 2 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-net.so
+node5:4158710:4158710 [0] NCCL INFO NET/Plugin: Using internal network plugin.
+node5:4158710:4158710 [0] NCCL INFO cudaDriverVersion 12040
+NCCL version 2.21.5+cuda12.4
+node6:3857316:3857316 [0] NCCL INFO cudaDriverVersion 12040
+node6:3857316:3857316 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node6:3857316:3857316 [0] NCCL INFO Bootstrap : Using eno1:192.168.1.7<0>
+node6:3857316:3857316 [0] NCCL INFO NET/Plugin: No plugin found (libnccl-net.so)
+node6:3857316:3857316 [0] NCCL INFO NET/Plugin: Plugin load returned 2 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-net.so
+node6:3857316:3857316 [0] NCCL INFO NET/Plugin: Using internal network plugin.
+node6:3857316:3857560 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node6:3857316:3857560 [0] NCCL INFO NET/IB : No device found.
+node6:3857316:3857560 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node6:3857316:3857560 [0] NCCL INFO NET/Socket : Using [0]eno1:192.168.1.7<0>
+node6:3857316:3857560 [0] NCCL INFO Using non-device net plugin version 0
+node6:3857316:3857560 [0] NCCL INFO Using network Socket
+node6:3857316:3857560 [0] NCCL INFO ncclCommInitRank comm 0xb9fe8e0 rank 1 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8b37a62240b68ef0 - Init START
+node6:3857316:3857560 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node6:3857316:3857560 [0] NCCL INFO comm 0xb9fe8e0 rank 1 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node6:3857316:3857560 [0] NCCL INFO Trees [0] -1/-1/-1->1->2 [1] 2/0/-1->1->3
+node6:3857316:3857560 [0] NCCL INFO P2P Chunksize set to 131072
+node6:3857316:3857560 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+node6:3857316:3857560 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+node6:3857316:3857560 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [send] via NET/Socket/0
+node6:3857316:3857560 [0] NCCL INFO Channel 01/0 : 1[0] -> 2[0] [send] via NET/Socket/0
+node6:3857316:3857560 [0] NCCL INFO Connected all rings
+node6:3857316:3857560 [0] NCCL INFO Channel 01/0 : 3[0] -> 1[0] [receive] via NET/Socket/0
+node6:3857316:3857560 [0] NCCL INFO Channel 01/0 : 1[0] -> 3[0] [send] via NET/Socket/0
+node6:3857316:3857560 [0] NCCL INFO Channel 00/0 : 2[0] -> 1[0] [receive] via NET/Socket/0
+node6:3857316:3857560 [0] NCCL INFO Channel 01/0 : 2[0] -> 1[0] [receive] via NET/Socket/0
+node6:3857316:3857560 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [send] via NET/Socket/0
+node6:3857316:3857560 [0] NCCL INFO Connected all trees
+node6:3857316:3857560 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node6:3857316:3857560 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node6:3857316:3857560 [0] NCCL INFO TUNER/Plugin: Plugin load returned 11 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-tuner.so
+node6:3857316:3857560 [0] NCCL INFO TUNER/Plugin: Using internal tuner plugin.
+node6:3857316:3857560 [0] NCCL INFO ncclCommInitRank comm 0xb9fe8e0 rank 1 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8b37a62240b68ef0 - Init COMPLETE
+node6:3857316:3857608 [0] NCCL INFO Using non-device net plugin version 0
+node6:3857316:3857608 [0] NCCL INFO Using network Socket
+node6:3857316:3857608 [0] NCCL INFO bootstrapSplit: comm 0xbc31640 parent 0xb9fe8e0 rank 1 nranks 4 color 116666945 key 1 prev 0 next 2 - DONE
+node6:3857316:3857608 [0] NCCL INFO ncclCommSplit comm 0xbc31640 rank 1 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xb9fe8e0 color 116666945 key 1 commId 0x623c0251659a0ba - Init START
+node6:3857316:3857608 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node6:3857316:3857608 [0] NCCL INFO comm 0xbc31640 rank 1 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node6:3857316:3857608 [0] NCCL INFO Trees [0] -1/-1/-1->1->2 [1] 2/0/-1->1->3
+node6:3857316:3857608 [0] NCCL INFO P2P Chunksize set to 131072
+node6:3857316:3857608 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+node6:3857316:3857608 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+node7:3601412:3601412 [0] NCCL INFO cudaDriverVersion 12040
+node7:3601412:3601412 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node7:3601412:3601412 [0] NCCL INFO Bootstrap : Using eno1:192.168.1.8<0>
+node7:3601412:3601412 [0] NCCL INFO NET/Plugin: No plugin found (libnccl-net.so)
+node7:3601412:3601412 [0] NCCL INFO NET/Plugin: Plugin load returned 2 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-net.so
+node7:3601412:3601412 [0] NCCL INFO NET/Plugin: Using internal network plugin.
+node7:3601412:3601659 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node7:3601412:3601659 [0] NCCL INFO NET/IB : No device found.
+node7:3601412:3601659 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node7:3601412:3601659 [0] NCCL INFO NET/Socket : Using [0]eno1:192.168.1.8<0>
+node7:3601412:3601659 [0] NCCL INFO Using non-device net plugin version 0
+node7:3601412:3601659 [0] NCCL INFO Using network Socket
+node7:3601412:3601659 [0] NCCL INFO ncclCommInitRank comm 0xc0c9cc0 rank 2 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8b37a62240b68ef0 - Init START
+node7:3601412:3601659 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node7:3601412:3601659 [0] NCCL INFO comm 0xc0c9cc0 rank 2 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node7:3601412:3601659 [0] NCCL INFO Trees [0] 1/3/-1->2->0 [1] -1/-1/-1->2->1
+node7:3601412:3601659 [0] NCCL INFO P2P Chunksize set to 131072
+node7:3601412:3601659 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [receive] via NET/Socket/0
+node7:3601412:3601659 [0] NCCL INFO Channel 01/0 : 1[0] -> 2[0] [receive] via NET/Socket/0
+node7:3601412:3601659 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [send] via NET/Socket/0
+node7:3601412:3601659 [0] NCCL INFO Channel 01/0 : 2[0] -> 3[0] [send] via NET/Socket/0
+node7:3601412:3601659 [0] NCCL INFO Connected all rings
+node7:3601412:3601659 [0] NCCL INFO Channel 00/0 : 0[0] -> 2[0] [receive] via NET/Socket/0
+node7:3601412:3601659 [0] NCCL INFO Channel 00/0 : 2[0] -> 0[0] [send] via NET/Socket/0
+node7:3601412:3601659 [0] NCCL INFO Channel 00/0 : 3[0] -> 2[0] [receive] via NET/Socket/0
+node7:3601412:3601659 [0] NCCL INFO Channel 00/0 : 2[0] -> 1[0] [send] via NET/Socket/0
+node7:3601412:3601659 [0] NCCL INFO Channel 01/0 : 2[0] -> 1[0] [send] via NET/Socket/0
+node7:3601412:3601659 [0] NCCL INFO Connected all trees
+node7:3601412:3601659 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node7:3601412:3601659 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node7:3601412:3601659 [0] NCCL INFO TUNER/Plugin: Plugin load returned 11 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-tuner.so
+node7:3601412:3601659 [0] NCCL INFO TUNER/Plugin: Using internal tuner plugin.
+node7:3601412:3601659 [0] NCCL INFO ncclCommInitRank comm 0xc0c9cc0 rank 2 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8b37a62240b68ef0 - Init COMPLETE
+node7:3601412:3601705 [0] NCCL INFO Using non-device net plugin version 0
+node7:3601412:3601705 [0] NCCL INFO Using network Socket
+node7:3601412:3601705 [0] NCCL INFO bootstrapSplit: comm 0xc27b900 parent 0xc0c9cc0 rank 2 nranks 4 color 116666945 key 2 prev 1 next 3 - DONE
+node7:3601412:3601705 [0] NCCL INFO ncclCommSplit comm 0xc27b900 rank 2 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xc0c9cc0 color 116666945 key 2 commId 0x623c0251659a0ba - Init START
+node7:3601412:3601705 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node7:3601412:3601705 [0] NCCL INFO comm 0xc27b900 rank 2 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node7:3601412:3601705 [0] NCCL INFO Trees [0] 1/3/-1->2->0 [1] -1/-1/-1->2->1
+node7:3601412:3601705 [0] NCCL INFO P2P Chunksize set to 131072
+node7:3601412:3601705 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [receive] via NET/Socket/0
+node7:3601412:3601705 [0] NCCL INFO Channel 01/0 : 1[0] -> 2[0] [receive] via NET/Socket/0
+node8:3008367:3008367 [0] NCCL INFO cudaDriverVersion 12040
+node8:3008367:3008367 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node8:3008367:3008367 [0] NCCL INFO Bootstrap : Using eno1:192.168.1.9<0>
+node8:3008367:3008367 [0] NCCL INFO NET/Plugin: No plugin found (libnccl-net.so)
+node8:3008367:3008367 [0] NCCL INFO NET/Plugin: Plugin load returned 2 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-net.so
+node8:3008367:3008367 [0] NCCL INFO NET/Plugin: Using internal network plugin.
+node8:3008367:3008608 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node8:3008367:3008608 [0] NCCL INFO NET/IB : No device found.
+node8:3008367:3008608 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node8:3008367:3008608 [0] NCCL INFO NET/Socket : Using [0]eno1:192.168.1.9<0>
+node8:3008367:3008608 [0] NCCL INFO Using non-device net plugin version 0
+node8:3008367:3008608 [0] NCCL INFO Using network Socket
+node8:3008367:3008608 [0] NCCL INFO ncclCommInitRank comm 0xba7f080 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8b37a62240b68ef0 - Init START
+node8:3008367:3008608 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node8:3008367:3008608 [0] NCCL INFO comm 0xba7f080 rank 3 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node8:3008367:3008608 [0] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] 1/-1/-1->3->-1
+node8:3008367:3008608 [0] NCCL INFO P2P Chunksize set to 131072
+node8:3008367:3008608 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [receive] via NET/Socket/0
+node8:3008367:3008608 [0] NCCL INFO Channel 01/0 : 2[0] -> 3[0] [receive] via NET/Socket/0
+node8:3008367:3008608 [0] NCCL INFO Channel 00/0 : 3[0] -> 0[0] [send] via NET/Socket/0
+node8:3008367:3008608 [0] NCCL INFO Channel 01/0 : 3[0] -> 0[0] [send] via NET/Socket/0
+node8:3008367:3008608 [0] NCCL INFO Connected all rings
+node8:3008367:3008608 [0] NCCL INFO Channel 01/0 : 1[0] -> 3[0] [receive] via NET/Socket/0
+node8:3008367:3008608 [0] NCCL INFO Channel 01/0 : 3[0] -> 1[0] [send] via NET/Socket/0
+node8:3008367:3008608 [0] NCCL INFO Channel 00/0 : 3[0] -> 2[0] [send] via NET/Socket/0
+node8:3008367:3008608 [0] NCCL INFO Connected all trees
+node8:3008367:3008608 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node8:3008367:3008608 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node8:3008367:3008608 [0] NCCL INFO TUNER/Plugin: Plugin load returned 11 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-tuner.so
+node8:3008367:3008608 [0] NCCL INFO TUNER/Plugin: Using internal tuner plugin.
+node8:3008367:3008608 [0] NCCL INFO ncclCommInitRank comm 0xba7f080 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8b37a62240b68ef0 - Init COMPLETE
+node8:3008367:3008654 [0] NCCL INFO Using non-device net plugin version 0
+node8:3008367:3008654 [0] NCCL INFO Using network Socket
+node8:3008367:3008654 [0] NCCL INFO bootstrapSplit: comm 0xbcb08c0 parent 0xba7f080 rank 3 nranks 4 color 116666945 key 3 prev 2 next 0 - DONE
+node8:3008367:3008654 [0] NCCL INFO ncclCommSplit comm 0xbcb08c0 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xba7f080 color 116666945 key 3 commId 0x623c0251659a0ba - Init START
+node8:3008367:3008654 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node8:3008367:3008654 [0] NCCL INFO comm 0xbcb08c0 rank 3 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node8:3008367:3008654 [0] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] 1/-1/-1->3->-1
+node8:3008367:3008654 [0] NCCL INFO P2P Chunksize set to 131072
+node8:3008367:3008654 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [receive] via NET/Socket/0
+node8:3008367:3008654 [0] NCCL INFO Channel 01/0 : 2[0] -> 3[0] [receive] via NET/Socket/0
+node8:3008367:3008654 [0] NCCL INFO Channel 00/0 : 3[0] -> 0[0] [send] via NET/Socket/0
+node8:3008367:3008654 [0] NCCL INFO Channel 01/0 : 3[0] -> 0[0] [send] via NET/Socket/0
+node8:3008367:3008654 [0] NCCL INFO Connected all rings
+node5:4158710:4158980 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node5:4158710:4158980 [0] NCCL INFO NET/IB : No device found.
+node5:4158710:4158980 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node5:4158710:4158980 [0] NCCL INFO NET/Socket : Using [0]eno1:192.168.1.6<0>
+node5:4158710:4158980 [0] NCCL INFO Using non-device net plugin version 0
+node5:4158710:4158980 [0] NCCL INFO Using network Socket
+node5:4158710:4158980 [0] NCCL INFO ncclCommInitRank comm 0xb629b30 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8b37a62240b68ef0 - Init START
+node5:4158710:4158980 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node5:4158710:4158980 [0] NCCL INFO comm 0xb629b30 rank 0 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node5:4158710:4158980 [0] NCCL INFO Channel 00/02 :    0   1   2   3
+node5:4158710:4158980 [0] NCCL INFO Channel 01/02 :    0   1   2   3
+node5:4158710:4158980 [0] NCCL INFO Trees [0] 2/-1/-1->0->-1 [1] -1/-1/-1->0->1
+node5:4158710:4158980 [0] NCCL INFO P2P Chunksize set to 131072
+node5:4158710:4158980 [0] NCCL INFO Channel 00/0 : 3[0] -> 0[0] [receive] via NET/Socket/0
+node5:4158710:4158980 [0] NCCL INFO Channel 01/0 : 3[0] -> 0[0] [receive] via NET/Socket/0
+node5:4158710:4158980 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+node5:4158710:4158980 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+node5:4158710:4158980 [0] NCCL INFO Connected all rings
+node5:4158710:4158980 [0] NCCL INFO Channel 00/0 : 2[0] -> 0[0] [receive] via NET/Socket/0
+node5:4158710:4158980 [0] NCCL INFO Channel 00/0 : 0[0] -> 2[0] [send] via NET/Socket/0
+node5:4158710:4158980 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [receive] via NET/Socket/0
+node5:4158710:4158980 [0] NCCL INFO Connected all trees
+node5:4158710:4158980 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node5:4158710:4158980 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node5:4158710:4158980 [0] NCCL INFO TUNER/Plugin: Plugin load returned 11 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-tuner.so
+node5:4158710:4158980 [0] NCCL INFO TUNER/Plugin: Using internal tuner plugin.
+node5:4158710:4158980 [0] NCCL INFO ncclCommInitRank comm 0xb629b30 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8b37a62240b68ef0 - Init COMPLETE
+node5:4158710:4159078 [0] NCCL INFO Using non-device net plugin version 0
+node5:4158710:4159078 [0] NCCL INFO Using network Socket
+node5:4158710:4159078 [0] NCCL INFO bootstrapSplit: comm 0xb7f45b0 parent 0xb629b30 rank 0 nranks 4 color 116666945 key 0 prev 3 next 1 - DONE
+node5:4158710:4159078 [0] NCCL INFO ncclCommSplit comm 0xb7f45b0 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xb629b30 color 116666945 key 0 commId 0x623c0251659a0ba - Init START
+node5:4158710:4159078 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node5:4158710:4159078 [0] NCCL INFO comm 0xb7f45b0 rank 0 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node5:4158710:4159078 [0] NCCL INFO Channel 00/02 :    0   1   2   3
+node5:4158710:4159078 [0] NCCL INFO Channel 01/02 :    0   1   2   3
+node5:4158710:4159078 [0] NCCL INFO Trees [0] 2/-1/-1->0->-1 [1] -1/-1/-1->0->1
+node5:4158710:4159078 [0] NCCL INFO P2P Chunksize set to 131072
+node5:4158710:4159078 [0] NCCL INFO Channel 00/0 : 3[0] -> 0[0] [receive] via NET/Socket/0
+node5:4158710:4159078 [0] NCCL INFO Channel 01/0 : 3[0] -> 0[0] [receive] via NET/Socket/0
+node5:4158710:4159078 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+node5:4158710:4159078 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+node5:4158710:4159078 [0] NCCL INFO Connected all rings
+node5:4158710:4159078 [0] NCCL INFO Channel 00/0 : 2[0] -> 0[0] [receive] via NET/Socket/0
+node5:4158710:4159078 [0] NCCL INFO Channel 00/0 : 0[0] -> 2[0] [send] via NET/Socket/0
+node5:4158710:4159078 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [receive] via NET/Socket/0
+node5:4158710:4159078 [0] NCCL MASTER_ADDR: node5
+INIT DONE: node5.iisc.ac.in rank 0
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+
+>>> Starting training for ZeRO Stage 0
+node6:3857316:3857608 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [send] via NET/SoMASTER_ADDR: node5
+INIT DONE: node6.iisc.ac.in rank 1
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+node7:3601412:3601705 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [send] via NET/SockeMASTER_ADDR: node5
+INIT DONE: node7 rank 2
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+node8:3008367:3008654 [0] NMASTER_ADDR: node5
+INIT DONE: node8 rank 3
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+You may ignore this warning if your `pad_token_id` (50256) is identical to the `bos_token_id` (50256), `eos_token_id` (50256), or the `sep_token_id` (None), and your input is not padded.
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+You may ignore this warning if your `pad_token_id` (50256) is identical to the `bos_token_id` (50256), `eos_token_id` (50256), or the `sep_token_id` (None), and your input is not padded.
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+You may ignore this warning if your `pad_token_id` (50256) is identical to the `bos_token_id` (50256), `eos_token_id` (50256), or the `sep_token_id` (None), and your input is not padded.
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+You may ignore this warning if your `pad_token_id` (50256) is identical to the `bos_token_id` (50256), `eos_token_id` (50256), or the `sep_token_id` (None), and your input is not padded.
+[ZeRO-0] step=200 loss_local=8.0877 throughput_tokens_per_s=42731.02
+[ZeRO-0] step=400 loss_local=8.0792 throughput_tokens_per_s=42769.07
+[ZeRO-0] step=600 loss_local=8.3883 throughput_tokens_per_s=42787.95
+[ZeRO-0] step=800 loss_local=8.8948 throughput_tokens_per_s=42798.96
+[ZeRO-0] step=1000 loss_local=9.5489 throughput_tokens_per_s=42805.38
+[ZeRO-0] step=1200 loss_local=10.2678 throughput_tokens_per_s=42809.70
+[ZeRO-0] step=1400 loss_local=11.0062 throughput_tokens_per_s=42812.92
+[ZeRO-0] step=1600 loss_local=11.5709 throughput_tokens_per_s=42813.96
+[ZeRO-0] step=1800 loss_local=12.2431 throughput_tokens_per_s=42815.97
+[ZeRO-0] step=2000 loss_local=12.9728 throughput_tokens_per_s=42817.97
+[ZeRO-0] step=2200 loss_local=13.6924 throughput_tokens_per_s=42819.86
+[ZeRO-0] step=2400 loss_local=14.3901 throughput_tokens_per_s=42821.40
+[ZeRO-0] step=2600 loss_local=15.0930 throughput_tokens_per_s=42822.89
+[ZeRO-0] step=2800 loss_local=15.7944 throughput_tokens_per_s=42824.22
+[ZeRO-0] step=3000 loss_local=16.5202 throughput_tokens_per_s=42825.65
+[ZeRO-0] step=3200 loss_local=17.2253 throughput_tokens_per_s=42826.73
+[ZeRO-0] step=3400 loss_local=17.9158 throughput_tokens_per_s=42827.54
+[ZeRO-0] step=3600 loss_local=18.5940 throughput_tokens_per_s=42828.15
+[ZeRO-0] step=3800 loss_local=19.2246 throughput_tokens_per_s=42828.78
+[ZeRO-0] step=4000 loss_local=19.8846 throughput_tokens_per_s=42829.46
+[ZeRO-0] step=4200 loss_local=20.5558 throughput_tokens_per_s=42830.16
+[ZeRO-0] step=4400 loss_local=21.2118 throughput_tokens_per_s=42830.65
+[ZeRO-0] step=4600 loss_local=21.8521 throughput_tokens_per_s=42831.04
+[ZeRO-0] step=4800 loss_local=22.4636 throughput_tokens_per_s=42831.39
+[ZeRO-0] step=5000 loss_local=23.0665 throughput_tokens_per_s=42831.73
+[ZeRO-0] step=5200 loss_local=23.6485 throughput_tokens_per_s=42832.09
+[ZeRO-0] step=5400 loss_local=24.2053 throughput_tokens_per_s=42832.50
+[ZeRO-0] step=5600 loss_local=24.7340 throughput_tokens_per_s=42832.91
+[ZeRO-0] step=5800 loss_local=25.2538 throughput_tokens_per_s=42833.16
+[ZeRO-0] step=6000 loss_local=25.7522 throughput_tokens_per_s=42833.35
+[ZeRO-0] summary: {
+  "zero_stage": 0,
+  "global_steps": 6170,
+  "resumed_from": null,
+  "avg_train_loss_global": 26.171512191164243,
+  "total_training_time_s": 9450.155513048172,
+  "compute_time_s_approx": 0.0,
+  "communication_time_s_approx": 0.0,
+  "throughput_tokens_per_s": 42788.4090840293,
+  "peak_gpu_memory_gb_max_rank": 15.34556770324707,
+  "measurement_notes": {
+    "wall_time": "max across ranks for stage wall-clock duration",
+    "compute_time": "sum of per-rank CUDA event timings over train steps",
+    "communication_time": "total_step_time - compute_time approximation"
+  },
+  "stage_config_snapshot": {
+    "num_epochs": 1,
+    "micro_batch_size": 32,
+    "grad_accum_steps": 1,
+    "learning_rate": 0.0005,
+    "save_every_steps": 10000,
+    "save_every_minutes": 0.0,
+    "keep_last": 3,
+    "milestone_every": 1000
+  }
+}
+
+>>> Starting training for ZeRO Stage 1
+srun: Force Terminated job 20615
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 20615.0 ON node5 CANCELLED AT 2026-04-06T15:56:25 DUE TO TIME LIMIT ***
+srun: error: node8: task 3: Terminated
+srun: error: node5: task 0: Terminated
+srun: error: node6: task 1: Terminated
+srun: error: node7: task 2: Terminated

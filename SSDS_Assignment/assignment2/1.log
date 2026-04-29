@@ -1,0 +1,415 @@
+[rank3]:[W416 12:59:20.229753984 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 3]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank1]:[W416 12:59:09.745517658 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 1]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank2]:[W416 12:59:21.608267972 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 2]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank0]:[W416 12:59:53.629676313 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 0]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+node5:1184483:1184483 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node5:1184483:1184483 [0] NCCL INFO Bootstrap : Using eno1:192.168.1.6<0>
+node5:1184483:1184483 [0] NCCL INFO NET/Plugin: No plugin found (libnccl-net.so)
+node5:1184483:1184483 [0] NCCL INFO NET/Plugin: Plugin load returned 2 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-net.so
+node5:1184483:1184483 [0] NCCL INFO NET/Plugin: Using internal network plugin.
+node5:1184483:1184483 [0] NCCL INFO cudaDriverVersion 12040
+NCCL version 2.21.5+cuda12.4
+node6:640042:640042 [0] NCCL INFO cudaDriverVersion 12040
+node6:640042:640042 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node6:640042:640042 [0] NCCL INFO Bootstrap : Using eno1:192.168.1.7<0>
+node6:640042:640042 [0] NCCL INFO NET/Plugin: No plugin found (libnccl-net.so)
+node6:640042:640042 [0] NCCL INFO NET/Plugin: Plugin load returned 2 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-net.so
+node6:640042:640042 [0] NCCL INFO NET/Plugin: Using internal network plugin.
+node6:640042:640271 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node6:640042:640271 [0] NCCL INFO NET/IB : No device found.
+node6:640042:640271 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node6:640042:640271 [0] NCCL INFO NET/Socket : Using [0]eno1:192.168.1.7<0>
+node6:640042:640271 [0] NCCL INFO Using non-device net plugin version 0
+node6:640042:640271 [0] NCCL INFO Using network Socket
+node6:640042:640271 [0] NCCL INFO ncclCommInitRank comm 0xbb23da0 rank 1 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8875bcbd3681d9d1 - Init START
+node6:640042:640271 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node6:640042:640271 [0] NCCL INFO comm 0xbb23da0 rank 1 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node6:640042:640271 [0] NCCL INFO Trees [0] -1/-1/-1->1->2 [1] 2/0/-1->1->3
+node6:640042:640271 [0] NCCL INFO P2P Chunksize set to 131072
+node6:640042:640271 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+node6:640042:640271 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+node6:640042:640271 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [send] via NET/Socket/0
+node6:640042:640271 [0] NCCL INFO Channel 01/0 : 1[0] -> 2[0] [send] via NET/Socket/0
+node6:640042:640271 [0] NCCL INFO Connected all rings
+node6:640042:640271 [0] NCCL INFO Channel 01/0 : 3[0] -> 1[0] [receive] via NET/Socket/0
+node7:4073220:4073220 [0] NCCL INFO cudaDriverVersion 12040
+node7:4073220:4073220 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node7:4073220:4073220 [0] NCCL INFO Bootstrap : Using eno1:192.168.1.8<0>
+node7:4073220:4073220 [0] NCCL INFO NET/Plugin: No plugin found (libnccl-net.so)
+node7:4073220:4073220 [0] NCCL INFO NET/Plugin: Plugin load returned 2 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-net.so
+node7:4073220:4073220 [0] NCCL INFO NET/Plugin: Using internal network plugin.
+node7:4073220:4073458 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node7:4073220:4073458 [0] NCCL INFO NET/IB : No device found.
+node7:4073220:4073458 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node7:4073220:4073458 [0] NCCL INFO NET/Socket : Using [0]eno1:192.168.1.8<0>
+node7:4073220:4073458 [0] NCCL INFO Using non-device net plugin version 0
+node7:4073220:4073458 [0] NCCL INFO Using network Socket
+node6:640042:640271 [0] NCCL INFO Channel 01/0 : 1[0] -> 3[0] [send] via NET/Socket/0
+node6:640042:640271 [0] NCCL INFO Channel 00/0 : 2[0] -> 1[0] [receive] via NET/Socket/0
+node6:640042:640271 [0] NCCL INFO Channel 01/0 : 2[0] -> 1[0] [receive] via NET/Socket/0
+node6:640042:640271 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [send] via NET/Socket/0
+node6:640042:640271 [0] NCCL INFO Connected all trees
+node6:640042:640271 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node6:640042:640271 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node6:640042:640271 [0] NCCL INFO TUNER/Plugin: Plugin load returned 11 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-tuner.so
+node6:640042:640271 [0] NCCL INFO TUNER/Plugin: Using internal tuner plugin.
+node7:4073220:4073458 [0] NCCL INFO ncclCommInitRank comm 0xb126a60 rank 2 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8875bcbd3681d9d1 - Init START
+node7:4073220:4073458 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node7:4073220:4073458 [0] NCCL INFO comm 0xb126a60 rank 2 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node7:4073220:4073458 [0] NCCL INFO Trees [0] 1/3/-1->2->0 [1] -1/-1/-1->2->1
+node7:4073220:4073458 [0] NCCL INFO P2P Chunksize set to 131072
+node7:4073220:4073458 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [receive] via NET/Socket/0
+node7:4073220:4073458 [0] NCCL INFO Channel 01/0 : 1[0] -> 2[0] [receive] via NET/Socket/0
+node7:4073220:4073458 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [send] via NET/Socket/0
+node7:4073220:4073458 [0] NCCL INFO Channel 01/0 : 2[0] -> 3[0] [send] via NET/Socket/0
+node7:4073220:4073458 [0] NCCL INFO Connected all rings
+node7:4073220:4073458 [0] NCCL INFO Channel 00/0 : 0[0] -> 2[0] [receive] via NET/Socket/0
+node6:640042:640271 [0] NCCL INFO ncclCommInitRank comm 0xbb23da0 rank 1 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8875bcbd3681d9d1 - Init COMPLETE
+node6:640042:640319 [0] NCCL INFO Using non-device net plugin version 0
+node6:640042:640319 [0] NCCL INFO Using network Socket
+node6:640042:640319 [0] NCCL INFO bootstrapSplit: comm 0xbceea30 parent 0xbb23da0 rank 1 nranks 4 color 116666945 key 1 prev 0 next 2 - DONE
+node6:640042:640319 [0] NCCL INFO ncclCommSplit comm 0xbceea30 rank 1 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xbb23da0 color 116666945 key 1 commId 0xe257b9d2a0020ddd - Init START
+node6:640042:640319 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node6:640042:640319 [0] NCCL INFO comm 0xbceea30 rank 1 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node6:640042:640319 [0] NCCL INFO Trees [0] -1/-1/-1->1->2 [1] 2/0/-1->1->3
+node6:640042:640319 [0] NCCL INFO P2P Chunksize set to 131072
+node7:4073220:4073458 [0] NCCL INFO Channel 00/0 : 2[0] -> 0[0] [send] via NET/Socket/0
+node7:4073220:4073458 [0] NCCL INFO Channel 00/0 : 3[0] -> 2[0] [receive] via NET/Socket/0
+node7:4073220:4073458 [0] NCCL INFO Channel 00/0 : 2[0] -> 1[0] [send] via NET/Socket/0
+node7:4073220:4073458 [0] NCCL INFO Channel 01/0 : 2[0] -> 1[0] [send] via NET/Socket/0
+node7:4073220:4073458 [0] NCCL INFO Connected all trees
+node7:4073220:4073458 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node7:4073220:4073458 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node7:4073220:4073458 [0] NCCL INFO TUNER/Plugin: Plugin load returned 11 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-tuner.so
+node7:4073220:4073458 [0] NCCL INFO TUNER/Plugin: Using internal tuner plugin.
+node6:640042:640319 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+node6:640042:640319 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+node6:640042:640319 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [send] via NET/Socket/0
+node7:4073220:4073458 [0] NCCL INFO ncclCommInitRank comm 0xb126a60 rank 2 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8875bcbd3681d9d1 - Init COMPLETE
+node7:4073220:4073504 [0] NCCL INFO Using non-device net plugin version 0
+node7:4073220:4073504 [0] NCCL INFO Using network Socket
+node7:4073220:4073504 [0] NCCL INFO bootstrapSplit: comm 0xb359de0 parent 0xb126a60 rank 2 nranks 4 color 116666945 key 2 prev 1 next 3 - DONE
+node7:4073220:4073504 [0] NCCL INFO ncclCommSplit comm 0xb359de0 rank 2 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xb126a60 color 116666945 key 2 commId 0xe257b9d2a0020ddd - Init START
+node7:4073220:4073504 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node7:4073220:4073504 [0] NCCL INFO comm 0xb359de0 rank 2 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node7:4073220:4073504 [0] NCCL INFO Trees [0] 1/3/-1->2->0 [1] -1/-1/-1->2->1
+node7:4073220:4073504 [0] NCCL INFO P2P Chunksize set to 131072
+node7:4073220:4073504 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [receive] via NET/Socket/0
+node7:4073220:4073504 [0] NCCL INFO Channel 01/0 : 1[0] -> 2[0] [receive] via NET/Socket/0
+node8:3321487:3321487 [0] NCCL INFO cudaDriverVersion 12040
+node8:3321487:3321487 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node8:3321487:3321487 [0] NCCL INFO Bootstrap : Using eno1:192.168.1.9<0>
+node8:3321487:3321487 [0] NCCL INFO NET/Plugin: No plugin found (libnccl-net.so)
+node8:3321487:3321487 [0] NCCL INFO NET/Plugin: Plugin load returned 2 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-net.so
+node8:3321487:3321487 [0] NCCL INFO NET/Plugin: Using internal network plugin.
+node8:3321487:3321716 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node8:3321487:3321716 [0] NCCL INFO NET/IB : No device found.
+node8:3321487:3321716 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node8:3321487:3321716 [0] NCCL INFO NET/Socket : Using [0]eno1:192.168.1.9<0>
+node8:3321487:3321716 [0] NCCL INFO Using non-device net plugin version 0
+node8:3321487:3321716 [0] NCCL INFO Using network Socket
+node8:3321487:3321716 [0] NCCL INFO ncclCommInitRank comm 0xc84d1d0 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8875bcbd3681d9d1 - Init START
+node8:3321487:3321716 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node8:3321487:3321716 [0] NCCL INFO comm 0xc84d1d0 rank 3 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node8:3321487:3321716 [0] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] 1/-1/-1->3->-1
+node8:3321487:3321716 [0] NCCL INFO P2P Chunksize set to 131072
+node8:3321487:3321716 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [receive] via NET/Socket/0
+node8:3321487:3321716 [0] NCCL INFO Channel 01/0 : 2[0] -> 3[0] [receive] via NET/Socket/0
+node8:3321487:3321716 [0] NCCL INFO Channel 00/0 : 3[0] -> 0[0] [send] via NET/Socket/0
+node8:3321487:3321716 [0] NCCL INFO Channel 01/0 : 3[0] -> 0[0] [send] via NET/Socket/0
+node8:3321487:3321716 [0] NCCL INFO Connected all rings
+node8:3321487:3321716 [0] NCCL INFO Channel 01/0 : 1[0] -> 3[0] [receive] via NET/Socket/0
+node8:3321487:3321716 [0] NCCL INFO Channel 01/0 : 3[0] -> 1[0] [send] via NET/Socket/0
+node8:3321487:3321716 [0] NCCL INFO Channel 00/0 : 3[0] -> 2[0] [send] via NET/Socket/0
+node8:3321487:3321716 [0] NCCL INFO Connected all trees
+node8:3321487:3321716 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node8:3321487:3321716 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node8:3321487:3321716 [0] NCCL INFO TUNER/Plugin: Plugin load returned 11 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-tuner.so
+node8:3321487:3321716 [0] NCCL INFO TUNER/Plugin: Using internal tuner plugin.
+node8:3321487:3321716 [0] NCCL INFO ncclCommInitRank comm 0xc84d1d0 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8875bcbd3681d9d1 - Init COMPLETE
+node8:3321487:3321762 [0] NCCL INFO Using non-device net plugin version 0
+node8:3321487:3321762 [0] NCCL INFO Using network Socket
+node8:3321487:3321762 [0] NCCL INFO bootstrapSplit: comm 0xca7ee80 parent 0xc84d1d0 rank 3 nranks 4 color 116666945 key 3 prev 2 next 0 - DONE
+node8:3321487:3321762 [0] NCCL INFO ncclCommSplit comm 0xca7ee80 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xc84d1d0 color 116666945 key 3 commId 0xe257b9d2a0020ddd - Init START
+node8:3321487:3321762 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node8:3321487:3321762 [0] NCCL INFO comm 0xca7ee80 rank 3 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node8:3321487:3321762 [0] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] 1/-1/-1->3->-1
+node8:3321487:3321762 [0] NCCL INFO P2P Chunksize set to 131072
+node8:3321487:3321762 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [receive] via NET/Socket/0
+node8:3321487:3321762 [0] NCCL INFO Channel 01/0 : 2[0] -> 3[0] [receive] via NET/Socket/0
+node8:3321487:3321762 [0] NCCL INFO Channel 00/0 : 3[0] -> 0[0] [send] via NET/Socket/0
+node8:3321487:3321762 [0] NCCL INFO Channel 01/0 : 3[0] -> 0[0] [send] via NET/Socket/0
+node8:3321487:3321762 [0] NCCL INFO Connected all rings
+node5:1184483:1184716 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node5:1184483:1184716 [0] NCCL INFO NET/IB : No device found.
+node5:1184483:1184716 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eno1
+node5:1184483:1184716 [0] NCCL INFO NET/Socket : Using [0]eno1:192.168.1.6<0>
+node5:1184483:1184716 [0] NCCL INFO Using non-device net plugin version 0
+node5:1184483:1184716 [0] NCCL INFO Using network Socket
+node5:1184483:1184716 [0] NCCL INFO ncclCommInitRank comm 0xb5994f0 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8875bcbd3681d9d1 - Init START
+node5:1184483:1184716 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node5:1184483:1184716 [0] NCCL INFO comm 0xb5994f0 rank 0 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node5:1184483:1184716 [0] NCCL INFO Channel 00/02 :    0   1   2   3
+node5:1184483:1184716 [0] NCCL INFO Channel 01/02 :    0   1   2   3
+node5:1184483:1184716 [0] NCCL INFO Trees [0] 2/-1/-1->0->-1 [1] -1/-1/-1->0->1
+node5:1184483:1184716 [0] NCCL INFO P2P Chunksize set to 131072
+node5:1184483:1184716 [0] NCCL INFO Channel 00/0 : 3[0] -> 0[0] [receive] via NET/Socket/0
+node5:1184483:1184716 [0] NCCL INFO Channel 01/0 : 3[0] -> 0[0] [receive] via NET/Socket/0
+node5:1184483:1184716 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+node5:1184483:1184716 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+node5:1184483:1184716 [0] NCCL INFO Connected all rings
+node5:1184483:1184716 [0] NCCL INFO Channel 00/0 : 2[0] -> 0[0] [receive] via NET/Socket/0
+node5:1184483:1184716 [0] NCCL INFO Channel 00/0 : 0[0] -> 2[0] [send] via NET/Socket/0
+node5:1184483:1184716 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [receive] via NET/Socket/0
+node5:1184483:1184716 [0] NCCL INFO Connected all trees
+node5:1184483:1184716 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node5:1184483:1184716 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node5:1184483:1184716 [0] NCCL INFO TUNER/Plugin: Plugin load returned 11 : libnccl-net.so: cannot open shared object file: No such file or directory : when loading libnccl-tuner.so
+node5:1184483:1184716 [0] NCCL INFO TUNER/Plugin: Using internal tuner plugin.
+node5:1184483:1184716 [0] NCCL INFO ncclCommInitRank comm 0xb5994f0 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 commId 0x8875bcbd3681d9d1 - Init COMPLETE
+node5:1184483:1184762 [0] NCCL INFO Using non-device net plugin version 0
+node5:1184483:1184762 [0] NCCL INFO Using network Socket
+node5:1184483:1184762 [0] NCCL INFO bootstrapSplit: comm 0xb763f70 parent 0xb5994f0 rank 0 nranks 4 color 116666945 key 0 prev 3 next 1 - DONE
+node5:1184483:1184762 [0] NCCL INFO ncclCommSplit comm 0xb763f70 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xb5994f0 color 116666945 key 0 commId 0xe257b9d2a0020ddd - Init START
+node5:1184483:1184762 [0] NCCL INFO Setting affinity for GPU 0 to ff,ffffffff,ffffffff
+node5:1184483:1184762 [0] NCCL INFO comm 0xb763f70 rank 0 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+node5:1184483:1184762 [0] NCCL INFO Channel 00/02 :    0   1   2   3
+node5:1184483:1184762 [0] NCCL INFO Channel 01/02 :    0   1   2   3
+node5:1184483:1184762 [0] NCCL INFO Trees [0] 2/-1/-1->0->-1 [1] -1/-1/-1->0->1
+node5:1184483:1184762 [0] NCCL INFO P2P Chunksize set to 131072
+node5:1184483:1184762 [0] NCCL INFO Channel 00/0 : 3[0] -> 0[0] [receive] via NET/Socket/0
+node5:1184483:1184762 [0] NCCL INFO Channel 01/0 : 3[0] -> 0[0] [receive] via NET/Socket/0
+node5:1184483:1184762 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+node5:1184483:1184762 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+node5:1184483:1184762 [0] NCCL INFO Connected all rings
+node5:1184483:1184762 [0] NCCL INFO Channel 00/0 : 2[0] -> 0[0] [receive] via NET/Socket/0
+node5:1184483:1184762 [0] NCCL INFO Channel 00/0 : 0[0] -> 2[0] [send] via NET/Socket/0
+node5:1184483:1184762 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [receive] via NET/Socket/0
+/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1964: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+node7:4073220:4073504 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [send] via NET/SockMASTER_ADDR: node5
+INIT DONE: node7 rank 2
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 2104, in _run_ninja_build
+[rank2]:     subprocess.run(
+[rank2]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/subprocess.py", line 526, in run
+[rank2]:     raise CalledProcessError(retcode, process.args,
+[rank2]: subprocess.CalledProcessError: Command '['ninja', '-v']' returned non-zero exit status 1.
+
+[rank2]: The above exception was the direct cause of the following exception:
+
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/scratch/suhaskamath/a2p2_v0.1_working.py", line 1109, in <module>
+[rank2]:     checkpoint_dir = step_3_training()
+[rank2]:   File "/scratch/suhaskamath/a2p2_v0.1_working.py", line 455, in step_3_training
+[rank2]:     engine, _, _, _ = deepspeed.initialize(
+[rank2]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/__init__.py", line 214, in initialize
+[rank2]:     engine = DeepSpeedEngine(args=args,
+[rank2]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 365, in __init__
+[rank2]:     self._configure_optimizer(optimizer, model_parameters)
+[rank2]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1601, in _configure_optimizer
+[rank2]:     basic_optimizer = self._configure_basic_optimizer(model_parameters)
+[rank2]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1684, in _configure_basic_optimizer
+[rank2]:     optimizer = FusedAdam(
+[rank2]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/adam/fused_adam.py", line 94, in __init__
+[rank2]:     fused_adam_cuda = FusedAdamBuilder().load()
+[rank2]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 543, in load
+[rank2]:     return self.jit_load(verbose)
+[rank2]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 593, in jit_load
+[rank2]:     op_module = load(name=self.name,
+[rank2]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 1314, in load
+[rank2]:     return _jit_compile(
+[rank2]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 1721, in _jit_compile
+[rank2]:     _write_ninja_file_and_build_library(
+[rank2]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 1833, in _write_ninja_file_and_build_library
+[rank2]:     _run_ninja_build(
+[rank2]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 2120, in _run_ninja_build
+[rank2]:     raise RuntimeError(message) from e
+[rank2]: RuntimeError: Error building extension 'fused_adam': [1/3] /usr/local/cuda/bin/nvcc --generate-dependencies-with-compile --dependency-output multi_tensor_adam.cuda.o.d -DTORCH_EXTENSION_NAME=fused_adam -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE=\"_gcc\" -DPYBIND11_STDLIB=\"_libstdcpp\" -DPYBIND11_BUILD_ABI=\"_cxxabi1011\" -I/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/csrc/includes -I/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/csrc/adam -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/TH -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/THC -isystem /usr/local/cuda/include -isystem /mnt/data/miniconda3/envs/suhaskamath/include/python3.10 -D_GLIBCXX_USE_CXX11_ABI=0 -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr -gencode=arch=compute_86,code=compute_86 -gencode=arch=compute_86,code=sm_86 --compiler-options '-fPIC' -O3 -DVERSION_GE_1_1 -DVERSION_GE_1_3 -DVERSION_GE_1_5 -lineinfo --use_fast_math -gencode=arch=compute_86,code=sm_86 -gencode=arch=compute_86,code=compute_86 -UC10_USE_GLOG -DBF16_AVAILABLE -U__CUDA_NO_BFLOAT16_OPERATORS__ -U__CUDA_NO_BFLOAT162_OPERATORS__ -U__CUDA_NO_BFLOAT16_CONVERSIONS__ -std=c++17 -c /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/csrc/adam/multi_tensor_adam.cu -o multi_tensor_adam.cuda.o 
+[rank2]: FAILED: [code=1] multi_tensor_adam.cuda.o 
+[rank2]: /usr/local/cuda/bin/nvcc --generate-dependencies-with-compile --dependency-output multi_tensor_adam.cuda.o.d -DTORCH_EXTENSION_NAME=fused_adam -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE=\"_gcc\" -DPYBIND11_STDLIB=\"_libstdcpp\" -DPYBIND11_BUILD_ABI=\"_cxxabi1011\" -I/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/csrc/includes -I/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/csrc/adam -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/TH -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/THC -isystem /usr/local/cuda/include -isystem /mnt/data/miniconda3/envs/suhaskamath/include/python3.10 -D_GLIBCXX_USE_CXX11_ABI=0 -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr -gencode=arch=compute_86,code=compute_86 -gencode=arch=compute_86,code=sm_86 --compiler-options '-fPIC' -O3 -DVERSION_GE_1_1 -DVERSION_GE_1_3 -DVERSION_GE_1_5 -lineinfo --use_fast_math -gencode=arch=compute_86,code=sm_86 -gencode=arch=compute_86,code=compute_86 -UC10_USE_GLOG -DBF16_AVAILABLE -U__CUDA_NO_BFLOAT16_OPERATORS__ -U__CUDA_NO_BFLOAT162_OPERATORS__ -U__CUDA_NO_BFLOAT16_CONVERSIONS__ -std=c++17 -c /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/csrc/adam/multi_tensor_adam.cu -o multi_tensor_adam.cuda.o 
+[rank2]: In file included from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/c10/util/CallOnce.h:8,
+[rank2]:                  from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/ATen/Context.h:22,
+[rank2]:                  from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/ATen/ATen.h:7,
+[rank2]:                  from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/csrc/adam/multi_tensor_adam.cu:11:
+[rank2]: /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/c10/util/C++17.h:13:2: error: #error "You're trying to build PyTorch with a too old version of GCC. We need GCC 9 or later."
+[rank2]:  #error \
+[rank2]:   ^~~~~
+[rank2]: [2/3] c++ -MMD -MF fused_adam_frontend.o.d -DTORCH_EXTENSION_NAME=fused_adam -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE=\"_gcc\" -DPYBIND11_STDLIB=\"_libstdcpp\" -DPYBIND11_BUILD_ABI=\"_cxxabi1011\" -I/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/csrc/includes -I/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/csrc/adam -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/TH -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/THC -isystem /usr/local/cuda/include -isystem /mnt/data/miniconda3/envs/suhaskamath/include/python3.10 -D_GLIBCXX_USE_CXX11_ABI=0 -fPIC -std=c++17 -O3 -std=c++17 -g -Wno-reorder -DVERSION_GE_1_1 -DVERSION_GE_1_3 -DVERSION_GE_1_5 -UC10_USE_GLOG -DBF16_AVAILABLE -c /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/csrc/adam/fused_adam_frontend.cpp -o fused_adam_frontend.o 
+[rank2]: FAILED: [code=1] fused_adam_frontend.o 
+[rank2]: c++ -MMD -MF fused_adam_frontend.o.d -DTORCH_EXTENSION_NAME=fused_adam -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE=\"_gcc\" -DPYBIND11_STDLIB=\"_libstdcpp\" -DPYBIND11_BUILD_ABI=\"_cxxabi1011\" -I/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/csrc/includes -I/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/csrc/adam -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/TH -isystem /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/THC -isystem /usr/local/cuda/include -isystem /mnt/data/miniconda3/envs/suhaskamath/include/python3.10 -D_GLIBCXX_USE_CXX11_ABI=0 -fPIC -std=c++17 -O3 -std=c++17 -g -Wno-reorder -DVERSION_GE_1_1 -DVERSION_GE_1_3 -DVERSION_GE_1_5 -UC10_USE_GLOG -DBF16_AVAILABLE -c /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/csrc/adam/fused_adam_frontend.cpp -o fused_adam_frontend.o 
+[rank2]: In file included from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/ATen/core/TensorBase.h:14,
+[rank2]:                  from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/ATen/core/TensorBody.h:38,
+[rank2]:                  from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/ATen/core/Tensor.h:3,
+[rank2]:                  from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/ATen/Tensor.h:3,
+[rank2]:                  from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/torch/csrc/autograd/function_hook.h:3,
+[rank2]:                  from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/torch/csrc/autograd/cpp_hook.h:2,
+[rank2]:                  from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/torch/csrc/autograd/variable.h:6,
+[rank2]:                  from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/torch/csrc/autograd/autograd.h:3,
+[rank2]:                  from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/torch/csrc/api/include/torch/autograd.h:3,
+[rank2]:                  from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/torch/csrc/api/include/torch/all.h:7,
+[rank2]:                  from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/torch/extension.h:5,
+[rank2]:                  from /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/csrc/adam/fused_adam_frontend.cpp:6:
+[rank2]: /mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/include/c10/util/C++17.h:13:2: error: #error "You're trying to build PyTorch with a too old version of GCC. We need GCC 9 or later."
+[rank2]:  #error \
+[rank2]:   ^~~~~
+[rank2]: ninja: build stopped: subcommand failed.
+
+et/0
+node7:4073220:4073504 [0] NCCL INFO Channel 01/0 : 2[0] -> 3[0] [send] via NET/Socket/0
+node7:4073220:4073504 [0] NCCL INFO Connected all rings
+node7:4073220:4073504 [0] NCCL INFO Channel 00/0 : 0[0] -> 2[0] [receive] via NET/Socket/0
+node7:4073220:4073504 [0] NCCL INFO Channel 00/0 : 2[0] -> 0[0] [send] via NET/Socket/0
+node7:4073220:4073504 [0] NCCL INFO Channel 00/0 : 3[0] -> 2[0] [receive] via NET/Socket/0
+node7:4073220:4073504 [0] NCCL INFO Channel 00/0 : 2[0] -> 1[0] [send] via NET/Socket/0
+node7:4073220:4073504 [0] NCCL INFO Channel 01/0 : 2[0] -> 1[0] [send] via NET/Socket/0
+node7:4073220:4073504 [0] NCCL INFO Connected all trees
+node7:4073220:4073504 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node7:4073220:4073504 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node7:4073220:4073504 [0] NCCL INFO ncclCommSplit comm 0xb359de0 rank 2 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xb126a60 color 116666945 key 2 commId 0xe257b9d2a0020ddd - Init COMPLETE
+[rank2]:[W416 12:59:37.413342152 ProcessGroupNCCL.cpp:1250] Warning: WARNING: process group has NOT been destroyed before we destruct ProcessGroupNCCL. On normal program exit, the application should call destroy_process_group to ensure that any pending NCCL operations have finished in this process. In rare cases this process can exit before this point and block the progress of another member of the process group. This constraint has always been present,  but this warning has only been added since PyTorch 2.4 (function operator())
+node7:4073220:4073459 [0] NCCL INFO [Service thread] Connection closed by localRank 0
+node7:4073220:4073525 [0] NCCL INFO comm 0xb126a60 rank 2 nranks 4 cudaDev 0 busId 18000 - Abort COMPLETE
+node7:4073220:4073505 [0] NCCL INFO [Service thread] Connection closed by localRank 0
+node7:4073220:4073526 [0] NCCL INFO comm 0xb359de0 rank 2 nranks 4 cudaDev 0 busId 18000 - Abort COMPLETE
+srun: error: node7: task 2: Exited with exit code 1
+node6:640042:640319 [0] NCCL INFO Channel 01/0 : 1[0] -> 2[0] [send] via NET/SocMASTER_ADDR: node5
+INIT DONE: node6.iisc.ac.in rank 1
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/scratch/suhaskamath/a2p2_v0.1_working.py", line 1109, in <module>
+[rank1]:     checkpoint_dir = step_3_training()
+[rank1]:   File "/scratch/suhaskamath/a2p2_v0.1_working.py", line 455, in step_3_training
+[rank1]:     engine, _, _, _ = deepspeed.initialize(
+[rank1]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/__init__.py", line 214, in initialize
+[rank1]:     engine = DeepSpeedEngine(args=args,
+[rank1]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 365, in __init__
+[rank1]:     self._configure_optimizer(optimizer, model_parameters)
+[rank1]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1601, in _configure_optimizer
+[rank1]:     basic_optimizer = self._configure_basic_optimizer(model_parameters)
+[rank1]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1684, in _configure_basic_optimizer
+[rank1]:     optimizer = FusedAdam(
+[rank1]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/adam/fused_adam.py", line 94, in __init__
+[rank1]:     fused_adam_cuda = FusedAdamBuilder().load()
+[rank1]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 543, in load
+[rank1]:     return self.jit_load(verbose)
+[rank1]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 593, in jit_load
+[rank1]:     op_module = load(name=self.name,
+[rank1]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 1314, in load
+[rank1]:     return _jit_compile(
+[rank1]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 1746, in _jit_compile
+[rank1]:     return _import_module_from_library(name, build_directory, is_python_module)
+[rank1]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 2140, in _import_module_from_library
+[rank1]:     module = importlib.util.module_from_spec(spec)
+[rank1]:   File "<frozen importlib._bootstrap>", line 571, in module_from_spec
+[rank1]:   File "<frozen importlib._bootstrap_external>", line 1176, in create_module
+[rank1]:   File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+[rank1]: ImportError: /home/suhaskamath/.cache/torch_extensions/py310_cu121/fused_adam/fused_adam.so: cannot open shared object file: No such file or directory
+node5:1184483:1184762 [0] NCCLMASTER_ADDR: node5
+INIT DONE: node5.iisc.ac.in rank 0
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+
+>>> Starting training for ZeRO Stage 0
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/scratch/suhaskamath/a2p2_v0.1_working.py", line 1109, in <module>
+[rank0]:     checkpoint_dir = step_3_training()
+[rank0]:   File "/scratch/suhaskamath/a2p2_v0.1_working.py", line 455, in step_3_training
+[rank0]:     engine, _, _, _ = deepspeed.initialize(
+[rank0]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/__init__.py", line 214, in initialize
+[rank0]:     engine = DeepSpeedEngine(args=args,
+[rank0]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 365, in __init__
+[rank0]:     self._configure_optimizer(optimizer, model_parameters)
+[rank0]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1601, in _configure_optimizer
+[rank0]:     basic_optimizer = self._configure_basic_optimizer(model_parameters)
+[rank0]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1684, in _configure_basic_optimizer
+[rank0]:     optimizer = FusedAdam(
+[rank0]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/adam/fused_adam.py", line 94, in __init__
+[rank0]:     fused_adam_cuda = FusedAdamBuilder().load()
+[rank0]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 543, in load
+[rank0]:     return self.jit_load(verbose)
+[rank0]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 593, in jit_load
+[rank0]:     op_module = load(name=self.name,
+[rank0]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 1314, in load
+[rank0]:     return _jit_compile(
+[rank0]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 1746, in _jit_compile
+[rank0]:     return _import_module_from_library(name, build_directory, is_python_module)
+[rank0]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 2140, in _import_module_from_library
+[rank0]:     module = importlib.util.module_from_spec(spec)
+[rank0]:   File "<frozen importlib._bootstrap>", line 571, in module_from_spec
+[rank0]:   File "<frozen importlib._bootstrap_external>", line 1176, in create_module
+[rank0]:   File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+[rank0]: ImportError: /home/suhaskamath/.cache/torch_extensions/py310_cu121/fused_adam/fused_adam.so: cannot open shared object file: No such file or directory
+ket/0
+node6:640042:640319 [0] NCCL INFO Connected all rings
+node6:640042:640319 [0] NCCL INFO Channel 01/0 : 3[0] -> 1[0] [receive] via NET/Socket/0
+node6:640042:640319 [0] NCCL INFO Channel 01/0 : 1[0] -> 3[0] [send] via NET/Socket/0
+node6:640042:640319 [0] NCCL INFO Channel 00/0 : 2[0] -> 1[0] [receive] via NET/Socket/0
+node6:640042:640319 [0] NCCL INFO Channel 01/0 : 2[0] -> 1[0] [receive] via NET/Socket/0
+node6:640042:640319 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [send] via NET/Socket/0
+node6:640042:640319 [0] NCCL INFO Connected all trees
+node6:640042:640319 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node6:640042:640319 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node6:640042:640319 [0] NCCL INFO ncclCommSplit comm 0xbceea30 rank 1 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xbb23da0 color 116666945 key 1 commId 0xe257b9d2a0020ddd - Init COMPLETE
+[rank1]:[W416 12:59:33.302887373 ProcessGroupNCCL.cpp:1250] Warning: WARNING: process group has NOT been destroyed before we destruct ProcessGroupNCCL. On normal program exit, the application should call destroy_process_group to ensure that any pending NCCL operations have finished in this process. In rare cases this process can exit before this point and block the progress of another member of the process group. This constraint has always been present,  but this warning has only been added since PyTorch 2.4 (function operator())
+ INFO Connected all trees
+node5:1184483:1184762 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node5:1184483:1184762 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node5:1184483:1184762 [0] NCCL INFO ncclCommSplit comm 0xb763f70 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xb5994f0 color 116666945 key 0 commId 0xe257b9d2a0020ddd - Init COMPLETE
+[rank0]:[W416 13:00:15.163990622 ProcessGroupNCCL.cpp:1250] Warning: WARNING: process group has NOT been destroyed before we destruct ProcessGroupNCCL. On normal program exit, the application should call destroy_process_group to ensure that any pending NCCL operations have finished in this process. In rare cases this process can exit before this point and block the progress of another member of the process group. This constraint has always been present,  but this warning has only been added since PyTorch 2.4 (function operator())
+node6:640042:640272 [0] NCCL INFO [Service thread] Connection closed by localRank 0
+node6:640042:640339 [0] NCCL INFO comm 0xbb23da0 rank 1 nranks 4 cudaDev 0 busId 18000 - Abort COMPLETE
+node6:640042:640320 [0] NCCL INFO [Service thread] Connection closed by localRank 0
+node6:640042:640340 [0] NCCL INFO comm 0xbceea30 rank 1 nranks 4 cudaDev 0 busId 18000 - Abort COMPLETE
+node5:1184483:1184717 [0] NCCL INFO [Service thread] Connection closed by localRank 0
+node5:1184483:1184797 [0] NCCL INFO comm 0xb5994f0 rank 0 nranks 4 cudaDev 0 busId 18000 - Abort COMPLETE
+node5:1184483:1184763 [0] NCCL INFO [Service thread] Connection closed by localRank 0
+node5:1184483:1184798 [0] NCCL INFO comm 0xb763f70 rank 0 nranks 4 cudaDev 0 busId 18000 - Abort COMPLETE
+srun: error: node6: task 1: Exited with exit code 1
+srun: error: node5: task 0: Exited with exit code 1
+node8:3321487:3321762 [0] MASTER_ADDR: node5
+INIT DONE: node8 rank 3
+>>> Starting ML Assignment 2 Pipeline (Part 2)...
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/scratch/suhaskamath/a2p2_v0.1_working.py", line 1109, in <module>
+[rank3]:     checkpoint_dir = step_3_training()
+[rank3]:   File "/scratch/suhaskamath/a2p2_v0.1_working.py", line 455, in step_3_training
+[rank3]:     engine, _, _, _ = deepspeed.initialize(
+[rank3]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/__init__.py", line 214, in initialize
+[rank3]:     engine = DeepSpeedEngine(args=args,
+[rank3]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 365, in __init__
+[rank3]:     self._configure_optimizer(optimizer, model_parameters)
+[rank3]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1601, in _configure_optimizer
+[rank3]:     basic_optimizer = self._configure_basic_optimizer(model_parameters)
+[rank3]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1684, in _configure_basic_optimizer
+[rank3]:     optimizer = FusedAdam(
+[rank3]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/adam/fused_adam.py", line 94, in __init__
+[rank3]:     fused_adam_cuda = FusedAdamBuilder().load()
+[rank3]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 543, in load
+[rank3]:     return self.jit_load(verbose)
+[rank3]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 593, in jit_load
+[rank3]:     op_module = load(name=self.name,
+[rank3]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 1314, in load
+[rank3]:     return _jit_compile(
+[rank3]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 1746, in _jit_compile
+[rank3]:     return _import_module_from_library(name, build_directory, is_python_module)
+[rank3]:   File "/mnt/data/miniconda3/envs/suhaskamath/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 2140, in _import_module_from_library
+[rank3]:     module = importlib.util.module_from_spec(spec)
+[rank3]:   File "<frozen importlib._bootstrap>", line 571, in module_from_spec
+[rank3]:   File "<frozen importlib._bootstrap_external>", line 1176, in create_module
+[rank3]:   File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+[rank3]: ImportError: /home/suhaskamath/.cache/torch_extensions/py310_cu121/fused_adam/fused_adam.so: cannot open shared object file: No such file or directory
+NCCL INFO Channel 01/0 : 1[0] -> 3[0] [receive] via NET/Socket/0
+node8:3321487:3321762 [0] NCCL INFO Channel 01/0 : 3[0] -> 1[0] [send] via NET/Socket/0
+node8:3321487:3321762 [0] NCCL INFO Channel 00/0 : 3[0] -> 2[0] [send] via NET/Socket/0
+node8:3321487:3321762 [0] NCCL INFO Connected all trees
+node8:3321487:3321762 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+node8:3321487:3321762 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+node8:3321487:3321762 [0] NCCL INFO ncclCommSplit comm 0xca7ee80 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId 18000 parent 0xc84d1d0 color 116666945 key 3 commId 0xe257b9d2a0020ddd - Init COMPLETE
+[rank3]:[W416 12:59:47.175942836 ProcessGroupNCCL.cpp:1250] Warning: WARNING: process group has NOT been destroyed before we destruct ProcessGroupNCCL. On normal program exit, the application should call destroy_process_group to ensure that any pending NCCL operations have finished in this process. In rare cases this process can exit before this point and block the progress of another member of the process group. This constraint has always been present,  but this warning has only been added since PyTorch 2.4 (function operator())
+node8:3321487:3321717 [0] NCCL INFO [Service thread] Connection closed by localRank 0
+node8:3321487:3321772 [0] NCCL INFO comm 0xc84d1d0 rank 3 nranks 4 cudaDev 0 busId 18000 - Abort COMPLETE
+node8:3321487:3321763 [0] NCCL INFO [Service thread] Connection closed by localRank 0
+node8:3321487:3321773 [0] NCCL INFO comm 0xca7ee80 rank 3 nranks 4 cudaDev 0 busId 18000 - Abort COMPLETE
+srun: error: node8: task 3: Exited with exit code 1

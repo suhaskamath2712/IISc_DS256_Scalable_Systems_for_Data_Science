@@ -1,0 +1,256 @@
+Suhas:
+>>> Starting Pipeline Execution...
+
+--- Running Step 1: WARC to Parquet ---
+Writing Stage 1 output to /content/drive/MyDrive/SSDS_Assignment/Assignment1...
+✅ Step 1 completed in: 434.13s
+
+--- Running Step 2: Ingestion & Filtering ---
+Loading blacklist categories...
+✓ STEP 2 schema validation passed!
+Step 2 count: 40781
+✅ Step 2 completed in: 216.21s
+
+--- Running Step 3: Text Extraction ---
+✓ STEP 3 schema validation passed!
+Step 3 count: 36780
+✅ Step 3 completed in: 1192.53s
+
+--- Running Step 4: Language Identification ---
+✓ STEP 4 schema validation passed!
+Step 4 count: 13018
+✅ Step 4 completed in: 23.09s
+
+--- Running Step 5a: Deduplication (LSH) ---
+✓ STEP 5 schema validation passed!
+Step 5a count: 10573
+✅ Step 5a completed in: 295.65s
+
+--- Running Step 5b: Deduplication (MD5) ---
+✓ STEP 5 schema validation passed!
+Step 5b count: 11739
+✅ Step 5b completed in: 4.08s
+
+--- Running Step 6: Tokenization (LSH Path) ---
+✓ STEP 6 schema validation passed!
+Final Step 6 (LSH) count: 10573
+✅ Step 6 (LSH) completed in: 1.35s
+
+--- Running Step 6: Tokenization (MD5 Path) ---
+✓ STEP 6 schema validation passed!
+Final Step 6 (MD5) count: 11739
+✅ Step 6 (MD5) completed in: 0.31s
+
+=======================================
+🚀 Total E2E execution time: 1734.78s
+=======================================
+
+Moupriya (Partial Run, took 1h 40m):
+>>> Starting Pipeline Execution...
+
+--- Running Step 1: WARC to Parquet ---
+Step 1 Complete: Parquet files stored in /content/drive/MyDrive/ds256_assignment1_output/
+✅ Step 1 completed in: 431.13s
+
+--- Running Step 2: Ingestion & Filtering ---
+Loading blacklist categories...
+✓ STEP 2 schema validation passed!
+Step 2 count: 40985
+✅ Step 2 completed in: 175.73s
+
+--- Running Step 3: Text Extraction ---
+✓ STEP 3 schema validation passed!
+Step 3 count: 39644
+✅ Step 3 completed in: 4448.76s
+
+--- Running Step 4: Language Identification ---
+✓ STEP 4 schema validation passed!
+<crashed>
+
+x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=
+x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=
+1. Replace Suhas Step 1 with Moupriya Step 1 for correctness:
+
+>>> Starting Pipeline Execution...
+
+--- Running Step 1: WARC to Parquet ---
+Step 1 Complete: Parquet files stored in /content/drive/MyDrive/SSDS_Assignment/Assignment1
+✅ Step 1 completed in: 573.78s
+
+--- Running Step 2: Ingestion & Filtering ---
+Loading blacklist categories...
+✓ STEP 2 schema validation passed!
+Step 2 count: 40985
+✅ Step 2 completed in: 259.13s
+
+--- Running Step 3: Text Extraction ---
+✓ STEP 3 schema validation passed!
+Step 3 count: 36781
+✅ Step 3 completed in: 1199.56s
+
+--- Running Step 4: Language Identification ---
+✓ STEP 4 schema validation passed!
+Step 4 count: 13037
+✅ Step 4 completed in: 30.05s
+
+--- Running Step 5a: Deduplication (LSH) ---
+✓ STEP 5 schema validation passed!
+Step 5a count: 10536
+✅ Step 5a completed in: 300.94s
+
+--- Running Step 5b: Deduplication (MD5) ---
+✓ STEP 5 schema validation passed!
+Step 5b count: 11758
+✅ Step 5b completed in: 2.18s
+
+--- Running Step 6: Tokenization (LSH Path) ---
+✓ STEP 6 schema validation passed!
+Final Step 6 (LSH) count: 10536
+✅ Step 6 (LSH) completed in: 0.46s
+
+--- Running Step 6: Tokenization (MD5 Path) ---
+✓ STEP 6 schema validation passed!
+Final Step 6 (MD5) count: 11758
+✅ Step 6 (MD5) completed in: 0.35s
+
+=======================================
+🚀 Total E2E execution time: 2367.86s
+=======================================
+
+x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=
+x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=
+2. Replace Suhas Step 3 with Moupriya Step 3 for correctness (takes more time!):
+
+>>> Starting Pipeline Execution...
+
+--- Running Step 2: Ingestion & Filtering ---
+Loading blacklist categories...
+✓ STEP 2 schema validation passed!
+Step 2 count: 40985
+✅ Step 2 completed in: 214.12s
+
+--- Running Step 3: Text Extraction ---
+✓ STEP 3 schema validation passed!
+Step 3 count: 36829
+✅ Step 3 completed in: 3119.49s
+
+--- Running Step 4: Language Identification ---
+✓ STEP 4 schema validation passed!
+Step 4 count: 13111
+✅ Step 4 completed in: 35.42s
+
+--- Running Step 5a: Deduplication (LSH) ---
+✓ STEP 5 schema validation passed!
+Step 5a count: 10263
+✅ Step 5a completed in: 302.94s
+
+--- Running Step 5b: Deduplication (MD5) ---
+✓ STEP 5 schema validation passed!
+Step 5b count: 11796
+✅ Step 5b completed in: 3.22s
+
+--- Running Step 6: Tokenization (LSH Path) ---
+✓ STEP 6 schema validation passed!
+Final Step 6 (LSH) count: 10263
+✅ Step 6 (LSH) completed in: 0.71s
+
+--- Running Step 6: Tokenization (MD5 Path) ---
+✓ STEP 6 schema validation passed!
+Final Step 6 (MD5) count: 11796
+✅ Step 6 (MD5) completed in: 0.26s
+
+=======================================
+🚀 Total E2E execution time: 3677.49s
+=======================================
+
+(Optimised with Gemini, but Gemini was wrong, so did not work out :|)
+
+x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=
+x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=
+2. Replace Suhas Step 3 with Moupriya Step 3 for correctness (takes more time!):
+>>> Starting Pipeline Execution...
+
+--- Running Step 2: Ingestion & Filtering ---
+Loading blacklist categories...
+✓ STEP 2 schema validation passed!
+Step 2 count: 40985
+✅ Step 2 completed in: 199.94s
+
+--- Running Step 3: Text Extraction ---
+✓ STEP 3 schema validation passed!
+Step 3 count: 39644
+✅ Step 3 completed in: 4297.82s
+
+--- Running Step 4: Language Identification ---
+✓ STEP 4 schema validation passed!
+Step 4 count: 14303
+✅ Step 4 completed in: 26.87s
+
+--- Running Step 5a: Deduplication (LSH) ---
+✓ STEP 5 schema validation passed!
+Step 5a count: 11224
+✅ Step 5a completed in: 306.93s
+
+--- Running Step 5b: Deduplication (MD5) ---
+✓ STEP 5 schema validation passed!
+Step 5b count: 12962
+✅ Step 5b completed in: 2.08s
+
+--- Running Step 6: Tokenization (LSH Path) ---
+✓ STEP 6 schema validation passed!
+Final Step 6 (LSH) count: 11224
+✅ Step 6 (LSH) completed in: 0.38s
+
+--- Running Step 6: Tokenization (MD5 Path) ---
+✓ STEP 6 schema validation passed!
+Final Step 6 (MD5) count: 12962
+✅ Step 6 (MD5) completed in: 0.28s
+
+=======================================
+🚀 Total E2E execution time: 4835.92s
+=======================================	
+
+x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=
+x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=
+2. Replace Suhas Step 3 with Moupriya Step 3 for correctness (optimised with ChatGPT):
+>>> Starting Pipeline Execution...
+
+--- Running Step 2: Ingestion & Filtering ---
+Loading blacklist categories...
+✓ STEP 2 schema validation passed!
+Step 2 count: 40985
+✅ Step 2 completed in: 331.94s
+
+--- Running Step 3: Text Extraction ---
+✓ STEP 3 schema validation passed!
+Step 3 count: 39644
+✅ Step 3 completed in: 2276.96s
+
+--- Running Step 4: Language Identification ---
+✓ STEP 4 schema validation passed!
+Step 4 count: 14303
+✅ Step 4 completed in: 40.40s
+
+--- Running Step 5a: Deduplication (LSH) ---
+✓ STEP 5 schema validation passed!
+Step 5a count: 11490
+✅ Step 5a completed in: 341.06s
+
+--- Running Step 5b: Deduplication (MD5) ---
+✓ STEP 5 schema validation passed!
+Step 5b count: 12962
+✅ Step 5b completed in: 3.58s
+
+--- Running Step 6: Tokenization (LSH Path) ---
+✓ STEP 6 schema validation passed!
+Final Step 6 (LSH) count: 11490
+✅ Step 6 (LSH) completed in: 0.94s
+
+--- Running Step 6: Tokenization (MD5 Path) ---
+✓ STEP 6 schema validation passed!
+Final Step 6 (MD5) count: 12962
+✅ Step 6 (MD5) completed in: 0.53s
+
+=======================================
+🚀 Total E2E execution time: 2997.20s
+=======================================d

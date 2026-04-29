@@ -1,0 +1,250 @@
+26/03/04 08:31:49 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/03/04 08:31:50 INFO SparkContext: Running Spark version 3.5.4
+26/03/04 08:31:50 INFO SparkContext: OS info Linux, 4.18.0-553.33.1.el8_10.x86_64, amd64
+26/03/04 08:31:50 INFO SparkContext: Java version 1.8.0_432
+26/03/04 08:31:50 INFO ResourceUtils: ==============================================================
+26/03/04 08:31:50 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/03/04 08:31:50 INFO ResourceUtils: ==============================================================
+26/03/04 08:31:50 INFO SparkContext: Submitted application: LLM_Preprocessing_Pipeline
+26/03/04 08:31:50 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memoryOverhead -> name: memoryOverhead, amount: 4096, script: , vendor: , cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 6144, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/03/04 08:31:50 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/03/04 08:31:50 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/03/04 08:31:50 INFO SecurityManager: Changing view acls to: suhaskamath
+26/03/04 08:31:50 INFO SecurityManager: Changing modify acls to: suhaskamath
+26/03/04 08:31:50 INFO SecurityManager: Changing view acls groups to: 
+26/03/04 08:31:50 INFO SecurityManager: Changing modify acls groups to: 
+26/03/04 08:31:50 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: suhaskamath; groups with view permissions: EMPTY; users with modify permissions: suhaskamath; groups with modify permissions: EMPTY
+26/03/04 08:31:51 INFO Utils: Successfully started service 'sparkDriver' on port 42559.
+26/03/04 08:31:51 INFO SparkEnv: Registering MapOutputTracker
+26/03/04 08:31:51 INFO SparkEnv: Registering BlockManagerMaster
+26/03/04 08:31:51 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/03/04 08:31:51 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/03/04 08:31:51 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/03/04 08:31:51 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-e9720c0c-b148-4aed-ade6-72f5bb06ed09
+26/03/04 08:31:51 INFO MemoryStore: MemoryStore started with capacity 2004.6 MiB
+26/03/04 08:31:51 INFO SparkEnv: Registering OutputCommitCoordinator
+26/03/04 08:31:51 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/03/04 08:31:51 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+26/03/04 08:31:51 INFO Utils: Successfully started service 'SparkUI' on port 4041.
+26/03/04 08:31:51 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at master.iisc.ac.in/192.168.1.1:8032
+26/03/04 08:31:52 INFO Configuration: resource-types.xml not found
+26/03/04 08:31:52 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/03/04 08:31:52 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (12288 MB per container)
+26/03/04 08:31:52 INFO Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
+26/03/04 08:31:52 INFO Client: Setting up container launch context for our AM
+26/03/04 08:31:52 INFO Client: Setting up the launch environment for our AM container
+26/03/04 08:31:52 INFO Client: Preparing resources for our AM container
+26/03/04 08:31:52 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/03/04 08:31:52 INFO Client: Uploading resource file:/tmp/spark-f6c4c225-8226-4ba6-8a28-d1e789664653/__spark_libs__1433005843032024085.zip -> hdfs://master.iisc.ac.in:9000/user/suhaskamath/.sparkStaging/application_1772492797887_0116/__spark_libs__1433005843032024085.zip
+26/03/04 08:31:59 INFO Client: Uploading resource file:/scratch/suhaskamath/spark_env.tar.gz#environment -> hdfs://master.iisc.ac.in:9000/user/suhaskamath/.sparkStaging/application_1772492797887_0116/spark_env.tar.gz
+26/03/04 08:32:00 INFO Client: Uploading resource file:/opt/spark/python/lib/pyspark.zip -> hdfs://master.iisc.ac.in:9000/user/suhaskamath/.sparkStaging/application_1772492797887_0116/pyspark.zip
+26/03/04 08:32:00 INFO Client: Uploading resource file:/opt/spark/python/lib/py4j-0.10.9.7-src.zip -> hdfs://master.iisc.ac.in:9000/user/suhaskamath/.sparkStaging/application_1772492797887_0116/py4j-0.10.9.7-src.zip
+26/03/04 08:32:00 INFO Client: Uploading resource file:/tmp/spark-f6c4c225-8226-4ba6-8a28-d1e789664653/__spark_conf__7153089884201196806.zip -> hdfs://master.iisc.ac.in:9000/user/suhaskamath/.sparkStaging/application_1772492797887_0116/__spark_conf__.zip
+26/03/04 08:32:00 INFO SecurityManager: Changing view acls to: suhaskamath
+26/03/04 08:32:00 INFO SecurityManager: Changing modify acls to: suhaskamath
+26/03/04 08:32:00 INFO SecurityManager: Changing view acls groups to: 
+26/03/04 08:32:00 INFO SecurityManager: Changing modify acls groups to: 
+26/03/04 08:32:00 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: suhaskamath; groups with view permissions: EMPTY; users with modify permissions: suhaskamath; groups with modify permissions: EMPTY
+26/03/04 08:32:01 INFO Client: Submitting application application_1772492797887_0116 to ResourceManager
+26/03/04 08:32:01 INFO YarnClientImpl: Submitted application application_1772492797887_0116
+26/03/04 08:32:02 INFO Client: Application report for application_1772492797887_0116 (state: ACCEPTED)
+26/03/04 08:32:02 INFO Client: 
+	 client token: N/A
+	 diagnostics: AM container is launched, waiting for AM container to Register with RM
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: root.ds256.team9
+	 start time: 1772593321022
+	 final status: UNDEFINED
+	 tracking URL: http://master.iisc.ac.in:8088/proxy/application_1772492797887_0116/
+	 user: suhaskamath
+26/03/04 08:32:10 INFO Client: Application report for application_1772492797887_0116 (state: RUNNING)
+26/03/04 08:32:10 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 192.168.1.6
+	 ApplicationMaster RPC port: -1
+	 queue: root.ds256.team9
+	 start time: 1772593321022
+	 final status: UNDEFINED
+	 tracking URL: http://master.iisc.ac.in:8088/proxy/application_1772492797887_0116/
+	 user: suhaskamath
+26/03/04 08:32:10 INFO YarnClientSchedulerBackend: Application application_1772492797887_0116 has started running.
+26/03/04 08:32:10 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 39401.
+26/03/04 08:32:10 INFO NettyBlockTransferService: Server created on master.iisc.ac.in:39401
+26/03/04 08:32:10 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/03/04 08:32:10 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, master.iisc.ac.in, 39401, None)
+26/03/04 08:32:10 INFO BlockManagerMasterEndpoint: Registering block manager master.iisc.ac.in:39401 with 2004.6 MiB RAM, BlockManagerId(driver, master.iisc.ac.in, 39401, None)
+26/03/04 08:32:10 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, master.iisc.ac.in, 39401, None)
+26/03/04 08:32:10 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, master.iisc.ac.in, 39401, None)
+26/03/04 08:32:10 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> master.iisc.ac.in, PROXY_URI_BASES -> http://master.iisc.ac.in:8088/proxy/application_1772492797887_0116), /proxy/application_1772492797887_0116
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /jobs: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /jobs/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /jobs/job: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /jobs/job/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /stages: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /stages/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /stages/stage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /stages/stage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /stages/pool: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /stages/pool/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /storage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /storage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /storage/rdd: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /storage/rdd/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /environment: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /environment/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /executors: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /executors/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /executors/threadDump: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /executors/threadDump/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /static: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /api: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /jobs/job/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /stages/stage/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO ServerInfo: Adding filter to /metrics/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/03/04 08:32:10 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark-client://YarnAM)
+26/03/04 08:32:19 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (192.168.1.7:36514) with ID 1,  ResourceProfileId 0
+26/03/04 08:32:19 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (192.168.1.5:50602) with ID 2,  ResourceProfileId 0
+26/03/04 08:32:19 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.8
+26/03/04 08:32:19 INFO BlockManagerMasterEndpoint: Registering block manager node4.iisc.ac.in:40495 with 3.0 GiB RAM, BlockManagerId(2, node4.iisc.ac.in, 40495, None)
+26/03/04 08:32:19 INFO BlockManagerMasterEndpoint: Registering block manager node6.iisc.ac.in:36233 with 3.0 GiB RAM, BlockManagerId(1, node6.iisc.ac.in, 36233, None)
+>>> Starting Pipeline Execution...
+Step 1 Complete: Parquet files stored in hdfs:///user/suhaskamath/
+[TIMING] Step 1 (warc->parquet): 81.26s
+Loading blacklist categories from HDFS...
+✓ STEP 2 schema validation passed!
+26/03/04 08:35:06 ERROR YarnScheduler: Lost executor 1 on node6.iisc.ac.in: Container from a bad node: container_1772492797887_0116_01_000002 on host: node6.iisc.ac.in. Exit status: 143. Diagnostics: [2026-03-04 08:37:42.523]Container killed on request. Exit code is 143
+[2026-03-04 08:37:42.523]Container exited with a non-zero exit code 143. 
+[2026-03-04 08:37:42.524]Killed by external signal
+.
+26/03/04 08:35:14 ERROR YarnScheduler: Lost executor 2 on node4.iisc.ac.in: Container from a bad node: container_1772492797887_0116_01_000003 on host: node4.iisc.ac.in. Exit status: 143. Diagnostics: [2026-03-04 08:35:07.975]Container killed on request. Exit code is 143
+[2026-03-04 08:35:07.975]Container exited with a non-zero exit code 143. 
+[2026-03-04 08:35:07.975]Killed by external signal
+.
+26/03/04 08:35:21 ERROR YarnClientSchedulerBackend: YARN application has exited unexpectedly with state FAILED! Check the YARN application logs for more details.
+26/03/04 08:35:21 ERROR YarnClientSchedulerBackend: Diagnostics message: Application application_1772492797887_0116 failed 2 times due to AM Container for appattempt_1772492797887_0116_000002 exited with  exitCode: -1000
+Failing this attempt.Diagnostics: [2026-03-04 08:38:37.649]File does not exist: hdfs://master.iisc.ac.in:9000/user/suhaskamath/.sparkStaging/application_1772492797887_0116/pyspark.zip
+java.io.FileNotFoundException: File does not exist: hdfs://master.iisc.ac.in:9000/user/suhaskamath/.sparkStaging/application_1772492797887_0116/pyspark.zip
+	at org.apache.hadoop.hdfs.DistributedFileSystem$29.doCall(DistributedFileSystem.java:1832)
+	at org.apache.hadoop.hdfs.DistributedFileSystem$29.doCall(DistributedFileSystem.java:1825)
+	at org.apache.hadoop.fs.FileSystemLinkResolver.resolve(FileSystemLinkResolver.java:81)
+	at org.apache.hadoop.hdfs.DistributedFileSystem.getFileStatus(DistributedFileSystem.java:1840)
+	at org.apache.hadoop.yarn.util.FSDownload.verifyAndCopy(FSDownload.java:283)
+	at org.apache.hadoop.yarn.util.FSDownload.access$000(FSDownload.java:72)
+	at org.apache.hadoop.yarn.util.FSDownload$2.run(FSDownload.java:433)
+	at org.apache.hadoop.yarn.util.FSDownload$2.run(FSDownload.java:430)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at javax.security.auth.Subject.doAs(Subject.java:422)
+	at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1953)
+	at org.apache.hadoop.yarn.util.FSDownload.call(FSDownload.java:430)
+	at org.apache.hadoop.yarn.server.nodemanager.containermanager.localizer.ContainerLocalizer$FSDownloadWrapper.doDownloadCall(ContainerLocalizer.java:257)
+	at org.apache.hadoop.yarn.server.nodemanager.containermanager.localizer.ContainerLocalizer$FSDownloadWrapper.call(ContainerLocalizer.java:250)
+	at org.apache.hadoop.yarn.server.nodemanager.containermanager.localizer.ContainerLocalizer$FSDownloadWrapper.call(ContainerLocalizer.java:238)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+
+For more detailed output, check the application tracking page: http://master.iisc.ac.in:8088/cluster/app/application_1772492797887_0116 Then click on links to logs of each attempt.
+. Failing the application.
+26/03/04 08:35:21 ERROR TransportClient: Failed to send RPC RPC 5603236946749510204 to /192.168.1.6:39174: io.netty.channel.StacklessClosedChannelException
+io.netty.channel.StacklessClosedChannelException
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.write(Object, ChannelPromise)(Unknown Source)
+26/03/04 08:35:21 ERROR YarnSchedulerBackend$YarnSchedulerEndpoint: Sending RequestExecutors(Map(),Map(),Map(),Set()) to AM was unsuccessful
+java.io.IOException: Failed to send RPC RPC 5603236946749510204 to /192.168.1.6:39174: io.netty.channel.StacklessClosedChannelException
+	at org.apache.spark.network.client.TransportClient$RpcChannelListener.handleFailure(TransportClient.java:395)
+	at org.apache.spark.network.client.TransportClient$StdChannelListener.operationComplete(TransportClient.java:372)
+	at io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:590)
+	at io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:557)
+	at io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:492)
+	at io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:636)
+	at io.netty.util.concurrent.DefaultPromise.setFailure0(DefaultPromise.java:629)
+	at io.netty.util.concurrent.DefaultPromise.tryFailure(DefaultPromise.java:118)
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.safeSetFailure(AbstractChannel.java:999)
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.write(AbstractChannel.java:860)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.write(DefaultChannelPipeline.java:1367)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:877)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWriteAndFlush(AbstractChannelHandlerContext.java:940)
+	at io.netty.channel.AbstractChannelHandlerContext$WriteTask.run(AbstractChannelHandlerContext.java:1247)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:174)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:167)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:470)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:569)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: io.netty.channel.StacklessClosedChannelException
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.write(Object, ChannelPromise)(Unknown Source)
+26/03/04 08:35:21 ERROR Utils: Uncaught exception in thread YARN application state monitor
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.scheduler.cluster.CoarseGrainedSchedulerBackend.requestTotalExecutors(CoarseGrainedSchedulerBackend.scala:847)
+	at org.apache.spark.scheduler.cluster.YarnSchedulerBackend.stop(YarnSchedulerBackend.scala:114)
+	at org.apache.spark.scheduler.cluster.YarnClientSchedulerBackend.stop(YarnClientSchedulerBackend.scala:178)
+	at org.apache.spark.scheduler.TaskSchedulerImpl.$anonfun$stop$2(TaskSchedulerImpl.scala:992)
+	at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1375)
+	at org.apache.spark.scheduler.TaskSchedulerImpl.stop(TaskSchedulerImpl.scala:992)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$stop$4(DAGScheduler.scala:2976)
+	at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1375)
+	at org.apache.spark.scheduler.DAGScheduler.stop(DAGScheduler.scala:2976)
+	at org.apache.spark.SparkContext.$anonfun$stop$12(SparkContext.scala:2258)
+	at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1375)
+	at org.apache.spark.SparkContext.stop(SparkContext.scala:2258)
+	at org.apache.spark.SparkContext.stop(SparkContext.scala:2211)
+	at org.apache.spark.scheduler.cluster.YarnClientSchedulerBackend$MonitorThread.run(YarnClientSchedulerBackend.scala:125)
+Caused by: java.io.IOException: Failed to send RPC RPC 5603236946749510204 to /192.168.1.6:39174: io.netty.channel.StacklessClosedChannelException
+	at org.apache.spark.network.client.TransportClient$RpcChannelListener.handleFailure(TransportClient.java:395)
+	at org.apache.spark.network.client.TransportClient$StdChannelListener.operationComplete(TransportClient.java:372)
+	at io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:590)
+	at io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:557)
+	at io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:492)
+	at io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:636)
+	at io.netty.util.concurrent.DefaultPromise.setFailure0(DefaultPromise.java:629)
+	at io.netty.util.concurrent.DefaultPromise.tryFailure(DefaultPromise.java:118)
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.safeSetFailure(AbstractChannel.java:999)
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.write(AbstractChannel.java:860)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.write(DefaultChannelPipeline.java:1367)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:877)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWriteAndFlush(AbstractChannelHandlerContext.java:940)
+	at io.netty.channel.AbstractChannelHandlerContext$WriteTask.run(AbstractChannelHandlerContext.java:1247)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:174)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:167)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:470)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:569)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: io.netty.channel.StacklessClosedChannelException
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.write(Object, ChannelPromise)(Unknown Source)
+Traceback (most recent call last):
+  File "/scratch/suhaskamath/a1_v0.2_small_2.py", line 1436, in <module>
+    _n2 = df_s2.count()
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/sql/dataframe.py", line 1240, in count
+  File "/opt/spark/python/lib/py4j-0.10.9.7-src.zip/py4j/java_gateway.py", line 1323, in __call__
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/errors/exceptions/captured.py", line 179, in deco
+  File "/opt/spark/python/lib/py4j-0.10.9.7-src.zip/py4j/protocol.py", line 328, in get_return_value
+py4j.protocol.Py4JJavaError: An error occurred while calling o122.count.
+: org.apache.spark.SparkException: Job 4 cancelled because SparkContext was shut down
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$cleanUpAfterSchedulerStop$1(DAGScheduler.scala:1253)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$cleanUpAfterSchedulerStop$1$adapted(DAGScheduler.scala:1251)
+	at scala.collection.mutable.HashSet.foreach(HashSet.scala:79)
+	at org.apache.spark.scheduler.DAGScheduler.cleanUpAfterSchedulerStop(DAGScheduler.scala:1251)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onStop(DAGScheduler.scala:3087)
+	at org.apache.spark.util.EventLoop.stop(EventLoop.scala:84)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$stop$3(DAGScheduler.scala:2973)
+	at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1375)
+	at org.apache.spark.scheduler.DAGScheduler.stop(DAGScheduler.scala:2973)
+	at org.apache.spark.SparkContext.$anonfun$stop$12(SparkContext.scala:2258)
+	at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1375)
+	at org.apache.spark.SparkContext.stop(SparkContext.scala:2258)
+	at org.apache.spark.SparkContext.stop(SparkContext.scala:2211)
+	at org.apache.spark.scheduler.cluster.YarnClientSchedulerBackend$MonitorThread.run(YarnClientSchedulerBackend.scala:125)
+

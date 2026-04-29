@@ -1,0 +1,279 @@
+========================
+1 GPU:
+
+{
+  "zero_stage": 0,
+  "global_steps": 1200,
+  "resumed_from": null,
+  "avg_train_loss_global": 7.853908316691716,
+  "total_training_time_s": 277.0833640098572,
+  "compute_time_s_approx": 0.0,
+  "communication_time_s_approx": 0.0,
+  "throughput_tokens_per_s": 70956.26282096305,
+  "peak_gpu_memory_gb_max_rank": 15.34568977355957,
+  "time_capped": false,
+  "stage_config_snapshot": {
+    "num_epochs": 1,
+    "micro_batch_size": 32,
+    "grad_accum_steps": 1,
+    "learning_rate": 0.0001,
+    "save_every_steps": 1000,
+    "save_every_minutes": 20.0,
+    "keep_last": 3,
+    "milestone_every": 1000,
+    "stage_time_limit_minutes": 45.0,
+    "training_budget_minutes": 205.0
+  }
+}
+
+{
+  "zero_stage": 1,
+  "global_steps": 1200,
+  "resumed_from": null,
+  "avg_train_loss_global": 6.723515200614929,
+  "total_training_time_s": 285.2362208366394,
+  "compute_time_s_approx": 0.0,
+  "communication_time_s_approx": 0.0,
+  "throughput_tokens_per_s": 68928.1324171664,
+  "peak_gpu_memory_gb_max_rank": 16.013444423675537,
+  "time_capped": false,
+  "stage_config_snapshot": {
+    "num_epochs": 1,
+    "micro_batch_size": 32,
+    "grad_accum_steps": 1,
+    "learning_rate": 0.0001,
+    "save_every_steps": 1000,
+    "save_every_minutes": 20.0,
+    "keep_last": 3,
+    "milestone_every": 1000,
+    "stage_time_limit_minutes": 45.0,
+    "training_budget_minutes": 205.0
+  }
+}
+
+{
+  "zero_stage": 2,
+  "global_steps": 1200,
+  "resumed_from": null,
+  "avg_train_loss_global": 6.723944987853368,
+  "total_training_time_s": 285.21342062950134,
+  "compute_time_s_approx": 0.0,
+  "communication_time_s_approx": 0.0,
+  "throughput_tokens_per_s": 68933.64259159398,
+  "peak_gpu_memory_gb_max_rank": 16.682025909423828,
+  "time_capped": false,
+  "stage_config_snapshot": {
+    "num_epochs": 1,
+    "micro_batch_size": 32,
+    "grad_accum_steps": 1,
+    "learning_rate": 0.0001,
+    "save_every_steps": 1000,
+    "save_every_minutes": 20.0,
+    "keep_last": 3,
+    "milestone_every": 1000,
+    "stage_time_limit_minutes": 45.0,
+    "training_budget_minutes": 205.0
+  }
+}
+
+==============================
+2 GPUs:
+{
+  "zero_stage": 0,
+  "global_steps": 1200,
+  "resumed_from": null,
+  "avg_train_loss_global": 7.838474362691244,
+  "total_training_time_s": 1331.997053861618,
+  "compute_time_s_approx": 0.0,
+  "communication_time_s_approx": 0.0,
+  "throughput_tokens_per_s": 29520.786015255813,
+  "peak_gpu_memory_gb_max_rank": 15.34568977355957,
+  "time_capped": false,
+  "stage_config_snapshot": {
+    "num_epochs": 1,
+    "micro_batch_size": 32,
+    "grad_accum_steps": 1,
+    "learning_rate": 0.0001,
+    "save_every_steps": 1000,
+    "save_every_minutes": 20.0,
+    "keep_last": 3,
+    "milestone_every": 1000,
+    "stage_time_limit_minutes": 45.0,
+    "training_budget_minutes": 205.0
+  }
+}
+
+{
+  "zero_stage": 1,
+  "global_steps": 1200,
+  "resumed_from": null,
+  "avg_train_loss_global": 6.543091272115707,
+  "total_training_time_s": 1862.688821554184,
+  "compute_time_s_approx": 0.0,
+  "communication_time_s_approx": 0.0,
+  "throughput_tokens_per_s": 21110.1282967871,
+  "peak_gpu_memory_gb_max_rank": 15.727264881134033,
+  "time_capped": false,
+  "stage_config_snapshot": {
+    "num_epochs": 1,
+    "micro_batch_size": 32,
+    "grad_accum_steps": 1,
+    "learning_rate": 0.0001,
+    "save_every_steps": 1000,
+    "save_every_minutes": 20.0,
+    "keep_last": 3,
+    "milestone_every": 1000,
+    "stage_time_limit_minutes": 45.0,
+    "training_budget_minutes": 205.0
+  }
+}
+
+{
+  "zero_stage": 2,
+  "global_steps": 1200,
+  "resumed_from": null,
+  "avg_train_loss_global": 6.547937736113866,
+  "total_training_time_s": 1862.7570719718933,
+  "compute_time_s_approx": 0.0,
+  "communication_time_s_approx": 0.0,
+  "throughput_tokens_per_s": 21109.354833034995,
+  "peak_gpu_memory_gb_max_rank": 16.10966682434082,
+  "time_capped": false,
+  "stage_config_snapshot": {
+    "num_epochs": 1,
+    "micro_batch_size": 32,
+    "grad_accum_steps": 1,
+    "learning_rate": 0.0001,
+    "save_every_steps": 1000,
+    "save_every_minutes": 20.0,
+    "keep_last": 3,
+    "milestone_every": 1000,
+    "stage_time_limit_minutes": 45.0,
+    "training_budget_minutes": 205.0
+  }
+}
+===============================
+3 GPUs:
+
+{
+  "zero_stage": 0,
+  "global_steps": 1200,
+  "resumed_from": null,
+  "avg_train_loss_global": 7.833208058807585,
+  "total_training_time_s": 1691.6049225330353,
+  "compute_time_s_approx": 0.0,
+  "communication_time_s_approx": 0.0,
+  "throughput_tokens_per_s": 34867.71598635386,
+  "peak_gpu_memory_gb_max_rank": 15.34568977355957,
+  "time_capped": false,
+  "stage_config_snapshot": {
+    "num_epochs": 1,
+    "micro_batch_size": 32,
+    "grad_accum_steps": 1,
+    "learning_rate": 0.0001,
+    "save_every_steps": 1000,
+    "save_every_minutes": 20.0,
+    "keep_last": 3,
+    "milestone_every": 1000,
+    "stage_time_limit_minutes": 45.0,
+    "training_budget_minutes": 205.0
+  }
+}
+
+{
+  "zero_stage": 1,
+  "global_steps": 1200,
+  "resumed_from": null,
+  "avg_train_loss_global": 6.444503765371111,
+  "total_training_time_s": 2388.7331948280334,
+  "compute_time_s_approx": 0.0,
+  "communication_time_s_approx": 0.0,
+  "throughput_tokens_per_s": 24691.916254065447,
+  "peak_gpu_memory_gb_max_rank": 15.631973266601562,
+  "time_capped": false,
+  "stage_config_snapshot": {
+    "num_epochs": 1,
+    "micro_batch_size": 32,
+    "grad_accum_steps": 1,
+    "learning_rate": 0.0001,
+    "save_every_steps": 1000,
+    "save_every_minutes": 20.0,
+    "keep_last": 3,
+    "milestone_every": 1000,
+    "stage_time_limit_minutes": 45.0,
+    "training_budget_minutes": 205.0
+  }
+}
+===============================
+4 GPUs:
+{
+  "zero_stage": 0,
+  "global_steps": 6170,
+  "resumed_from": null,
+  "avg_train_loss_global": 26.171512191164243,
+  "total_training_time_s": 9450.155513048172,
+  "compute_time_s_approx": 0.0,
+  "communication_time_s_approx": 0.0,
+  "throughput_tokens_per_s": 42788.4090840293,
+  "peak_gpu_memory_gb_max_rank": 15.34556770324707,
+  "stage_config_snapshot": {
+    "num_epochs": 1,
+    "micro_batch_size": 32,
+    "grad_accum_steps": 1,
+    "learning_rate": 0.0005,
+    "save_every_steps": 10000,
+    "save_every_minutes": 0.0,
+    "keep_last": 3,
+    "milestone_every": 1000
+  }
+}
+
+{
+  "zero_stage": 1,
+  "global_steps": 1200,
+  "resumed_from": null,
+  "avg_train_loss_global": 6.3763101614514985,
+  "total_training_time_s": 2650.3458902835846,
+  "compute_time_s_approx": 0.0,
+  "communication_time_s_approx": 0.0,
+  "throughput_tokens_per_s": 29672.806213073287,
+  "peak_gpu_memory_gb_max_rank": 14.913878917694092,
+  "time_capped": false,
+  "stage_config_snapshot": {
+    "num_epochs": 1,
+    "micro_batch_size": 32,
+    "grad_accum_steps": 1,
+    "learning_rate": 0.0001,
+    "save_every_steps": 1000,
+    "save_every_minutes": 20.0,
+    "keep_last": 3,
+    "milestone_every": 1000,
+    "stage_time_limit_minutes": 45.0,
+    "training_budget_minutes": 205.0
+  }
+}
+
+{
+  "zero_stage": 2,
+  "global_steps": 1200,
+  "resumed_from": null,
+  "avg_train_loss_global": 6.37407915443182,
+  "total_training_time_s": 2647.1861624717712,
+  "compute_time_s_approx": 0.0,
+  "communication_time_s_approx": 0.0,
+  "throughput_tokens_per_s": 29708.224194768405,
+  "peak_gpu_memory_gb_max_rank": 15.15259599685669,
+  "time_capped": false,
+  "stage_config_snapshot": {
+    "num_epochs": 1,
+    "micro_batch_size": 32,
+    "grad_accum_steps": 1,
+    "learning_rate": 0.0001,
+    "save_every_steps": 1000,
+    "save_every_minutes": 20.0,
+    "keep_last": 3,
+    "milestone_every": 1000,
+    "stage_time_limit_minutes": 45.0,
+    "training_budget_minutes": 205.0
+  }
+}

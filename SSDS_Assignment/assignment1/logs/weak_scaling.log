@@ -1,0 +1,130 @@
+=========================== SMALL 1 LOG ===========================
+>>> Starting Pipeline Execution...
+Step 1 Complete: Parquet files stored in hdfs:///user/suhaskamath/
+[TIMING] Step 1 (warc->parquet): 55.64s
+Loading blacklist categories from HDFS...
+✓ STEP 2 schema validation passed!
+[TIMING] Step 2 (ingestion+filter): 86.83s | rows=20695
+✓ STEP 3 schema validation passed!
+[TIMING] Step 3 (extraction): 113.22s | rows=20203
+✓ STEP 4 schema validation passed!
+[TIMING] Step 4 (lang id): 1.20s | rows=7149
+✓ STEP 5 schema validation passed!
+[TIMING] Step 5a (LSH dedup): 35.25s | rows=6013
+✓ STEP 5 schema validation passed!
+[TIMING] Step 5b (MD5 dedup): 0.63s | rows=6536
+✓ STEP 6 schema validation passed!
+[TIMING] Step 6a (tokenization from LSH): 2.54s | rows=6013
+✓ STEP 6 schema validation passed!
+[TIMING] Step 6b (tokenization from MD5): 2.18s | rows=6536
+E2E time: 297.49s
+
+===================================================================
+============================ SMALL 2 LOG ===========================
+>>> Starting Pipeline Execution...
+Step 1 Complete: Parquet files stored in hdfs:///user/suhaskamath/
+[TIMING] Step 1 (warc->parquet): 63.02s
+Loading blacklist categories from HDFS...
+✓ STEP 2 schema validation passed!
+[TIMING] Step 2 (ingestion+filter): 63.82s | rows=40793
+✓ STEP 3 schema validation passed!
+[TIMING] Step 3 (extraction): 181.35s | rows=39709
+✓ STEP 4 schema validation passed!
+[TIMING] Step 4 (lang id): 1.76s | rows=14213
+✓ STEP 5 schema validation passed!
+[TIMING] Step 5a (LSH dedup): 49.53s | rows=11197
+✓ STEP 5 schema validation passed!
+[TIMING] Step 5b (MD5 dedup): 0.73s | rows=12856
+✓ STEP 6 schema validation passed!
+[TIMING] Step 6a (tokenization from LSH): 2.94s | rows=11197
+✓ STEP 6 schema validation passed!
+[TIMING] Step 6b (tokenization from MD5): 2.64s | rows=12856
+E2E time: 365.79s
+
+===================================================================
+============================ SMALL 4 LOG ===========================
+>>> Starting Pipeline Execution...
+Step 1 Complete: Parquet files stored in hdfs:///user/suhaskamath/
+[TIMING] Step 1 (warc->parquet): 85.75s
+Loading blacklist categories from HDFS...
+✓ STEP 2 schema validation passed!
+[TIMING] Step 2 (ingestion+filter): 74.34s | rows=82472
+✓ STEP 3 schema validation passed!
+[TIMING] Step 3 (extraction): 207.84s | rows=80364
+✓ STEP 4 schema validation passed!
+[TIMING] Step 4 (lang id): 2.04s | rows=28629
+✓ STEP 5 schema validation passed!
+[TIMING] Step 5a (LSH dedup): 53.75s | rows=20900
+✓ STEP 5 schema validation passed!
+[TIMING] Step 5b (MD5 dedup): 0.74s | rows=25585
+✓ STEP 6 schema validation passed!
+[TIMING] Step 6a (tokenization from LSH): 2.27s | rows=20900
+✓ STEP 6 schema validation passed!
+[TIMING] Step 6b (tokenization from MD5): 1.52s | rows=25585
+E2E time: 428.24s
+
+===================================================================
+============================ SMALL 6 LOG ===========================
+>>> Starting Pipeline Execution...
+Step 1 Complete: Parquet files stored in hdfs:///user/suhaskamath/
+[TIMING] Step 1 (warc->parquet): 92.72s
+Loading blacklist categories from HDFS...
+✓ STEP 2 schema validation passed!
+[TIMING] Step 2 (ingestion+filter): 61.20s | rows=123116
+✓ STEP 3 schema validation passed!
+[TIMING] Step 3 (extraction): 200.00s | rows=119955
+✓ STEP 4 schema validation passed!
+[TIMING] Step 4 (lang id): 1.93s | rows=42654
+✓ STEP 5 schema validation passed!
+[TIMING] Step 5a (LSH dedup): 62.85s | rows=29381
+✓ STEP 5 schema validation passed!
+[TIMING] Step 5b (MD5 dedup): 0.70s | rows=37799
+✓ STEP 6 schema validation passed!
+[TIMING] Step 6a (tokenization from LSH): 1.77s | rows=29381
+✓ STEP 6 schema validation passed!
+[TIMING] Step 6b (tokenization from MD5): 1.39s | rows=37799
+E2E time: 422.56s
+
+===================================================================
+============================ SMALL 8 LOG ===========================
+>>> Starting Pipeline Execution...
+Step 1 Complete: Parquet files stored in hdfs:///user/suhaskamath/
+[TIMING] Step 1 (warc->parquet): 110.66s
+Loading blacklist categories from HDFS...
+✓ STEP 2 schema validation passed!
+[TIMING] Step 2 (ingestion+filter): 62.37s | rows=164207
+✓ STEP 3 schema validation passed!
+[TIMING] Step 3 (extraction): 221.12s | rows=159952
+✓ STEP 4 schema validation passed!
+[TIMING] Step 4 (lang id): 2.19s | rows=56959
+✓ STEP 5 schema validation passed!
+[TIMING] Step 5a (LSH dedup): 59.22s | rows=37168
+✓ STEP 5 schema validation passed!
+[TIMING] Step 5b (MD5 dedup): 0.86s | rows=49818
+✓ STEP 6 schema validation passed!
+[TIMING] Step 6a (tokenization from LSH): 1.84s | rows=37168
+✓ STEP 6 schema validation passed!
+[TIMING] Step 6b (tokenization from MD5): 1.28s | rows=49818
+E2E time: 459.53s
+
+===================================================================
+============================ SMALL 16 LOG ===========================
+>>> Starting Pipeline Execution...
+Step 1 Complete: Parquet files stored in hdfs:///user/suhaskamath/
+[TIMING] Step 1 (warc->parquet): 166.23s
+Loading blacklist categories from HDFS...
+✓ STEP 2 schema validation passed!
+[TIMING] Step 2 (ingestion+filter): 69.45s | rows=328018
+✓ STEP 3 schema validation passed!
+[TIMING] Step 3 (extraction): 233.54s | rows=319869
+✓ STEP 4 schema validation passed!
+[TIMING] Step 4 (lang id): 2.32s | rows=113921
+✓ STEP 5 schema validation passed!
+[TIMING] Step 5a (LSH dedup): 62.33s | rows=64212
+✓ STEP 5 schema validation passed!
+[TIMING] Step 5b (MD5 dedup): 1.19s | rows=97644
+✓ STEP 6 schema validation passed!
+[TIMING] Step 6a (tokenization from LSH): 3.08s | rows=64212
+✓ STEP 6 schema validation passed!
+[TIMING] Step 6b (tokenization from MD5): 1.36s | rows=97644
+E2E time: 539.50s
